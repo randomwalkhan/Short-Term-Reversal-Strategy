@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-11-30 14:40:06 EST`
-Last processed slot: `manage_1430`
+Latest checkpoint (ET): `2026-11-30 14:45:01 EST`
+Last processed slot: `manual`
 
 ## Active Configuration
 
@@ -45,18 +45,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  IDXX           96.88               32            0.92              4.64        717.24                78.75         0.677          pass              0.763             49.5                           0.448                1.19              0.255                  ok            True                  False
-   AEP           91.67               12            0.75              0.67        127.38                16.00         0.575          pass              0.450             22.6                           0.277               -1.91             -0.073                  ok            True                  False
-  AMGN           88.89               18            0.85              2.81        472.87                33.46         0.572          pass              0.529             60.6                           0.694                1.53              0.419                  ok            True                  False
-  AAPL          100.00               19            1.03              2.58        357.43                28.22         0.560          pass              0.641             41.7                           0.511               -0.40              0.077                  ok            True                  False
-  REGN           81.82               11            1.93             13.43        986.39                56.74         0.556          pass              0.199             29.3                           0.537                1.93              0.409                  ok            True                  False
-   PEP           80.00               10            1.69              1.71        143.87                27.17         0.555          pass              0.130             24.7                           0.373               -2.26             -0.095                  ok            True                  False
-   HON           88.00               25            0.84              1.35        227.90                37.97         0.540          pass              0.534             55.6                           0.418                1.84              0.364                  ok            True                  False
-  MDLZ          100.00               17            1.20              0.57         67.53                23.81         0.536          pass              0.612             37.3                           0.456               -0.87              0.035                  ok            True                  False
- CMCSA           92.86               14            1.66              0.30         25.95                29.45         0.534          pass              0.550             42.4                           0.484                1.94              0.205                  ok            True                  False
-  PCAR           83.33               12            2.03              1.56        109.30                30.33         0.526          pass              0.213             19.5                           0.202                1.01              0.319                  ok            True                  False
-   ADP           83.33               12            1.73              3.87        317.77                21.67         0.517          pass              0.164              3.2                           0.126                1.28              0.234                  ok            True                  False
-  DASH           82.22               45            0.85              0.99        167.47                65.61         0.514          pass              0.506             65.2                           0.633               -2.93             -0.201                  ok            True                  False
+  IDXX           96.30               27            1.08              5.45        716.89                78.75         0.696          pass              0.705             40.6                           0.297                1.02              0.248                  ok            True                  False
+  AMGN           87.50               16            0.97              3.21        472.70                33.46         0.576          pass              0.463             55.0                           0.628                1.40              0.414                  ok            True                  False
+   AEP           91.67               12            0.78              0.69        127.37                16.00         0.573          pass              0.442             20.2                           0.287               -1.94             -0.074                  ok            True                  False
+  REGN           90.00               10            2.05             14.25        986.03                56.74         0.565          pass              0.398             25.0                           0.474                1.81              0.404                  ok            True                  False
+  AAPL          100.00               18            1.13              2.84        357.32                28.22         0.559          pass              0.617             35.9                           0.355               -0.50              0.072                  ok            True                  False
+   PEP           80.00               10            1.74              1.76        143.84                27.17         0.552          pass              0.122             22.2                           0.258               -2.31             -0.097                  ok            True                  False
+   HON           87.50               24            0.88              1.41        227.88                37.97         0.544          pass              0.509             53.7                           0.378                1.80              0.362                  ok            True                  False
+ CMCSA           92.31               13            1.74              0.32         25.94                29.45         0.535          pass              0.520             39.3                           0.459                1.85              0.201                  ok            True                  False
+  MDLZ          100.00               17            1.24              0.59         67.52                23.81         0.534          pass              0.606             35.4                           0.455               -0.90              0.034                  ok            True                  False
+   ADP           90.00               10            1.81              4.06        317.69                21.67         0.533          pass              0.320              0.0                           0.183                1.20              0.230                  ok            True                  False
+  PCAR           81.82               11            2.06              1.59        109.29                30.33         0.529          pass              0.162             18.1                           0.217                0.98              0.317                  ok            True                  False
+  DASH           82.22               45            0.95              1.11        167.42                65.61         0.508          pass              0.493             61.0                           0.596               -3.03             -0.206                  ok            True                  False
 ```
 
 ## Recent Events
@@ -82,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130144006)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130144501)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130144006)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130144501)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130144006)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130144501)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130144006)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130144501)
 
 </details>
