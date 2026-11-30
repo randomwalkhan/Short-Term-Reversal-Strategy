@@ -7754,3 +7754,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-11-30T14:50:04.787038-05:00,2026-11-30,entry_1500,entry,"{""allocated_cash"": 51400.0, ""asset_type"": ""option"", ""contract_symbol"": ""AMGN270115C00460000"", ""contracts"": 20, ""early_entry_score"": 0.496, ""entry_mode"": ""regular"", ""entry_option_price"": 25.7, ""execution_mode"": ""option"", ""matched_signals"": 17, ""option_liquidity_status"": ""ok"", ""option_open_interest"": 829.0, ""option_spread_pct"": 5.06, ""option_volume"": 21.0, ""success_rate"": 88.24, ""ticker"": ""AMGN"", ""timing_score"": 0.574}"
 2026-11-30T14:55:04.807876-05:00,2026-11-30,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
 2026-11-30T15:00:05.599925-05:00,2026-11-30,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
+2026-11-30T15:05:03.814251-05:00,2026-11-30,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
