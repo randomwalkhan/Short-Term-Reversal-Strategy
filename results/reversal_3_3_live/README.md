@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-11-30 12:10:04 EST`
-Last processed slot: `manage_1200`
+Latest checkpoint (ET): `2026-11-30 12:15:04 EST`
+Last processed slot: `manual`
 
 ## Active Configuration
 
@@ -44,19 +44,19 @@ _None_
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-  IDXX           95.45               22            1.40              7.07        716.20                78.75         0.705          pass              0.620             23.1                           0.427                0.70              0.233                                 ok            True                  False
-   AEP           91.67               12            0.78              0.70        127.37                16.00         0.572          pass              0.440             19.4                           0.425               -1.94             -0.074                                 ok            True                  False
-  AAPL          100.00               14            1.35              3.39        357.09                28.22         0.571          pass              0.554             23.4                           0.379               -0.72              0.062                                 ok            True                  False
-   HON           90.48               21            1.06              1.70        227.75                37.97         0.555          pass              0.540             44.1                           0.575                1.61              0.354                                 ok            True                  False
-  TMUS           85.00               20            0.82              0.98        169.77                35.00         0.554          pass              0.438             61.0                           0.692                0.02              0.080                                 ok            True                  False
-  ORLY          100.00               15            1.31              0.88         95.90                19.04         0.530          pass              0.534             16.0                           0.337                3.07              0.440                                 ok            True                  False
-  GILD           87.50               16            1.64              2.04        176.13                32.42         0.526          pass              0.324             10.5                           0.293                3.58              0.580                                 ok            True                  False
-  DASH           82.61               46            0.75              0.88        167.52                65.61         0.514          pass              0.529             69.2                           0.694               -2.84             -0.197                                 ok            True                  False
-  ABNB           77.27               22            1.60              2.01        178.30                58.43         0.600          pass              0.203             21.1                           0.229               -5.62             -0.603 downtrend_blocked_slope_and_streak           False                  False
-  ROST           88.89                9            2.15              3.38        222.76                44.03         0.594          pass              0.332             11.8                           0.281               -5.31             -0.217                                 ok           False                  False
-  QCOM           79.31               29            1.33              1.67        178.55                85.22         0.590          pass              0.314             42.7                           0.420                2.56              0.448                                 ok           False                  False
-  AMGN           85.71                7            1.80              5.99        471.51                33.46         0.581          pass              0.259             16.2                           0.413                0.55              0.375                                 ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
+  IDXX           95.65               23            1.34              6.73        716.35                78.75         0.703          pass              0.637             26.8                           0.470                0.77              0.236                  ok            True                  False
+  QCOM           81.82               33            1.21              1.52        178.62                85.22         0.575          pass              0.403             48.0                           0.495                2.68              0.454                  ok            True                  False
+   AEP           92.31               13            0.71              0.64        127.40                16.00         0.572          pass              0.485             26.6                           0.496               -1.87             -0.071                  ok            True                  False
+  AAPL          100.00               15            1.33              3.35        357.11                28.22         0.566          pass              0.563             24.5                           0.420               -0.70              0.063                  ok            True                  False
+  TMUS           84.21               19            0.84              1.00        169.76                35.00         0.559          pass              0.408             60.0                           0.717               -0.00              0.079                  ok            True                  False
+  ORLY          100.00               14            1.35              0.91         95.89                19.04         0.534          pass              0.521             13.7                           0.302                3.03              0.438                  ok            True                  False
+  PCAR           80.00               10            2.10              1.61        109.28                30.33         0.531          pass              0.103             16.8                           0.408                0.94              0.316                  ok            True                  False
+   HON           89.66               29            0.67              1.06        228.02                37.97         0.528          pass              0.632             65.1                           0.674                2.02              0.372                  ok            True                  False
+  DASH           82.61               46            0.72              0.84        167.54                65.61         0.516          pass              0.533             70.5                           0.700               -2.81             -0.196                  ok            True                  False
+  GILD           85.00               20            1.37              1.70        176.27                32.42         0.514          pass              0.328             25.4                           0.422                3.86              0.592                  ok            True                  False
+   XEL           87.50               16            1.17              0.67         81.18                13.98         0.510          pass              0.303              4.0                           0.170               -1.34             -0.021                  ok            True                  False
+  ROST           87.50                8            2.24              3.51        222.70                44.03         0.593          pass              0.284              8.2                           0.263               -5.39             -0.221                  ok           False                  False
 ```
 
 ## Recent Events
@@ -82,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130121004)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130121504)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130121004)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130121504)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130121004)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130121504)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130121004)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130121504)
 
 </details>
