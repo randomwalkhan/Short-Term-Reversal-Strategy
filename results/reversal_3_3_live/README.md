@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-11-30 11:15:04 EST`
-Last processed slot: `early_entry_1115`
+Latest checkpoint (ET): `2026-11-30 11:20:05 EST`
+Last processed slot: `manage_1130`
 
 ## Active Configuration
 
@@ -45,24 +45,25 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  IDXX           95.83               24            1.27              6.40        716.49                78.75         0.701          pass              0.654             30.3                           0.398                0.83              0.239                  ok            True                  False
-  QCOM           80.00               30            1.30              1.63        178.57                85.22         0.587          pass              0.324             44.1                           0.379                2.59              0.450                  ok            True                  False
-  AMGN           84.62               13            1.21              4.01        472.36                33.46         0.584          pass              0.246             15.0                           0.248                1.16              0.403                  ok            True                  False
-   AEP           90.91               11            0.81              0.73        127.36                16.00         0.576          pass              0.404             16.1                           0.289               -1.97             -0.076                  ok            True                  False
-  ROST           84.21               19            1.40              2.21        223.26                44.03         0.576          pass              0.310             26.7                           0.299               -4.58             -0.182                  ok            True                  False
-  REGN           90.00               10            2.02             14.04        986.12                56.74         0.571          pass              0.348              8.1                           0.154                1.84              0.405                  ok            True                  False
-  AAPL          100.00               19            0.98              2.47        357.48                28.22         0.567          pass              0.580             21.1                           0.259               -0.35              0.079                  ok            True                  False
-   MAR          100.00               22            0.59              1.74        420.27                25.65         0.563          pass              0.700             54.7                           0.509               -0.92             -0.152                  ok            True                  False
-  TMUS           84.21               19            1.00              1.20        169.68                35.00         0.549          pass              0.384             52.4                           0.647               -0.17              0.071                  ok            True                  False
-  MDLZ          100.00               13            1.48              0.70         67.47                23.81         0.547          pass              0.517             14.2                           0.280               -1.14              0.023                  ok            True                  False
-  PCAR           83.33               12            1.92              1.48        109.34                30.33         0.534          pass              0.209             17.7                           0.251                1.12              0.324                  ok            True                  False
-  GEHC           81.48               27            1.05              0.62         84.35                33.91         0.517          pass              0.311             35.6                           0.512                0.86              0.129                  ok            True                  False
+  IDXX           95.83               24            1.31              6.59        716.41                78.75         0.700          pass              0.648             28.2                           0.443                0.79              0.238                  ok            True                  False
+  AMGN           84.62               13            1.21              4.00        472.36                33.46         0.584          pass              0.247             15.1                           0.267                1.16              0.403                  ok            True                  False
+  ROST           88.24               17            1.57              2.46        223.16                44.03         0.583          pass              0.380             18.4                           0.232               -4.74             -0.190                  ok            True                  False
+  QCOM           82.86               35            0.95              1.19        178.76                85.22         0.580          pass              0.478             59.1                           0.579                2.95              0.466                  ok            True                  False
+   TRI           80.00               10            3.12              2.44        110.67                58.28         0.576          pass              0.111             17.8                           0.421               -0.35              0.344                  ok            True                  False
+   MAR          100.00               19            0.73              2.16        420.09                25.65         0.573          pass              0.649             43.7                           0.387               -1.07             -0.159                  ok            True                  False
+   AEP           92.31               13            0.71              0.64        127.40                16.00         0.572          pass              0.485             26.6                           0.347               -1.87             -0.071                  ok            True                  False
+  AAPL          100.00               19            0.97              2.42        357.50                28.22         0.568          pass              0.585             22.6                           0.295               -0.33              0.080                  ok            True                  False
+  MDLZ          100.00               10            1.53              0.73         67.46                23.81         0.562          pass              0.488             10.7                           0.275               -1.20              0.020                  ok            True                  False
+  REGN           81.82               11            1.95             13.52        986.34                56.74         0.560          pass              0.146             11.5                           0.254                1.92              0.409                  ok            True                  False
+  TMUS           84.21               19            0.93              1.11        169.72                35.00         0.553          pass              0.396             56.0                           0.733               -0.09              0.075                  ok            True                  False
+  PCAR           83.33               12            1.93              1.48        109.33                30.33         0.534          pass              0.208             17.5                           0.298                1.12              0.323                  ok            True                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot         event_type                                                                detail
+2026-11-30T11:20:05.619152-05:00 early_entry_1120 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-11-30T11:15:04.543161-05:00 early_entry_1115 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-11-30T11:10:04.681905-05:00 early_entry_1110 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-11-30T11:05:06.406328-05:00 early_entry_1105 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -72,7 +73,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-11-30T10:45:05.523038-05:00 early_entry_1045 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-11-30T10:40:06.644748-05:00 early_entry_1040 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-11-30T10:35:05.671707-05:00 early_entry_1035 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T10:30:04.556523-05:00 early_entry_1030 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -82,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130111504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130112005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130111504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130112005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130111504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130112005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130111504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130112005)
 
 </details>
