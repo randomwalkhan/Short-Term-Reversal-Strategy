@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-11-30 15:45:06 EST`
-Last processed slot: `manual`
+Latest checkpoint (ET): `2026-11-30 15:50:05 EST`
+Last processed slot: `manage_1600`
 
 ## Active Configuration
 
@@ -28,16 +28,16 @@ Last processed slot: `manual`
 ## Portfolio Snapshot
 
 - Cash: `$52,569.80`
-- Equity: `$104,969.80`
+- Equity: `$106,519.80`
 - Realized PnL: `$93,969.80`
-- Unrealized PnL: `$1,000.00`
+- Unrealized PnL: `$2,550.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  AMGN     option         option AMGN270115C00460000       2026-11-30                   0     20     51400.0                 52400.0         25.7           26.2      469.73        472.48          bid_ask_mid                       26.2                bid_ask_mid                    True          1000.0                   1.95         88.24               17              0.92         31.99           31.31                  33.46                 829.0           21.0               0.05                      ok
+  AMGN     option         option AMGN270115C00460000       2026-11-30                   0     20     51400.0                 53950.0         25.7          26.98      469.73        471.52          bid_ask_mid                      26.98                bid_ask_mid                    True          2550.0                   4.96         88.24               17              0.92         31.99           31.94                  33.46                 829.0           21.0               0.05                      ok
 ```
 
 ## Today's Closed Trades (2026-11-30)
@@ -47,19 +47,19 @@ _None_
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day     trend_health_status  call_candidate  early_entry_candidate
-  IDXX           96.97               33            0.86              4.31        717.38                78.75         0.675          pass              0.780             53.0                           0.578                1.26              0.258                      ok            True                  False
-   AEP           92.31               13            0.54              0.48        127.46                16.00         0.583          pass              0.540             44.4                           0.570               -1.70             -0.063                      ok            True                  False
-   TRI           80.00               10            2.96              2.32        110.73                58.28         0.582          pass              0.146             29.1                           0.468               -0.19              0.352                      ok            True                  False
-   PEP           83.33               12            1.56              1.58        143.92                27.17         0.554          pass              0.248             30.2                           0.576               -2.13             -0.089                      ok            True                  False
-  TMUS           83.33               24            0.57              0.68        169.90                35.00         0.542          pass              0.455             72.8                           0.583                0.27              0.091                      ok            True                  False
-  AAPL           96.00               25            0.65              1.62        357.84                28.22         0.541          pass              0.744             63.3                           0.668               -0.01              0.095                      ok            True                  False
-  PCAR           83.33               12            1.83              1.41        109.37                30.33         0.538          pass              0.238             27.4                           0.413                1.22              0.328                      ok            True                  False
-  ORLY          100.00               13            1.37              0.92         95.88                19.04         0.535          pass              0.569             32.0                           0.544                3.00              0.437                      ok            True                  False
-  MDLZ          100.00               22            0.83              0.40         67.60                23.81         0.527          pass              0.702             56.5                           0.674               -0.50              0.052                      ok            True                  False
-   HON           89.66               29            0.71              1.13        228.00                37.97         0.525          pass              0.625             62.9                           0.510                1.98              0.370                      ok            True                  False
-  GEHC           81.48               27            1.08              0.64         84.35                33.91         0.514          pass              0.325             40.3                           0.682                0.83              0.127                      ok            True                  False
-  ASML           74.29               35            0.19              1.77       1325.06                73.14         0.628          pass              0.436             68.9                           0.544              -11.50             -0.994 downtrend_blocked_slope           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day      trend_health_status  call_candidate  early_entry_candidate
+  IDXX           96.97               33            0.84              4.25        717.41                78.75         0.676          pass              0.782             53.7                           0.590                1.27              0.259                       ok            True                  False
+   AEP           92.31               13            0.60              0.53        127.44                16.00         0.580          pass              0.522             38.7                           0.510               -1.76             -0.066                       ok            True                  False
+   PEP           83.33               12            1.55              1.57        143.93                27.17         0.555          pass              0.250             30.9                           0.570               -2.12             -0.088                       ok            True                  False
+  TMUS           83.33               24            0.51              0.60        169.93                35.00         0.547          pass              0.465             76.0                           0.580                0.34              0.094                       ok            True                  False
+  PCAR           83.33               12            1.76              1.35        109.39                30.33         0.543          pass              0.247             30.3                           0.399                1.29              0.331                       ok            True                  False
+  AAPL           96.00               25            0.66              1.66        357.83                28.22         0.540          pass              0.742             62.6                           0.660               -0.03              0.094                       ok            True                  False
+  ORLY          100.00               12            1.55              1.04         95.83                19.04         0.530          pass              0.536             23.2                           0.470                2.82              0.429                       ok            True                  False
+  MDLZ          100.00               23            0.73              0.35         67.62                23.81         0.527          pass              0.725             61.9                           0.686               -0.39              0.057                       ok            True                  False
+  GEHC           80.77               26            1.10              0.65         84.34                33.91         0.518          pass              0.296             39.0                           0.661                0.81              0.126                       ok            True                  False
+  ASML           72.73               33            0.42              3.93       1324.14                73.14         0.625          pass              0.309             31.0                           0.366              -11.70             -1.004  downtrend_blocked_slope           False                  False
+  QCOM           78.57               14            2.83              3.55        177.75                85.22         0.589          pass              0.096              3.3                           0.183                1.01              0.379                       ok           False                  False
+  ABNB           87.80               41            0.22              0.28        179.04                58.43         0.577          pass              0.733             89.0                           0.815               -4.29             -0.539 downtrend_blocked_streak           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130154506)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130155005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130154506)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130155005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130154506)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130155005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130154506)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130155005)
 
 </details>
