@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-11-30 14:45:01 EST`
-Last processed slot: `manual`
+Latest checkpoint (ET): `2026-11-30 14:50:04 EST`
+Last processed slot: `entry_1500`
 
 ## Active Configuration
 
@@ -27,15 +27,18 @@ Last processed slot: `manual`
 
 ## Portfolio Snapshot
 
-- Cash: `$103,969.80`
+- Cash: `$52,569.80`
 - Equity: `$103,969.80`
 - Realized PnL: `$93,969.80`
 - Unrealized PnL: `$0.00`
-- Open positions: `0`
+- Open positions: `1`
 
 ## Open Positions
 
-_None_
+```text
+ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
+  AMGN     option         option AMGN270115C00460000       2026-11-30                   0     20     51400.0                 51400.0         25.7           25.7      469.73        469.48          bid_ask_mid                       25.7                bid_ask_mid                    True             0.0                    0.0         88.24               17              0.92         31.99           31.99                  33.46                 829.0           21.0               0.05                      ok
+```
 
 ## Today's Closed Trades (2026-11-30)
 
@@ -45,34 +48,34 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  IDXX           96.30               27            1.08              5.45        716.89                78.75         0.696          pass              0.705             40.6                           0.297                1.02              0.248                  ok            True                  False
-  AMGN           87.50               16            0.97              3.21        472.70                33.46         0.576          pass              0.463             55.0                           0.628                1.40              0.414                  ok            True                  False
-   AEP           91.67               12            0.78              0.69        127.37                16.00         0.573          pass              0.442             20.2                           0.287               -1.94             -0.074                  ok            True                  False
-  REGN           90.00               10            2.05             14.25        986.03                56.74         0.565          pass              0.398             25.0                           0.474                1.81              0.404                  ok            True                  False
-  AAPL          100.00               18            1.13              2.84        357.32                28.22         0.559          pass              0.617             35.9                           0.355               -0.50              0.072                  ok            True                  False
-   PEP           80.00               10            1.74              1.76        143.84                27.17         0.552          pass              0.122             22.2                           0.258               -2.31             -0.097                  ok            True                  False
-   HON           87.50               24            0.88              1.41        227.88                37.97         0.544          pass              0.509             53.7                           0.378                1.80              0.362                  ok            True                  False
- CMCSA           92.31               13            1.74              0.32         25.94                29.45         0.535          pass              0.520             39.3                           0.459                1.85              0.201                  ok            True                  False
-  MDLZ          100.00               17            1.24              0.59         67.52                23.81         0.534          pass              0.606             35.4                           0.455               -0.90              0.034                  ok            True                  False
-   ADP           90.00               10            1.81              4.06        317.69                21.67         0.533          pass              0.320              0.0                           0.183                1.20              0.230                  ok            True                  False
-  PCAR           81.82               11            2.06              1.59        109.29                30.33         0.529          pass              0.162             18.1                           0.217                0.98              0.317                  ok            True                  False
-  DASH           82.22               45            0.95              1.11        167.42                65.61         0.508          pass              0.493             61.0                           0.596               -3.03             -0.206                  ok            True                  False
+  IDXX           96.55               29            1.04              5.23        716.99                78.75         0.687          pass              0.725             43.1                           0.410                1.07              0.250                  ok            True                  False
+  AMGN           88.24               17            0.92              3.04        472.78                33.46         0.574          pass              0.496             57.4                           0.637                1.46              0.416                  ok            True                  False
+   AEP           91.67               12            0.78              0.70        127.37                16.00         0.572          pass              0.439             19.2                           0.286               -1.94             -0.074                  ok            True                  False
+  REGN           90.00               10            2.02             14.01        986.13                56.74         0.567          pass              0.402             26.2                           0.475                1.85              0.406                  ok            True                  False
+  AAPL          100.00               19            1.04              2.62        357.42                28.22         0.559          pass              0.638             40.9                           0.456               -0.41              0.076                  ok            True                  False
+   PEP           80.00               10            1.74              1.76        143.84                27.17         0.552          pass              0.122             22.2                           0.256               -2.31             -0.097                  ok            True                  False
+   HON           87.50               24            0.88              1.41        227.88                37.97         0.544          pass              0.509             53.8                           0.375                1.80              0.363                  ok            True                  False
+  MDLZ          100.00               17            1.23              0.58         67.52                23.81         0.534          pass              0.607             35.8                           0.458               -0.90              0.034                  ok            True                  False
+ CMCSA           92.86               14            1.69              0.31         25.95                29.45         0.532          pass              0.547             41.3                           0.492                1.91              0.203                  ok            True                  False
+  PCAR           81.82               11            2.08              1.60        109.28                30.33         0.528          pass              0.160             17.5                           0.241                0.96              0.316                  ok            True                  False
+  CTAS           91.67               12            1.26              2.02        227.71                18.15         0.517          pass              0.586             69.8                           0.392               -0.24              0.176                  ok            True                  False
+   ADP           83.33               12            1.74              3.88        317.77                21.67         0.517          pass              0.167              4.3                           0.183                1.28              0.234                  ok            True                  False
 ```
 
 ## Recent Events
 
 ```text
-                    timestamp_et             slot         event_type                                                                detail
-2026-11-30T12:00:05.841276-05:00 early_entry_1200 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:55:05.717893-05:00 early_entry_1155 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:50:03.692451-05:00 early_entry_1150 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:45:06.676130-05:00 early_entry_1145 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:40:05.883892-05:00 early_entry_1140 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:35:06.870922-05:00 early_entry_1135 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:30:06.119835-05:00 early_entry_1130 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:25:05.709090-05:00 early_entry_1125 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:20:05.619152-05:00 early_entry_1120 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:15:04.543161-05:00 early_entry_1115 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+                    timestamp_et             slot              event_type                                                                                                                                                                                                                                                                                                                                                                                                                               detail
+2026-11-30T14:50:04.787038-05:00       entry_1500                   entry {"allocated_cash": 51400.0, "asset_type": "option", "contract_symbol": "AMGN270115C00460000", "contracts": 20, "early_entry_score": 0.496, "entry_mode": "regular", "entry_option_price": 25.7, "execution_mode": "option", "matched_signals": 17, "option_liquidity_status": "ok", "option_open_interest": 829.0, "option_spread_pct": 5.06, "option_volume": 21.0, "success_rate": 88.24, "ticker": "AMGN", "timing_score": 0.574}
+2026-11-30T14:50:04.787038-05:00       entry_1500 entry_candidate_skipped                                                                                                                                                               {"early_entry_score": 0.725, "option_liquidity_status": "low_open_interest,low_volume,wide_spread", "option_open_interest": 5.0, "option_spread_pct": 17.92, "option_volume": 1.0, "reason": "no_trade_low_option_liquidity", "ticker": "IDXX", "timing_score": 0.687}
+2026-11-30T14:50:04.787038-05:00       entry_1500          timing_overlay                                                                                                                                                                                                                                                                                                                         {"status": "cached", "threshold": 0.5, "trade_date_et": "2026-11-30", "training_samples": 6214, "window": 5}
+2026-11-30T12:00:05.841276-05:00 early_entry_1200      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-11-30T11:55:05.717893-05:00 early_entry_1155      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-11-30T11:50:03.692451-05:00 early_entry_1150      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-11-30T11:45:06.676130-05:00 early_entry_1145      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-11-30T11:40:05.883892-05:00 early_entry_1140      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-11-30T11:35:06.870922-05:00 early_entry_1135      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-11-30T11:30:06.119835-05:00 early_entry_1130      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -82,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130144501)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261130145004)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130144501)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261130145004)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130144501)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261130145004)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130144501)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261130145004)
 
 </details>
