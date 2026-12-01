@@ -11006,3 +11006,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-11-30T14:59:09.709549-05:00,2026-11-30,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,low_volume,wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""IDXX""}"
 2026-11-30T15:05:12.345703-05:00,2026-11-30,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,low_volume,wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""IDXX""}"
 2026-11-30T15:11:21.371075-05:00,2026-11-30,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,low_volume,wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""IDXX""}"
+2026-12-01T10:03:41.423326-05:00,2026-12-01,early_entry_1000,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
