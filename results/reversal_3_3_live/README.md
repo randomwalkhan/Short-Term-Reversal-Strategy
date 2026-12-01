@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-01 14:30:04 EST`
+Latest checkpoint (ET): `2026-12-01 14:35:05 EST`
 Last processed slot: `manage_1430`
 
 ## Active Configuration
@@ -47,19 +47,19 @@ ticker asset_type execution_mode          instrument  units entry_trade_date_et 
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day      trend_health_status  call_candidate  early_entry_candidate
-   TRI           83.33               18            1.74              1.32        107.22                59.09         0.609          pass              0.318             38.4                           0.516               -1.59              0.474                       ok            True                  False
-    ZS           82.50               40            0.90              1.64        259.76                88.36         0.593          pass              0.545             73.0                           0.530               35.25              3.501                       ok            True                  False
-  ROST           86.67               15            1.83              2.77        215.32                45.27         0.575          pass              0.313             14.8                           0.326               -4.68             -0.245                       ok            True                  False
-  PANW           81.25               32            1.47              4.15        402.18                76.09         0.551          pass              0.433             66.1                           0.675               25.92              2.223                       ok            True                  False
-  MDLZ          100.00               18            1.02              0.48         66.75                20.81         0.540          pass              0.537              9.9                           0.140               -1.87              0.042                       ok            True                  False
-  AAPL          100.00               24            0.83              2.06        353.12                28.25         0.538          pass              0.688             47.0                           0.634               -0.49              0.109                       ok            True                  False
-  CRWD           85.00               40            0.98              1.62        234.55                75.28         0.534          pass              0.614             75.6                           0.538                4.35             -0.146                       ok            True                  False
-   PEP           86.96               23            1.12              1.11        141.71                26.78         0.514          pass              0.394             23.6                           0.394               -3.98             -0.051                       ok            True                  False
-   EXC           80.00               15            1.18              0.38         45.77                16.80         0.512          pass              0.108              7.7                           0.288               -2.30             -0.009                       ok            True                  False
-  CTAS           95.65               23            0.63              1.00        225.37                18.74         0.509          pass              0.650             37.6                           0.298                0.10              0.237                       ok            True                  False
- CMCSA           92.86               28            0.72              0.13         25.54                28.00         0.502          pass              0.667             51.3                           0.313               -0.72              0.178                       ok            True                  False
-  ISRG           62.50                8            2.62              7.87        425.46                48.88         0.571          pass              0.060              1.1                           0.235               -4.61             -0.005 downtrend_blocked_streak           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
+   TRI           81.25               16            1.82              1.37        107.19                59.09         0.615          pass              0.242             35.7                           0.488               -1.66              0.471                  ok            True                  False
+    ZS           81.08               37            1.08              1.98        259.61                88.36         0.599          pass              0.471             67.4                           0.454               35.00              3.493                  ok            True                  False
+  ROST           86.67               15            1.94              2.94        215.25                45.27         0.568          pass              0.297              9.8                           0.287               -4.79             -0.250                  ok            True                  False
+  PANW           80.65               31            1.65              4.67        401.96                76.09         0.546          pass              0.398             61.9                           0.638               25.69              2.215                  ok            True                  False
+  MDLZ          100.00               17            1.07              0.50         66.75                20.81         0.544          pass              0.519              5.9                           0.136               -1.92              0.040                  ok            True                  False
+   LIN           81.82               11            1.36              5.06        528.17                20.67         0.544          pass              0.208             32.7                           0.533               -0.07              0.285                  ok            True                  False
+  AAPL          100.00               23            0.88              2.17        353.07                28.25         0.541          pass              0.673             44.1                           0.596               -0.53              0.107                  ok            True                  False
+  CRWD           85.00               40            1.06              1.75        234.49                75.28         0.529          pass              0.607             73.5                           0.480                4.27             -0.149                  ok            True                  False
+   PEP           86.96               23            1.15              1.14        141.70                26.78         0.512          pass              0.388             21.6                           0.362               -4.01             -0.053                  ok            True                  False
+  CTAS           95.45               22            0.79              1.25        225.27                18.74         0.506          pass              0.596             21.9                           0.200               -0.06              0.230                  ok            True                  False
+ CMCSA           92.59               27            0.80              0.14         25.54                28.00         0.503          pass              0.638             46.1                           0.285               -0.80              0.174                  ok            True                  False
+   EXC           82.35               17            1.15              0.37         45.77                16.80         0.503          pass              0.188              9.4                           0.272               -2.28             -0.008                  ok            True                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261201143004)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261201143505)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261201143004)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261201143505)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261201143004)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261201143505)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261201143004)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261201143505)
 
 </details>
