@@ -1,8 +1,39 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 98829.80035667421,
-  "positions": [],
+  "cash": 49989.80035667421,
+  "positions": [
+    {
+      "position_id": "PANW_20261201T145006",
+      "ticker": "PANW",
+      "asset_type": "option",
+      "execution_mode": "option",
+      "contract_symbol": "PANW270115C00400000",
+      "expiry": "2027-01-15",
+      "strike": 400.0,
+      "entry_timestamp": "2026-12-01T14:50:06.640159-05:00",
+      "entry_trade_date": "2026-12-01",
+      "entry_slot": "entry_1500",
+      "entry_spot": 398.4949951171875,
+      "entry_option_price": 30.525,
+      "entry_bid": 30.05,
+      "entry_ask": 31.0,
+      "entry_iv_pct": 55.450884948730476,
+      "contracts": 16,
+      "allocated_cash": 48840.0,
+      "success_rate": 82.35,
+      "matched_signals": 34,
+      "current_drop_pct": 1.35,
+      "rolling_sigma_20d_pct": 76.09,
+      "planned_tp_day1": 35.10375,
+      "planned_tp_day2": 35.10375,
+      "planned_stop": 27.4725,
+      "option_open_interest": 3064.0,
+      "option_volume": 252.0,
+      "option_spread_pct": 0.031122031122031102,
+      "option_liquidity_status": "ok"
+    }
+  ],
   "processed_slots": {
     "2026-03-24": [
       "manage_1330",
@@ -5571,7 +5602,9 @@
     "2026-11-30": [
       "entry_1500"
     ],
-    "2026-12-01": []
+    "2026-12-01": [
+      "entry_1500"
+    ]
   },
   "start_date": "2026-03-24"
 }
