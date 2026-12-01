@@ -7764,3 +7764,5 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-01T10:20:01.117957-05:00,2026-12-01,early_entry_1020,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-01T10:25:05.976208-05:00,2026-12-01,early_entry_1025,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-01T10:30:06.077427-05:00,2026-12-01,early_entry_1030,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
+2026-12-01T10:35:06.117960-05:00,2026-12-01,manage_1030,exit,"{""asset_type"": ""option"", ""contract_symbol"": ""AMGN270115C00460000"", ""fill_price"": 23.13, ""pnl"": -5140.0, ""reason"": ""stop_loss_hit_at_scan"", ""return_pct"": -10.0, ""ticker"": ""AMGN""}"
+2026-12-01T10:35:06.117960-05:00,2026-12-01,early_entry_1035,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
