@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-01 14:50:06 EST`
+Latest checkpoint (ET): `2026-12-01 14:55:06 EST`
 Last processed slot: `entry_1500`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `entry_1500`
 ## Portfolio Snapshot
 
 - Cash: `$49,989.80`
-- Equity: `$98,829.80`
+- Equity: `$98,349.80`
 - Realized PnL: `$88,829.80`
-- Unrealized PnL: `$0.00`
+- Unrealized PnL: `$-480.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  PANW     option         option PANW270115C00400000       2026-12-01                   0     16     48840.0                 48840.0        30.52          30.52      398.49        398.43          bid_ask_mid                      30.52                bid_ask_mid                    True             0.0                    0.0         82.35               34              1.35         55.45           55.45                  76.09                3064.0          252.0               0.03                      ok
+  PANW     option         option PANW270115C00400000       2026-12-01                   0     16     48840.0                 48360.0        30.52          30.22      398.49        398.81          bid_ask_mid                      30.22                bid_ask_mid                    True          -480.0                  -0.98         82.35               34              1.35         55.45           54.66                  76.09                3064.0          252.0               0.03                      ok
 ```
 
 ## Today's Closed Trades (2026-12-01)
@@ -50,25 +50,26 @@ ticker asset_type execution_mode          instrument  units entry_trade_date_et 
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score   timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-   TRI           80.00               15            1.85              1.39        107.18                59.09         0.618            pass              0.199             34.8                           0.408               -1.69              0.469                  ok            True                  False
-  ROST           86.67               15            1.88              2.86        215.29                45.27         0.571            pass              0.305             12.3                           0.324               -4.74             -0.247                  ok            True                  False
-  PANW           82.35               34            1.35              3.83        402.32                76.09         0.546            pass              0.484             68.8                           0.601               26.07              2.228                  ok            True                  False
-  MDLZ          100.00               17            1.03              0.48         66.75                20.81         0.545            pass              0.547             15.3                           0.291               -1.88              0.042                  ok            True                  False
-   LIN           84.62               13            1.24              4.60        528.37                20.67         0.542            pass              0.314             38.8                           0.562                0.06              0.291                  ok            True                  False
-   KHC           90.00               10            2.17              0.38         25.19                33.49         0.534            pass              0.374             17.9                           0.467               -1.08              0.215                  ok            True                  False
-  ORLY          100.00               11            1.64              1.08         94.14                20.56         0.529            pass              0.507             16.0                           0.324                0.38              0.280                  ok            True                  False
-  AAPL           96.00               25            0.80              1.99        353.15                28.25         0.528            pass              0.699             48.7                           0.642               -0.46              0.110                  ok            True                  False
-  CTAS           95.00               20            0.90              1.42        225.19                18.74         0.511            pass              0.553             11.7                           0.222               -0.17              0.225                  ok            True                  False
-   PEP           83.33               24            1.03              1.02        141.75                26.78         0.509            pass              0.323             29.8                           0.389               -3.89             -0.047                  ok            True                  False
- CMCSA           92.86               28            0.76              0.14         25.54                28.00         0.500 below_threshold              0.659             48.7                           0.353               -0.76              0.176                  ok            True                  False
-    ZS           84.44               45            0.46              0.84        260.10                88.36         0.590            pass              0.636             86.2                           0.665               35.85              3.521                  ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
+  ROST           86.67               15            1.88              2.85        215.29                45.27         0.572          pass              0.305             12.4                           0.328               -4.73             -0.247                  ok            True                  False
+  MDLZ          100.00               16            1.13              0.53         66.73                20.81         0.546          pass              0.517              7.4                           0.205               -1.98              0.037                  ok            True                  False
+  PANW           82.86               35            1.28              3.61        402.41                76.09         0.545          pass              0.509             70.6                           0.636               26.17              2.232                  ok            True                  False
+   LIN           84.62               13            1.25              4.62        528.36                20.67         0.541          pass              0.313             38.4                           0.569                0.05              0.291                  ok            True                  False
+  AAPL           96.00               25            0.77              1.91        353.18                28.25         0.530          pass              0.706             50.8                           0.657               -0.43              0.112                  ok            True                  False
+  ORLY          100.00               11            1.73              1.14         94.11                20.56         0.524          pass              0.493             11.4                           0.314                0.29              0.276                  ok            True                  False
+ CMCSA           95.83               24            0.94              0.17         25.53                28.00         0.518          pass              0.656             36.9                           0.291               -0.94              0.168                  ok            True                  False
+   PEP           86.96               23            1.05              1.05        141.74                26.78         0.517          pass              0.408             27.9                           0.390               -3.92             -0.048                  ok            True                  False
+  CTAS           95.00               20            0.88              1.39        225.20                18.74         0.512          pass              0.559             13.7                           0.222               -0.15              0.226                  ok            True                  False
+   EXC           84.21               19            1.02              0.33         45.79                16.80         0.500          pass              0.281             19.7                           0.375               -2.15             -0.002                  ok            True                  False
+  VRSK           80.65               31            0.92              1.31        202.70                36.86         0.500          pass              0.276             22.9                           0.256               -5.34             -0.220                  ok            True                  False
+   TRI           76.92               13            1.96              1.48        107.15                59.09         0.621          pass              0.175             30.8                           0.383               -1.80              0.464                  ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot              event_type                                                                                                                                                                                                                                                                                                                                                                                                                                   detail
+2026-12-01T14:55:06.108772-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                          {"reason": "already_processed"}
 2026-12-01T14:50:06.640159-05:00       entry_1500                   entry {"allocated_cash": 48840.0, "asset_type": "option", "contract_symbol": "PANW270115C00400000", "contracts": 16, "early_entry_score": 0.484, "entry_mode": "regular", "entry_option_price": 30.525, "execution_mode": "option", "matched_signals": 34, "option_liquidity_status": "ok", "option_open_interest": 3064.0, "option_spread_pct": 3.11, "option_volume": 252.0, "success_rate": 82.35, "ticker": "PANW", "timing_score": 0.546}
 2026-12-01T14:50:06.640159-05:00       entry_1500 entry_candidate_skipped                                                                                                                                                                                               {"early_entry_score": 0.305, "option_liquidity_status": "low_volume", "option_open_interest": 191.0, "option_spread_pct": 13.59, "option_volume": 1.0, "reason": "no_trade_low_option_liquidity", "ticker": "ROST", "timing_score": 0.571}
 2026-12-01T14:50:06.640159-05:00       entry_1500 entry_candidate_skipped                                                                                                                                                                   {"early_entry_score": 0.199, "option_liquidity_status": "low_open_interest,low_volume,wide_spread", "option_open_interest": 12.0, "option_spread_pct": 17.39, "option_volume": 1.0, "reason": "no_trade_low_option_liquidity", "ticker": "TRI", "timing_score": 0.618}
@@ -78,7 +79,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-01T11:50:05.328031-05:00 early_entry_1150      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-01T11:45:06.148982-05:00 early_entry_1145      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-01T11:40:04.958579-05:00 early_entry_1140      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-01T11:35:06.940209-05:00 early_entry_1135      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -88,27 +88,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261201145006)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261201145506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261201145006)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261201145506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261201145006)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261201145506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261201145006)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261201145506)
 
 </details>
