@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-01 10:59:01 EST`
+Latest checkpoint (ET): `2026-12-01 11:05:02 EST`
 Last slot: `manage_1100`
 
 ## Alpaca Paper Account
@@ -45,6 +45,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot         event_type                                                                                                                                                        detail
+2026-12-01T11:05:02.940947-05:00 early_entry_1105 early_entry_shadow                                                                                         {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-01T10:59:01.200846-05:00 early_entry_1055 early_entry_shadow                                                                                         {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-01T10:52:51.096614-05:00 early_entry_1050 early_entry_shadow                                                                                         {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-01T10:46:40.819466-05:00 early_entry_1045 early_entry_shadow                                                                                         {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -64,5 +65,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-11-30T11:47:55.262965-05:00 early_entry_1145 early_entry_shadow                                                                                         {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-11-30T11:41:46.637650-05:00 early_entry_1140 early_entry_shadow                                                                                         {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-11-30T11:35:38.440004-05:00 early_entry_1135 early_entry_shadow                                                                                         {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-11-30T11:29:32.643972-05:00 early_entry_1125 early_entry_shadow                                                                                         {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
