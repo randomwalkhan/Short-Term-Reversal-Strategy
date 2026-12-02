@@ -1,13 +1,13 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-02 15:40:12 EST`
-Last slot: `manage_1530`
+Latest checkpoint (ET): `2026-12-02 15:45:16 EST`
+Last slot: `manual`
 
 ## Alpaca Paper Account
 
 - Status: `ACTIVE`
 - Cash: `$75,062.06`
-- Portfolio value: `$78,662.06`
+- Portfolio value: `$78,682.06`
 - Strategy capital cap: `$10,000.00`
 - Options level: `3`
 
@@ -15,7 +15,7 @@ Last slot: `manage_1530`
 
 ```text
 ticker status entry_mode    contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-   APP   open    regular APP270115C00420000          1                37.1                 35.35          bid_ask_mid                      35.35                    True          3535.0          -175.0              -4.716981                   0
+   APP   open    regular APP270115C00420000          1                37.1                  37.1          bid_ask_mid                       37.1                    True          3710.0   -4.547474e-13          -1.225734e-14                   0
 ```
 
 ## Closed Trades
