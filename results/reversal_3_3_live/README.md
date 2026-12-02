@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-02 15:45:06 EST`
-Last processed slot: `manual`
+Latest checkpoint (ET): `2026-12-02 15:50:01 EST`
+Last processed slot: `manage_1600`
 
 ## Active Configuration
 
@@ -28,16 +28,16 @@ Last processed slot: `manual`
 ## Portfolio Snapshot
 
 - Cash: `$49,905.80`
-- Equity: `$94,305.80`
+- Equity: `$93,885.80`
 - Realized PnL: `$83,945.80`
-- Unrealized PnL: `$360.00`
+- Unrealized PnL: `$-60.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode         instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-   APP     option         option APP270115C00420000       2026-12-02                   0     12     44040.0                 44400.0         36.7           37.0      422.98        423.67          bid_ask_mid                       37.0                bid_ask_mid                    True           360.0                   0.82          90.0               40              1.13         60.39           59.39                  118.0                1454.0           30.0               0.07                      ok
+   APP     option         option APP270115C00420000       2026-12-02                   0     12     44040.0                 43980.0         36.7          36.65      422.98        422.65          bid_ask_mid                      36.65                bid_ask_mid                    True           -60.0                  -0.14          90.0               40              1.13         60.39           59.94                  118.0                1454.0           30.0               0.07                      ok
 ```
 
 ## Today's Closed Trades (2026-12-02)
@@ -51,18 +51,18 @@ ticker asset_type execution_mode          instrument  units entry_trade_date_et 
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day     trend_health_status  call_candidate  early_entry_candidate
-   APP           88.37               43            0.91              2.73        426.65               118.00         0.726          pass              0.683             62.4                           0.668                6.26              1.071                      ok            True                   True
-   TXN           80.00               10            2.74              5.66        292.57                87.32         0.704          pass              0.152             27.1                           0.272               -3.02             -0.068                      ok            True                  False
-  NXPI           85.71               14            2.55              4.82        268.20                65.51         0.609          pass              0.310             23.3                           0.167                4.30              0.590                      ok            True                  False
-  CDNS           81.82               22            1.94              4.24        310.31                56.99         0.570          pass              0.309             41.0                           0.483               -0.29              0.190                      ok            True                  False
-  SOXL           62.96               27            5.05              1.61         44.98               318.02         0.964          pass              0.381             57.0                           0.467              -11.63             -1.169                      ok           False                  False
-  NVDA           72.22               18            2.30              2.51        155.34               128.46         0.812          pass              0.285             50.1                           0.532               -1.69              0.416                      ok           False                  False
-  DRAM           62.50               32            1.20              0.36         42.73               137.77         0.810          pass              0.435             69.2                           0.382                8.82              0.987                      ok           False                  False
-    MU           69.23               39            0.52              2.68        730.43               141.08         0.793          pass              0.533             86.7                           0.385                2.15              0.236                      ok           False                  False
-  MRVL           80.49               41            0.05              0.05        153.65               131.74         0.778          pass              0.589             99.5                           0.611                3.27              0.630                      ok           False                  False
-  MPWR           61.90               21            2.65             26.49       1414.42               126.99         0.746          pass              0.293             48.3                           0.502                5.36              0.670                      ok           False                  False
-   ADI           87.50                8            3.91             10.10        364.86               106.65         0.730          pass              0.283              3.3                           0.176               -7.54             -0.795 downtrend_blocked_slope           False                  False
-  LRCX           68.00               25            2.76              3.99        205.10               116.40         0.703          pass              0.321             50.2                           0.450               -4.55             -0.389                      ok           False                  False
+   APP           90.00               40            1.17              3.49        426.32               118.00         0.731          pass              0.695             51.9                           0.500                5.99              1.060                      ok            True                  False
+  NXPI           87.50               16            2.44              4.61        268.29                65.51         0.605          pass              0.380             26.7                           0.182                4.42              0.595                      ok            True                  False
+   BKR           83.87               31            0.75              0.26         49.41                47.90         0.571          pass              0.300              0.0                           0.273                3.56              0.507                      ok            True                  False
+  PYPL           96.77               31            0.91              0.38         59.48                36.78         0.510          pass              0.734             47.6                           0.304                1.70              0.547                      ok            True                  False
+  PCAR           83.33               18            1.56              1.21        110.14                32.88         0.510          pass              0.210              5.7                           0.169                4.13              0.659                      ok            True                  False
+  SOXL           62.96               27            5.10              1.63         44.97               318.02         0.963          pass              0.380             56.6                           0.478              -11.68             -1.171                      ok           False                  False
+  NVDA           72.22               18            2.30              2.52        155.34               128.46         0.811          pass              0.284             49.9                           0.579               -1.70              0.416                      ok           False                  False
+  DRAM           62.50               32            1.25              0.37         42.72               137.77         0.809          pass              0.431             68.0                           0.386                8.77              0.985                      ok           False                  False
+    MU           69.23               39            0.60              3.09        730.25               141.08         0.789          pass              0.526             84.7                           0.378                2.07              0.232                      ok           False                  False
+  MPWR           65.00               20            2.76             27.57       1413.95               126.99         0.748          pass              0.280             46.2                           0.499                5.24              0.665                      ok           False                  False
+   ADI           87.50                8            3.92             10.12        364.85               106.65         0.729          pass              0.285              4.2                           0.171               -7.54             -0.796 downtrend_blocked_slope           False                  False
+   TXN           77.78                9            2.79              5.75        292.53                87.32         0.706          pass              0.148             25.9                           0.244               -3.07             -0.070                      ok           False                  False
 ```
 
 ## Recent Events
@@ -88,27 +88,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261202154506)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261202155001)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261202154506)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261202155001)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261202154506)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261202155001)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261202154506)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261202155001)
 
 </details>
