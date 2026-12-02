@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-02 16:15:40 EST`
-Last slot: `share_ext_1615`
+Latest checkpoint (ET): `2026-12-02 16:20:44 EST`
+Last slot: `share_ext_1620`
 
 ## Alpaca Paper Account
 
@@ -15,7 +15,7 @@ Last slot: `share_ext_1615`
 
 ```text
 ticker status entry_mode    contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-   APP   open    regular APP270115C00420000          1                37.1                 37.65          bid_ask_mid                      37.65                    True          3765.0            55.0                1.48248                   0
+   APP   open    regular APP270115C00420000          1                37.1                 37.85          bid_ask_mid                      37.85                    True          3785.0            75.0               2.021563                   0
 ```
 
 ## Closed Trades
