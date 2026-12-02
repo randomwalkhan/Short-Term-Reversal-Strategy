@@ -1,8 +1,39 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 93945.80035667421,
-  "positions": [],
+  "cash": 49905.800356674205,
+  "positions": [
+    {
+      "position_id": "APP_20261202T145004",
+      "ticker": "APP",
+      "asset_type": "option",
+      "execution_mode": "option",
+      "contract_symbol": "APP270115C00420000",
+      "expiry": "2027-01-15",
+      "strike": 420.0,
+      "entry_timestamp": "2026-12-02T14:50:04.567341-05:00",
+      "entry_trade_date": "2026-12-02",
+      "entry_slot": "entry_1500",
+      "entry_spot": 422.9750061035156,
+      "entry_option_price": 36.7,
+      "entry_bid": 35.5,
+      "entry_ask": 37.9,
+      "entry_iv_pct": 60.391631439209014,
+      "contracts": 12,
+      "allocated_cash": 44040.00000000001,
+      "success_rate": 90.0,
+      "matched_signals": 40,
+      "current_drop_pct": 1.13,
+      "rolling_sigma_20d_pct": 118.0,
+      "planned_tp_day1": 42.205,
+      "planned_tp_day2": 42.205,
+      "planned_stop": 33.03,
+      "option_open_interest": 1454.0,
+      "option_volume": 30.0,
+      "option_spread_pct": 0.06539509536784736,
+      "option_liquidity_status": "ok"
+    }
+  ],
   "processed_slots": {
     "2026-03-24": [
       "manage_1330",
@@ -5574,7 +5605,9 @@
     "2026-12-01": [
       "entry_1500"
     ],
-    "2026-12-02": []
+    "2026-12-02": [
+      "entry_1500"
+    ]
   },
   "start_date": "2026-03-24"
 }
