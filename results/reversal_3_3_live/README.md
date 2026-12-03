@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-03 16:00:06 EST`
+Latest checkpoint (ET): `2026-12-03 16:05:06 EST`
 Last processed slot: `manage_1600`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `manage_1600`
 ## Portfolio Snapshot
 
 - Cash: `$45,266.80`
-- Equity: `$89,426.80`
+- Equity: `$89,254.30`
 - Realized PnL: `$79,541.80`
-- Unrealized PnL: `$-115.00`
+- Unrealized PnL: `$-287.50`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  AMGN     option         option AMGN270115C00480000       2026-12-03                   0     23     44275.0                 44160.0        19.25           19.2      477.92        477.66          bid_ask_mid                       19.2                bid_ask_mid                    True          -115.0                  -0.26         100.0               14              0.93         31.53           31.71                  35.54                 927.0           68.0               0.08                      ok
+  AMGN     option         option AMGN270115C00480000       2026-12-03                   0     23     44275.0                 43987.5        19.25          19.12      477.92        477.66          bid_ask_mid                      19.12                bid_ask_mid                    True          -287.5                  -0.65         100.0               14              0.93         31.53           31.48                  35.54                 927.0           68.0               0.08                      ok
 ```
 
 ## Today's Closed Trades (2026-12-03)
@@ -49,21 +49,7 @@ ticker asset_type execution_mode         instrument  units entry_trade_date_et e
 
 ## Current Screener Snapshot
 
-```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  AMGN          100.00               13            1.01              3.42        480.94                35.54         0.612          pass              0.588             35.6                           0.359                8.20              0.981                  ok            True                  False
-  ABNB           88.46               26            1.16              1.50        183.68                56.95         0.600          pass              0.567             58.2                           0.583                1.09              0.575                  ok            True                  False
-  PYPL          100.00               16            1.65              0.68         58.70                36.83         0.549          pass              0.624             43.0                           0.597                0.22              0.654                  ok            True                  False
-   MAR          100.00               20            0.76              2.28        426.18                21.78         0.546          pass              0.655             44.6                           0.250               -0.30              0.271                  ok            True                  False
-  SHOP           85.29               34            1.15              1.15        142.07                67.83         0.546          pass              0.558             67.4                           0.574                1.08              0.781                  ok            True                  False
-  SBUX           96.43               28            0.58              0.45        109.82                34.97         0.537          pass              0.763             63.0                           0.419                0.24              0.431                  ok            True                  False
-  AMZN           82.61               23            1.42              2.61        261.35                45.41         0.522          pass              0.355             48.9                           0.539               -3.36              0.114                  ok            True                  False
-  IDXX          100.00               24            1.18              5.94        718.37                33.45         0.517          pass              0.723             59.4                           0.752                2.00              0.451                  ok            True                  False
-  GILD           89.47               19            1.39              1.70        173.48                30.49         0.516          pass              0.473             36.2                           0.231                1.66              0.406                  ok            True                  False
-  VRTX           92.31               26            1.32              4.98        537.74                40.09         0.509          pass              0.631             48.3                           0.471               -0.69              0.005                  ok            True                  False
-  NVDA           68.97               29            0.82              0.87        151.35               127.91         0.821          pass              0.452             81.1                           0.767               -0.17              0.571                  ok           False                  False
-  INSM           85.11               47            0.03              0.03        170.59                83.10         0.704          pass              0.557             50.0                           0.449               42.36              2.974                  ok           False                  False
-```
+_None_
 
 ## Recent Events
 
@@ -88,27 +74,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261203160006)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261203160506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261203160006)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261203160506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261203160006)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261203160506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261203160006)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261203160506)
 
 </details>
