@@ -11053,3 +11053,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-02T14:48:11.292873-05:00,2026-12-02,entry_1500,entry_order_submitted,"{""alpaca_order_id"": ""eab6c93f-bf8a-463b-b564-1b85e64de608"", ""contract_symbol"": ""APP270115C00420000"", ""contracts"": 1, ""entry_mode"": ""regular"", ""limit_price"": ""37.90"", ""ticker"": ""APP""}"
 2026-12-02T14:54:36.280812-05:00,2026-12-02,entry_1500,entry_filled,"{""contract_symbol"": ""APP270115C00420000"", ""contracts"": 1, ""filled_price"": 37.1, ""ticker"": ""APP""}"
 2026-12-03T09:49:03.510305-05:00,2026-12-03,manage_1000,exit_order_submitted,"{""alpaca_order_id"": ""bce8dbd9-8dc8-4596-83cb-3bf8efcc48a8"", ""contract_symbol"": ""APP270115C00420000"", ""limit_price"": ""28.70"", ""reason"": ""stop_loss_hit_at_scan"", ""ticker"": ""APP""}"
+2026-12-03T10:04:16.137825-05:00,2026-12-03,early_entry_1000,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
