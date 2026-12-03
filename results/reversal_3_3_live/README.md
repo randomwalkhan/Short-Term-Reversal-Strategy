@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-03 14:00:05 EST`
+Latest checkpoint (ET): `2026-12-03 14:05:06 EST`
 Last processed slot: `manage_1400`
 
 ## Active Configuration
@@ -48,18 +48,18 @@ ticker asset_type execution_mode         instrument  units entry_trade_date_et e
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  AMGN          100.00               11            1.20              4.04        480.67                35.54         0.614          pass              0.540             23.9                           0.364                8.00              0.972                  ok            True                  False
-  ABNB           88.00               25            1.50              1.93        183.49                56.95         0.586          pass              0.510             46.1                           0.475                0.75              0.559                  ok            True                  False
-  PYPL          100.00               16            1.64              0.68         58.70                36.83         0.549          pass              0.625             43.3                           0.411                0.22              0.654                  ok            True                  False
-  SHOP           80.00               25            1.98              1.97        141.71                67.83         0.547          pass              0.286             43.9                           0.255                0.23              0.743                  ok            True                  False
-  IDXX          100.00               10            2.21             11.14        716.15                33.45         0.545          pass              0.526             23.9                           0.381                0.94              0.403                  ok            True                  False
-  VRTX           90.00               20            1.44              5.46        537.53                40.09         0.537          pass              0.517             43.3                           0.514               -0.82             -0.001                  ok            True                  False
-  ORLY          100.00               10            1.63              1.06         92.62                19.76         0.532          pass              0.511             19.4                           0.298               -1.94             -0.044                  ok            True                  False
-  AMZN           80.95               21            1.49              2.74        261.30                45.41         0.529          pass              0.291             46.4                           0.417               -3.43              0.111                  ok            True                  False
-  GILD           90.00               20            1.33              1.62        173.51                30.49         0.514          pass              0.502             39.1                           0.299                1.72              0.409                  ok            True                  False
-  MDLZ          100.00               23            0.63              0.29         66.83                18.27         0.505          pass              0.700             54.3                           0.595               -0.05              0.107                  ok            True                  False
-  NVDA           71.43               28            1.27              1.35        151.14               127.91         0.809          pass              0.414             70.9                           0.527               -0.61              0.550                  ok           False                  False
-  UPRO           83.33               36            0.36              0.32        127.51                95.64         0.725          pass              0.607             90.9                           0.634                1.43              0.982                  ok           False                  False
+  AMGN          100.00               14            0.97              3.27        481.00                35.54         0.609          pass              0.603             38.4                           0.469                8.24              0.982                  ok            True                  False
+  ABNB           88.46               26            1.32              1.71        183.59                56.95         0.590          pass              0.548             52.3                           0.501                0.93              0.568                  ok            True                  False
+  SHOP           81.48               27            1.70              1.70        141.83                67.83         0.552          pass              0.363             51.7                           0.301                0.51              0.755                  ok            True                  False
+  PYPL          100.00               16            1.66              0.69         58.70                36.83         0.548          pass              0.623             42.7                           0.433                0.21              0.653                  ok            True                  False
+  ORLY          100.00               11            1.46              0.95         92.67                19.76         0.535          pass              0.544             27.9                           0.404               -1.77             -0.036                  ok            True                  False
+  AMZN           82.61               23            1.39              2.55        261.38                45.41         0.524          pass              0.359             50.0                           0.463               -3.33              0.115                  ok            True                  False
+  VRTX           92.00               25            1.33              5.02        537.72                40.09         0.514          pass              0.615             47.9                           0.552               -0.70              0.004                  ok            True                  False
+  MDLZ          100.00               23            0.59              0.28         66.84                18.27         0.507          pass              0.709             57.1                           0.619               -0.01              0.108                  ok            True                  False
+  GILD           91.30               23            1.19              1.45        173.59                30.49         0.505          pass              0.576             45.7                           0.341                1.87              0.416                  ok            True                  False
+  NVDA           71.43               28            1.25              1.32        151.15               127.91         0.810          pass              0.415             71.4                           0.536               -0.59              0.551                  ok           False                  False
+  UPRO           81.58               38            0.18              0.16        127.58                95.64         0.722          pass              0.587             95.4                           0.696                1.61              0.990                  ok           False                  False
+  INSM           85.11               47            0.01              0.01        170.60                83.10         0.706          pass              0.587             60.0                           0.402               42.40              2.975                  ok           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261203140005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261203140506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261203140005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261203140506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261203140005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261203140506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261203140005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261203140506)
 
 </details>
