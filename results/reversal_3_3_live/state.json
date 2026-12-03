@@ -1,8 +1,39 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 89541.80035667421,
-  "positions": [],
+  "cash": 45266.80035667421,
+  "positions": [
+    {
+      "position_id": "AMGN_20261203T145004",
+      "ticker": "AMGN",
+      "asset_type": "option",
+      "execution_mode": "option",
+      "contract_symbol": "AMGN270115C00480000",
+      "expiry": "2027-01-15",
+      "strike": 480.0,
+      "entry_timestamp": "2026-12-03T14:50:04.681630-05:00",
+      "entry_trade_date": "2026-12-03",
+      "entry_slot": "entry_1500",
+      "entry_spot": 477.9200134277344,
+      "entry_option_price": 19.25,
+      "entry_bid": 18.5,
+      "entry_ask": 20.0,
+      "entry_iv_pct": 31.52839468383788,
+      "contracts": 23,
+      "allocated_cash": 44275.0,
+      "success_rate": 100.0,
+      "matched_signals": 14,
+      "current_drop_pct": 0.93,
+      "rolling_sigma_20d_pct": 35.54,
+      "planned_tp_day1": 22.1375,
+      "planned_tp_day2": 22.1375,
+      "planned_stop": 17.325,
+      "option_open_interest": 927.0,
+      "option_volume": 68.0,
+      "option_spread_pct": 0.07792207792207792,
+      "option_liquidity_status": "ok"
+    }
+  ],
   "processed_slots": {
     "2026-03-24": [
       "manage_1330",
@@ -5577,7 +5608,9 @@
     "2026-12-02": [
       "entry_1500"
     ],
-    "2026-12-03": []
+    "2026-12-03": [
+      "entry_1500"
+    ]
   },
   "start_date": "2026-03-24"
 }
