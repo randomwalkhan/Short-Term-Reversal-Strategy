@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-04 15:00:06 EST`
+Latest checkpoint (ET): `2026-12-04 15:05:03 EST`
 Last processed slot: `entry_1500`
 
 ## Active Configuration
@@ -37,7 +37,7 @@ Last processed slot: `entry_1500`
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  QCOM     option         option QCOM270115C00170000       2026-12-04                   0     50     49500.0                 48750.0          9.9           9.75      165.36        165.03          bid_ask_mid                       9.75                bid_ask_mid                    True          -750.0                  -1.52         84.21               19              2.17         52.67           52.75                  73.82                4664.0          106.0               0.02                      ok
+  QCOM     option         option QCOM270115C00170000       2026-12-04                   0     50     49500.0                 48750.0          9.9           9.75      165.36        164.39          bid_ask_mid                       9.75                bid_ask_mid                    True          -750.0                  -1.52         84.21               19              2.17         52.67           54.03                  73.82                4664.0          106.0               0.02                      ok
 ```
 
 ## Today's Closed Trades (2026-12-04)
@@ -50,25 +50,26 @@ ticker asset_type execution_mode          instrument  units entry_trade_date_et 
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score   timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-    ZS           81.82               22            2.34              4.95        300.63                96.13         0.633            pass              0.304             37.5                           0.351               43.74              3.952                  ok            True                  False
-  QCOM           82.35               17            2.37              2.80        167.83                73.82         0.579            pass              0.315             49.1                           0.366                2.43              0.658                  ok            True                  False
-  CRWD           80.00               25            2.14              4.07        269.87                87.35         0.579            pass              0.285             42.5                           0.298                9.18              1.669                  ok            True                  False
-  ABNB           90.91               33            0.75              0.96        181.77                54.05         0.578            pass              0.667             55.0                           0.373                4.64              0.752                  ok            True                  False
-   AEP           93.33               15            0.52              0.48        130.10                17.24         0.567            pass              0.494             16.0                           0.235                3.72              0.384                  ok            True                  False
-   HON           93.75               16            1.47              2.45        236.27                36.92         0.547            pass              0.461              0.0                           0.176                7.34              0.976                  ok            True                  False
-  CHTR           81.40               43            0.56              0.60        150.71                68.09         0.519            pass              0.529             80.1                           0.761               12.72              1.759                  ok            True                  False
-  ODFL           93.75               16            1.71              2.22        184.48                37.34         0.510            pass              0.497             13.3                           0.265                5.02              0.931                  ok            True                  False
-   APP           90.48               21            2.83              7.94        397.43               117.82         0.505            pass              0.554             50.3                           0.774                2.76              1.246                  ok            True                  False
-   BKR           80.77               26            1.12              0.39         49.24                43.55         0.505            pass              0.324             48.8                           0.520                4.68              0.912                  ok            True                  False
-  PYPL           96.67               30            0.93              0.38         57.73                35.14         0.500 below_threshold              0.613             10.0                           0.196                1.74              0.697                  ok            True                  False
-   ADI           76.92               13            2.64              6.77        362.99               108.26         0.726            pass              0.223             43.6                           0.464               -5.62              0.087                  ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
+  CRWD           81.48               27            1.87              3.55        270.10                87.35         0.584          pass              0.361             49.9                           0.387                9.48              1.682                  ok            True                  False
+  ABNB           90.32               31            0.93              1.19        181.67                54.05         0.580          pass              0.606             44.3                           0.323                4.45              0.744                  ok            True                  False
+   AEP           92.86               14            0.58              0.53        130.07                17.24         0.569          pass              0.455              9.5                           0.264                3.66              0.381                  ok            True                  False
+   HON           93.75               16            1.55              2.57        236.22                36.92         0.542          pass              0.464              1.1                           0.053                7.26              0.972                  ok            True                  False
+  AMZN           83.33               18            1.87              3.39        257.33                40.37         0.526          pass              0.270             25.0                           0.197               -1.33              0.309                  ok            True                  False
+  ODFL           92.31               13            1.88              2.44        184.38                37.34         0.517          pass              0.423              7.6                           0.210                4.83              0.923                  ok            True                  False
+   APP           85.71               14            3.56             10.00        396.54               117.82         0.502          pass              0.342             37.4                           0.599                1.99              1.212                  ok            True                  False
+   ADI           75.00               12            3.16              8.08        362.43               108.26         0.703          pass              0.182             32.7                           0.277               -6.12              0.063                  ok           False                  False
+    MU           58.33               24            3.85             20.51        752.31               140.27         0.633          pass              0.298             47.2                           0.465                5.99              1.606                  ok           False                  False
+    ZS           76.92               26            2.09              4.44        300.85                96.13         0.617          pass              0.300             44.0                           0.434               44.09              3.963                  ok           False                  False
+   TXN           85.71                7            3.98              8.22        291.11                88.12         0.612          pass              0.253             13.1                           0.170               -1.00              0.584                  ok           False                  False
+  DRAM           57.14               21            4.98              1.55         43.90               138.07         0.585          pass              0.241             36.4                           0.420               10.20              2.124                  ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot              event_type                                                                                                                                                                                                                                                                                                                                                                                                                              detail
+2026-12-04T15:05:03.200501-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
 2026-12-04T15:00:06.261216-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
 2026-12-04T14:55:06.069193-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
 2026-12-04T14:50:05.000683-05:00       entry_1500                   entry {"allocated_cash": 49500.0, "asset_type": "option", "contract_symbol": "QCOM270115C00170000", "contracts": 50, "early_entry_score": 0.39, "entry_mode": "regular", "entry_option_price": 9.9, "execution_mode": "option", "matched_signals": 19, "option_liquidity_status": "ok", "option_open_interest": 4664.0, "option_spread_pct": 2.02, "option_volume": 106.0, "success_rate": 84.21, "ticker": "QCOM", "timing_score": 0.58}
@@ -78,7 +79,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-04T11:55:06.970204-05:00 early_entry_1155      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-04T11:50:04.123928-05:00 early_entry_1150      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-04T11:45:06.089632-05:00 early_entry_1145      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-04T11:40:05.874547-05:00 early_entry_1140      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -88,27 +88,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261204150006)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261204150503)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261204150006)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261204150503)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261204150006)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261204150503)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261204150006)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261204150503)
 
 </details>
