@@ -7861,3 +7861,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-04T00:00:05.804720-05:00,2026-12-04,data_refresh,data_refresh,"{'saved': 91, 'empty': 2}"
 2026-12-04T09:50:05.940055-05:00,2026-12-04,manage_1000,exit,"{""asset_type"": ""option"", ""contract_symbol"": ""AMGN270115C00480000"", ""fill_price"": 23.625, ""pnl"": 10062.5, ""reason"": ""take_profit_day1_hit_at_scan"", ""return_pct"": 22.73, ""ticker"": ""AMGN""}"
 2026-12-04T10:00:04.918854-05:00,2026-12-04,early_entry_1000,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
+2026-12-04T10:05:06.049751-05:00,2026-12-04,early_entry_1005,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
