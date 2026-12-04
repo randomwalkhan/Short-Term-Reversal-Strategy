@@ -11102,3 +11102,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-04T14:50:04.143779-05:00,2026-12-04,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_volume"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""TXN""}"
 2026-12-04T14:56:12.401560-05:00,2026-12-04,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_volume"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""ADI""}"
 2026-12-04T15:02:18.682403-05:00,2026-12-04,entry_1500,entry_order_submitted,"{""alpaca_order_id"": ""3c2d8ef8-babb-4cb8-a822-ec383a530ab7"", ""contract_symbol"": ""CRWD270115C00267500"", ""contracts"": 2, ""entry_mode"": ""regular"", ""limit_price"": ""22.00"", ""ticker"": ""CRWD""}"
+2026-12-04T16:04:01.979707-05:00,2026-12-04,entry_1500,entry_not_filled,"{""contract_symbol"": ""CRWD270115C00267500"", ""status"": ""expired"", ""ticker"": ""CRWD""}"
