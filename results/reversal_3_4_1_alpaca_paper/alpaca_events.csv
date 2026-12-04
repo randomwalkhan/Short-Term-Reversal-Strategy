@@ -11077,3 +11077,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-03T15:31:36.709811-05:00,2026-12-03,entry_1500,entry_filled,"{""contract_symbol"": ""AMGN270115C00480000"", ""contracts"": 2, ""filled_price"": 20.0, ""ticker"": ""AMGN""}"
 2026-12-03T16:02:03.952979-05:00,2026-12-03,exit,exit_not_filled,"{""contract_symbol"": ""APP270115C00420000"", ""status"": ""expired"", ""ticker"": ""APP""}"
 2026-12-03T16:02:03.952979-05:00,2026-12-03,manage_1600,exit_order_submitted,"{""alpaca_order_id"": ""8d35765a-93db-4e3a-9bbc-063fee568a05"", ""contract_symbol"": ""APP270115C00420000"", ""limit_price"": ""25.60"", ""reason"": ""stop_loss_hit_at_scan"", ""ticker"": ""APP""}"
+2026-12-04T09:37:05.975033-05:00,2026-12-04,exit,exit_filled,"{""contract_symbol"": ""APP270115C00420000"", ""exit_price"": 25.6, ""pnl"": -1150.0, ""reason"": ""stop_loss_hit_at_scan"", ""ticker"": ""APP""}"
