@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-04 14:20:06 EST`
+Latest checkpoint (ET): `2026-12-04 14:25:03 EST`
 Last processed slot: `manage_1430`
 
 ## Active Configuration
@@ -48,18 +48,18 @@ ticker asset_type execution_mode          instrument  units entry_trade_date_et 
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-   ADI           82.35               17            2.28              5.85        363.38               108.26         0.728          pass              0.336             51.2                           0.552               -5.28              0.104                  ok            True                  False
-   TXN           80.00               10            2.90              5.98        292.07                88.12         0.651          pass              0.175             36.8                           0.468                0.12              0.635                  ok            True                  False
-    ZS           81.82               22            2.30              4.87        300.66                96.13         0.635          pass              0.308             38.6                           0.589               43.79              3.954                  ok            True                  False
-  CRWD           80.00               25            2.22              4.22        269.81                87.35         0.575          pass              0.279             40.5                           0.503                9.09              1.666                  ok            True                  False
-  QCOM           87.50               24            1.83              2.17        168.10                73.82         0.571          pass              0.532             60.5                           0.631                2.99              0.683                  ok            True                  False
- GOOGL           80.00               15            1.94              3.97        290.01                46.03         0.561          pass              0.176             28.8                           0.371                4.91              0.856                  ok            True                  False
-  ABNB           91.89               37            0.66              0.85        181.82                54.05         0.559          pass              0.734             60.3                           0.472                4.73              0.756                  ok            True                  False
-  GOOG           81.25               16            1.97              3.97        286.04                43.32         0.543          pass              0.197             23.2                           0.346                4.08              0.775                  ok            True                  False
-  AMZN           82.61               23            1.42              2.58        257.68                40.37         0.520          pass              0.337             42.9                           0.689               -0.88              0.330                  ok            True                  False
-   HON           93.10               29            0.75              1.25        236.79                36.92         0.511          pass              0.593             21.9                           0.371                8.13              1.009                  ok            True                  False
-   BKR           82.14               28            0.90              0.31         49.28                43.55         0.507          pass              0.405             59.0                           0.682                4.92              0.923                  ok            True                  False
-  NXPI           81.82               11            3.94              7.91        283.43                72.35         0.505          pass              0.184             26.1                           0.228                9.44              1.485                  ok            True                  False
+   ADI           81.25               16            2.41              6.16        363.25               108.26         0.726          pass              0.292             48.7                           0.578               -5.39              0.098                  ok            True                  False
+   TXN           80.00               10            2.92              6.01        292.05                88.12         0.650          pass              0.174             36.4                           0.491                0.10              0.634                  ok            True                  False
+  CRWD           83.33               30            1.69              3.21        270.24                87.35         0.578          pass              0.444             54.7                           0.581                9.68              1.690                  ok            True                  False
+  ABNB           91.18               34            0.71              0.90        181.79                54.05         0.575          pass              0.689             57.8                           0.463                4.69              0.754                  ok            True                  False
+  QCOM           87.50               24            1.85              2.19        168.09                73.82         0.570          pass              0.531             60.2                           0.666                2.97              0.682                  ok            True                  False
+ GOOGL           80.00               15            2.00              4.07        289.96                46.03         0.558          pass              0.170             26.9                           0.367                4.85              0.853                  ok            True                  False
+   HON           92.31               26            0.85              1.41        236.72                36.92         0.524          pass              0.523             11.8                           0.299                8.02              1.004                  ok            True                  False
+  AMZN           80.95               21            1.55              2.81        257.58                40.37         0.524          pass              0.265             37.8                           0.658               -1.01              0.324                  ok            True                  False
+  ODFL           94.12               17            1.58              2.05        184.55                37.34         0.513          pass              0.520             15.2                           0.277                5.16              0.937                  ok            True                  False
+   APP           84.62               13            3.61             10.12        396.49               117.82         0.505          pass              0.304             36.7                           0.655                1.94              1.210                  ok            True                  False
+   BKR           82.14               28            1.00              0.35         49.26                43.55         0.501          pass              0.390             54.4                           0.659                4.81              0.918                  ok            True                  False
+    MU           61.54               26            3.22             17.16        753.75               140.27         0.659          pass              0.340             55.8                           0.755                6.68              1.636                  ok           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261204142006)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261204142503)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261204142006)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261204142503)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261204142006)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261204142503)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261204142006)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261204142503)
 
 </details>
