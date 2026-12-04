@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-04 15:05:03 EST`
+Latest checkpoint (ET): `2026-12-04 15:10:05 EST`
 Last processed slot: `entry_1500`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `entry_1500`
 ## Portfolio Snapshot
 
 - Cash: `$50,104.30`
-- Equity: `$98,854.30`
+- Equity: `$98,229.30`
 - Realized PnL: `$89,604.30`
-- Unrealized PnL: `$-750.00`
+- Unrealized PnL: `$-1,375.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  QCOM     option         option QCOM270115C00170000       2026-12-04                   0     50     49500.0                 48750.0          9.9           9.75      165.36        164.39          bid_ask_mid                       9.75                bid_ask_mid                    True          -750.0                  -1.52         84.21               19              2.17         52.67           54.03                  73.82                4664.0          106.0               0.02                      ok
+  QCOM     option         option QCOM270115C00170000       2026-12-04                   0     50     49500.0                 48125.0          9.9           9.62      165.36        164.24          bid_ask_mid                       9.62                bid_ask_mid                    True         -1375.0                  -2.78         84.21               19              2.17         52.67           53.82                  73.82                4664.0          106.0               0.02                      ok
 ```
 
 ## Today's Closed Trades (2026-12-04)
@@ -51,24 +51,25 @@ ticker asset_type execution_mode          instrument  units entry_trade_date_et 
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  CRWD           81.48               27            1.87              3.55        270.10                87.35         0.584          pass              0.361             49.9                           0.387                9.48              1.682                  ok            True                  False
-  ABNB           90.32               31            0.93              1.19        181.67                54.05         0.580          pass              0.606             44.3                           0.323                4.45              0.744                  ok            True                  False
-   AEP           92.86               14            0.58              0.53        130.07                17.24         0.569          pass              0.455              9.5                           0.264                3.66              0.381                  ok            True                  False
-   HON           93.75               16            1.55              2.57        236.22                36.92         0.542          pass              0.464              1.1                           0.053                7.26              0.972                  ok            True                  False
-  AMZN           83.33               18            1.87              3.39        257.33                40.37         0.526          pass              0.270             25.0                           0.197               -1.33              0.309                  ok            True                  False
-  ODFL           92.31               13            1.88              2.44        184.38                37.34         0.517          pass              0.423              7.6                           0.210                4.83              0.923                  ok            True                  False
-   APP           85.71               14            3.56             10.00        396.54               117.82         0.502          pass              0.342             37.4                           0.599                1.99              1.212                  ok            True                  False
-   ADI           75.00               12            3.16              8.08        362.43               108.26         0.703          pass              0.182             32.7                           0.277               -6.12              0.063                  ok           False                  False
-    MU           58.33               24            3.85             20.51        752.31               140.27         0.633          pass              0.298             47.2                           0.465                5.99              1.606                  ok           False                  False
-    ZS           76.92               26            2.09              4.44        300.85                96.13         0.617          pass              0.300             44.0                           0.434               44.09              3.963                  ok           False                  False
-   TXN           85.71                7            3.98              8.22        291.11                88.12         0.612          pass              0.253             13.1                           0.170               -1.00              0.584                  ok           False                  False
-  DRAM           57.14               21            4.98              1.55         43.90               138.07         0.585          pass              0.241             36.4                           0.420               10.20              2.124                  ok           False                  False
+    ZS           80.00               35            1.24              2.64        301.62                96.13         0.613          pass              0.428             66.7                           0.703               45.34              4.002                  ok            True                  False
+  ABNB           90.32               31            0.92              1.18        181.68                54.05         0.580          pass              0.608             44.8                           0.307                4.46              0.744                  ok            True                  False
+   HON          100.00               12            1.64              2.72        236.15                36.92         0.568          pass              0.479              3.0                           0.140                7.16              0.968                  ok            True                  False
+  CRWD           84.62               39            1.15              2.18        270.68                87.35         0.553          pass              0.579             69.2                           0.661               10.29              1.715                  ok            True                  False
+  AMZN           83.33               18            1.89              3.42        257.32                40.37         0.525          pass              0.268             24.3                           0.193               -1.35              0.309                  ok            True                  False
+  CHTR           81.40               43            0.52              0.55        150.74                68.09         0.522          pass              0.534             81.7                           0.768               12.77              1.761                  ok            True                  False
+  ODFL           92.31               13            1.88              2.44        184.39                37.34         0.518          pass              0.423              7.7                           0.206                4.84              0.923                  ok            True                  False
+   APP           85.71               14            3.49              9.80        396.63               117.82         0.506          pass              0.346             38.7                           0.530                2.06              1.215                  ok            True                  False
+   ADI           75.00               12            3.14              8.04        362.45               108.26         0.704          pass              0.183             33.1                           0.252               -6.10              0.064                  ok           False                  False
+    MU           58.33               24            3.72             19.80        752.61               140.27         0.641          pass              0.304             49.0                           0.441                6.14              1.612                  ok           False                  False
+   TXN           87.50                8            3.80              7.85        291.27                88.12         0.618          pass              0.313             17.0                           0.166               -0.82              0.593                  ok           False                  False
+  DRAM           54.55               22            4.85              1.51         43.92               138.07         0.584          pass              0.253             38.1                           0.397               10.36              2.130                  ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot              event_type                                                                                                                                                                                                                                                                                                                                                                                                                              detail
+2026-12-04T15:10:05.191380-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
 2026-12-04T15:05:03.200501-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
 2026-12-04T15:00:06.261216-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
 2026-12-04T14:55:06.069193-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
@@ -78,7 +79,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-04T12:00:06.182518-05:00 early_entry_1200      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-04T11:55:06.970204-05:00 early_entry_1155      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-04T11:50:04.123928-05:00 early_entry_1150      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-04T11:45:06.089632-05:00 early_entry_1145      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -88,27 +88,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261204150503)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261204151005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261204150503)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261204151005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261204150503)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261204151005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261204150503)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261204151005)
 
 </details>
