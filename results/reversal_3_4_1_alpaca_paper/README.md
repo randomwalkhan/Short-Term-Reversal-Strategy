@@ -1,13 +1,13 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-04 04:37:51 EST`
-Last slot: `share_ext_0435`
+Latest checkpoint (ET): `2026-12-04 04:42:56 EST`
+Last slot: `share_ext_0440`
 
 ## Alpaca Paper Account
 
 - Status: `ACTIVE`
-- Cash: `$71,061.98`
-- Portfolio value: `$77,311.98`
+- Cash: `$71,061.94`
+- Portfolio value: `$77,311.94`
 - Strategy capital cap: `$10,000.00`
 - Options level: `3`
 
