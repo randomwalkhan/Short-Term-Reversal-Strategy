@@ -11124,3 +11124,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-07T11:50:46.694257-05:00,2026-12-07,early_entry_1150,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-07T11:56:55.500884-05:00,2026-12-07,early_entry_1155,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-07T14:49:46.897523-05:00,2026-12-07,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_volume"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""TXN""}"
+2026-12-07T14:55:58.856085-05:00,2026-12-07,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_volume"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""TXN""}"
