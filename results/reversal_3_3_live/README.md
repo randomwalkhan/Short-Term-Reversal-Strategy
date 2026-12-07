@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-07 11:55:03 EST`
+Latest checkpoint (ET): `2026-12-07 12:00:06 EST`
 Last processed slot: `manage_1200`
 
 ## Active Configuration
@@ -45,24 +45,25 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-   ADI           80.00               15            2.41              5.89        346.46               100.98         0.746          pass              0.189             27.0                           0.516               -1.55              0.227                  ok            True                  False
-   TXN           80.00               10            2.99              5.90        279.66                79.57         0.664          pass              0.112             15.4                           0.262                3.80              0.550                  ok            True                  False
-   LIN          100.00               10            1.02              3.77        527.31                18.26         0.580          pass              0.513             18.5                           0.273                4.44              0.339                  ok            True                  False
-  NXPI           84.62               13            3.00              5.65        266.18                70.15         0.567          pass              0.281             27.2                           0.410               10.79              1.340                  ok            True                  False
-   CEG           84.00               25            2.23              3.86        246.39                67.89         0.551          pass              0.342             26.7                           0.295                2.16              0.490                  ok            True                  False
-  FAST           95.24               21            0.93              0.35         54.18                25.77         0.542          pass              0.614             28.9                           0.423                6.35              0.517                  ok            True                  False
-  CDNS           83.87               31            1.11              2.28        291.64                55.19         0.540          pass              0.459             53.9                           0.612                2.76              0.168                  ok            True                  False
-    MU           80.00               10            6.93             35.27        711.96               122.53         0.540          pass              0.148             31.2                           0.689               13.82              1.641                  ok            True                  False
-  PANW           86.36               22            2.83              9.23        462.65                75.37         0.536          pass              0.416             37.7                           0.558               32.07              3.313                  ok            True                  False
-  VRTX           93.55               31            0.83              3.18        545.98                39.47         0.534          pass              0.691             45.6                           0.516                5.39              0.037                  ok            True                  False
-   WDC           82.35               17            5.41             11.95        310.52               103.61         0.522          pass              0.261             33.2                           0.615               14.41              1.779                  ok            True                  False
-   HON           93.10               29            0.65              1.06        232.28                30.83         0.509          pass              0.683             52.1                           0.441                8.74              0.810                  ok            True                  False
+   ADI           80.00               15            2.54              6.21        346.33               100.98         0.740          pass              0.177             23.1                           0.537               -1.68              0.221                  ok            True                  False
+   TXN           80.00               10            3.18              6.29        279.50                79.57         0.653          pass              0.095              9.8                           0.252                3.59              0.541                  ok            True                  False
+   CEG           81.82               22            2.36              4.10        246.29                67.89         0.560          pass              0.251             22.3                           0.277                2.02              0.484                  ok            True                  False
+  NXPI           84.62               13            3.29              6.18        265.95                70.15         0.550          pass              0.259             20.4                           0.415               10.47              1.327                  ok            True                  False
+  FAST           95.00               20            0.96              0.36         54.17                25.77         0.546          pass              0.602             26.8                           0.427                6.32              0.516                  ok            True                  False
+  CDNS           82.14               28            1.35              2.76        291.44                55.19         0.542          pass              0.364             44.1                           0.501                2.52              0.158                  ok            True                  False
+  VRTX           93.33               30            0.87              3.34        545.91                39.47         0.538          pass              0.671             42.9                           0.545                5.35              0.035                  ok            True                  False
+  PANW           86.36               22            3.11             10.17        462.25                75.37         0.520          pass              0.396             31.3                           0.493               31.68              3.300                  ok            True                  False
+   HON           92.31               26            0.82              1.33        232.17                30.83         0.517          pass              0.606             39.9                           0.431                8.56              0.802                  ok            True                  False
+   CSX           96.43               28            0.54              0.20         52.27                25.33         0.502          pass              0.701             43.6                           0.483                6.35              0.682                  ok            True                  False
+   WDC           81.25               16            5.86             12.96        310.09               103.61         0.501          pass              0.206             27.6                           0.603               13.86              1.757                  ok            True                  False
+  MPWR           68.18               22            2.71             25.38       1328.86               123.35         0.734          pass              0.261             35.8                           0.663               14.14              1.531                  ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot         event_type                                                                detail
+2026-12-07T12:00:06.030210-05:00 early_entry_1200 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-07T11:55:03.914709-05:00 early_entry_1155 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-07T11:50:05.876578-05:00 early_entry_1150 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-07T11:45:06.129783-05:00 early_entry_1145 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -72,7 +73,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-07T11:25:06.512879-05:00 early_entry_1125 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-07T11:20:05.134404-05:00 early_entry_1120 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-07T11:15:05.850407-05:00 early_entry_1115 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-07T11:10:06.866857-05:00 early_entry_1110 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -82,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261207115503)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261207120006)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261207115503)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261207120006)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261207115503)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261207120006)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261207115503)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261207120006)
 
 </details>
