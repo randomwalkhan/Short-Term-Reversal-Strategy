@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-08 15:40:05 EST`
-Last processed slot: `manage_1530`
+Latest checkpoint (ET): `2026-12-08 15:45:05 EST`
+Last processed slot: `manual`
 
 ## Active Configuration
 
@@ -28,17 +28,17 @@ Last processed slot: `manage_1530`
 ## Portfolio Snapshot
 
 - Cash: `$219.30`
-- Equity: `$97,014.30`
+- Equity: `$97,394.30`
 - Realized PnL: `$84,654.30`
-- Unrealized PnL: `$2,360.00`
+- Unrealized PnL: `$2,740.00`
 - Open positions: `2`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 49755.0        15.25          16.05      480.35        481.87          bid_ask_mid                      16.05                bid_ask_mid                    True          2480.0                   5.25        100.00               13              1.03         31.83           32.39                  30.47                1596.0           46.0               0.09                      ok
-  NXPI     option         option NXPI270115C00250000       2026-12-08                   0     24     47160.0                 47040.0        19.65          19.60      256.10        255.54          bid_ask_mid                      19.60                bid_ask_mid                    True          -120.0                  -0.25         91.89               37              0.84         50.09           50.66                  71.71                 579.0           20.0               0.10                      ok
+  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 50375.0        15.25          16.25      480.35        482.05          bid_ask_mid                      16.25                bid_ask_mid                    True          3100.0                   6.56        100.00               13              1.03         31.83           32.47                  30.47                1596.0           46.0               0.09                      ok
+  NXPI     option         option NXPI270115C00250000       2026-12-08                   0     24     47160.0                 46800.0        19.65          19.50      256.10        255.20          bid_ask_mid                      19.50                bid_ask_mid                    True          -360.0                  -0.76         91.89               37              0.84         50.09           50.98                  71.71                 579.0           20.0               0.10                      ok
 ```
 
 ## Today's Closed Trades (2026-12-08)
@@ -49,18 +49,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-   PEP           84.62               13            0.55              0.53        137.42                20.68         0.582          pass              0.341             46.5                           0.334               -1.32             -0.305                                 ok            True                  False
-  NXPI           91.43               35            1.02              1.84        257.47                71.71         0.569          pass              0.615             28.8                           0.290               -0.15              0.789                                 ok            True                  False
-   LIN          100.00               18            0.67              2.46        521.11                18.38         0.552          pass              0.665             52.2                           0.496                0.63              0.085                                 ok            True                  False
-  GOOG           80.00               30            0.77              1.54        283.32                43.43         0.528          pass              0.326             46.7                           0.318                0.88              0.334                                 ok            True                  False
-  VRTX           93.55               31            0.95              3.65        544.49                39.36         0.527          pass              0.734             60.1                           0.551                0.43             -0.148                                 ok            True                   True
-  GEHC           90.91               11            1.71              1.01         83.82                21.56         0.518          pass              0.354              1.4                           0.079                1.84              0.143                                 ok            True                  False
-  GILD           93.75               16            1.55              1.88        172.54                23.83         0.517          pass              0.464              1.8                           0.152                0.04             -0.187                                 ok            True                  False
-  PYPL          100.00               29            0.84              0.34         57.69                34.50         0.514          pass              0.734             52.0                           0.536                4.08              0.252                                 ok            True                  False
-  SOXL           67.65               34            1.47              0.34         33.21               279.10         0.950          pass              0.466             70.5                           0.517              -23.93             -0.142                                 ok           False                  False
-  NVDA           71.88               32            0.72              0.66        130.59               126.55         0.803          pass              0.393             55.4                           0.317              -21.16             -1.893 downtrend_blocked_slope_and_streak           False                  False
-   ADI           97.44               39            0.21              0.50        339.04               101.36         0.748          pass              0.879             70.2                           0.461              -10.33              0.049                                 ok           False                  False
-  MPWR           76.92               39            0.30              2.78       1306.09               122.82         0.736          pass              0.498             77.0                           0.451               -2.29              0.845                                 ok           False                  False
+  NXPI           91.18               34            1.10              1.99        257.41                71.71         0.570          pass              0.583             22.7                           0.224               -0.24              0.785                                 ok            True                  False
+   LIN          100.00               15            0.72              2.62        521.04                18.38         0.568          pass              0.637             49.0                           0.494                0.58              0.083                                 ok            True                  False
+  VRTX           94.29               35            0.78              3.00        544.77                39.36         0.513          pass              0.800             67.2                           0.639                0.60             -0.140                                 ok            True                   True
+  PYPL          100.00               29            0.88              0.36         57.69                34.50         0.511          pass              0.726             49.5                           0.509                4.03              0.250                                 ok            True                  False
+   KDP           88.57               35            0.52              0.13         34.73                38.43         0.507          pass              0.636             63.3                           0.547               -2.34             -0.246                                 ok            True                  False
+  GEHC           93.75               16            1.50              0.89         83.87                21.56         0.503          pass              0.497             13.4                           0.256                2.06              0.153                                 ok            True                  False
+  SOXL           65.62               32            1.98              0.46         33.16               279.10         0.945          pass              0.422             60.2                           0.464              -24.32             -0.166                                 ok           False                  False
+  NVDA           71.88               32            0.73              0.67        130.58               126.55         0.802          pass              0.391             54.7                           0.301              -21.16             -1.893 downtrend_blocked_slope_and_streak           False                  False
+   ADI           97.44               39            0.27              0.64        338.99               101.36         0.745          pass              0.855             62.3                           0.403              -10.39              0.046                                 ok           False                  False
+  MPWR           74.29               35            0.51              4.66       1305.28               122.82         0.743          pass              0.425             61.5                           0.386               -2.49              0.835                                 ok           False                  False
+    MU           66.67               33            1.33              6.31        675.42               124.07         0.725          pass              0.389             54.4                           0.501               -5.45              0.865                                 ok           False                  False
+  KLAC           74.29               35            0.49              0.48        139.97                95.67         0.666          pass              0.446             71.0                           0.581               -4.36              0.366                                 ok           False                  False
 ```
 
 ## Recent Events
@@ -86,27 +86,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208154005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208154505)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208154005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208154505)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208154005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208154505)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208154005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208154505)
 
 </details>
