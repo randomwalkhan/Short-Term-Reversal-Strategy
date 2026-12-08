@@ -2,7 +2,36 @@
   "blocked_trade_dates": [
     "2026-05-11"
   ],
-  "positions": [],
+  "positions": [
+    {
+      "allocated_cash": 3920.0000000000005,
+      "alpaca_entry_client_order_id": "rev-20261208145702-nxpi-regular",
+      "alpaca_entry_order_id": "6a278c02-6aac-44a3-93af-3a54ab01a86a",
+      "asset_type": "option",
+      "contract_symbol": "NXPI270115C00250000",
+      "contracts": 2,
+      "current_drop_pct": 1.11,
+      "early_entry_score": 0.582,
+      "entry_mode": "regular",
+      "entry_option_price": 19.6,
+      "entry_slot": "entry_1500",
+      "entry_spot": 255.39500427246094,
+      "entry_timestamp": "2026-12-08T14:57:02.250862-05:00",
+      "entry_trade_date": "2026-12-08",
+      "execution_mode": "alpaca_paper_option",
+      "expiry": "2027-01-15",
+      "matched_signals": 34,
+      "planned_stop": 17.64,
+      "planned_tp_day1": 22.54,
+      "planned_tp_day2": 22.54,
+      "position_id": "NXPI_20261208T145702",
+      "status": "entry_submitted",
+      "strike": 250.0,
+      "success_rate": 91.18,
+      "ticker": "NXPI",
+      "timing_score": 0.569
+    }
+  ],
   "start_date": "2026-03-24",
   "version": "3.5-alpaca-paper.1"
 }
