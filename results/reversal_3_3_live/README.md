@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-08 11:05:05 EST`
+Latest checkpoint (ET): `2026-12-08 11:10:06 EST`
 Last processed slot: `manage_1100`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `manage_1100`
 ## Portfolio Snapshot
 
 - Cash: `$47,379.30`
-- Equity: `$94,034.30`
+- Equity: `$95,506.80`
 - Realized PnL: `$84,654.30`
-- Unrealized PnL: `$-620.00`
+- Unrealized PnL: `$852.50`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 46655.0        15.25          15.05      480.35        482.39          bid_ask_mid                      15.05                bid_ask_mid                    True          -620.0                  -1.31         100.0               13              1.03         31.83           30.32                  30.47                1596.0           46.0               0.09                      ok
+  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 48127.5        15.25          15.52      480.35        482.71          bid_ask_mid                      15.52                bid_ask_mid                    True           852.5                    1.8         100.0               13              1.03         31.83           30.65                  30.47                1596.0           46.0               0.09                      ok
 ```
 
 ## Today's Closed Trades (2026-12-08)
@@ -48,24 +48,25 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-  UPRO           81.82               33            0.68              0.56        118.10                81.29         0.653          pass              0.286              6.3                           0.177               -1.84              0.144                                 ok            True                  False
-  MCHP           84.00               25            1.37              0.58         60.31                78.44         0.646          pass              0.317             15.3                           0.219               -2.43              0.553                                 ok            True                  False
-   LIN          100.00               11            0.96              3.51        520.65                18.38         0.580          pass              0.502             12.4                           0.267                0.33              0.072                                 ok            True                  False
-  NXPI           92.31               39            0.66              1.20        257.75                71.71         0.569          pass              0.689             36.7                           0.289                0.20              0.805                                 ok            True                  False
-  SBUX           94.12               17            1.09              0.83        108.88                28.39         0.549          pass              0.553             25.2                           0.176                1.59              0.225                                 ok            True                  False
-  FAST           95.24               21            0.97              0.36         52.89                27.30         0.528          pass              0.526              0.0                           0.161                0.89              0.178                                 ok            True                  False
-   HON           92.59               27            0.78              1.25        229.71                30.67         0.506          pass              0.504              1.4                           0.100                2.92              0.409                                 ok            True                  False
-  SOXL           64.29               28            3.78              0.88         32.98               279.10         0.926          pass              0.228              5.1                           0.214              -25.72             -0.250            downtrend_blocked_slope           False                  False
-  NVDA           73.33               30            1.21              1.11        130.40               126.55         0.795          pass              0.234              7.1                           0.220              -21.54             -1.915 downtrend_blocked_slope_and_streak           False                  False
-  DRAM           66.67               33            0.78              0.22         39.47               119.78         0.764          pass              0.297             22.5                           0.238               -0.81              1.173                                 ok           False                  False
-  MPWR           75.68               37            0.41              3.75       1305.67               122.82         0.741          pass              0.444             63.1                           0.439               -2.40              0.840                                 ok           False                  False
-   ADI           95.35               43            0.04              0.08        339.22               101.36         0.738          pass              0.861             62.5                           0.399              -10.18              0.057                                 ok           False                  False
+  MCHP           82.61               23            1.49              0.63         60.29                78.44         0.649          pass              0.246              8.2                           0.114               -2.55              0.547                                 ok            True                  False
+   KHC           90.00               10            0.68              0.12         25.63                30.64         0.623          pass              0.541             70.8                           0.609                3.24              0.094                                 ok            True                  False
+   LIN          100.00               11            0.87              3.18        520.80                18.38         0.586          pass              0.527             20.7                           0.311                0.43              0.076                                 ok            True                  False
+  NXPI           92.50               40            0.64              1.16        257.76                71.71         0.565          pass              0.707             39.1                           0.294                0.23              0.806                                 ok            True                  False
+  FAST           92.86               14            1.17              0.43         52.85                27.30         0.556          pass              0.425              0.0                           0.154                0.69              0.169                                 ok            True                  False
+  SBUX           93.75               16            1.25              0.96        108.83                28.39         0.544          pass              0.503             13.8                           0.112                1.42              0.218                                 ok            True                  False
+   HON           92.59               27            0.78              1.26        229.70                30.67         0.506          pass              0.502              0.7                           0.096                2.92              0.409                                 ok            True                  False
+  SOXL           64.29               28            3.60              0.84         33.00               279.10         0.929          pass              0.242              9.7                           0.142              -25.58             -0.242                                 ok           False                  False
+  NVDA           70.97               31            0.96              0.88        130.49               126.55         0.798          pass              0.307             29.0                           0.246              -21.34             -1.904 downtrend_blocked_slope_and_streak           False                  False
+  DRAM           67.65               34            0.66              0.18         39.48               119.78         0.766          pass              0.342             35.0                           0.306               -0.68              1.179                                 ok           False                  False
+  MPWR           72.73               33            0.67              6.15       1304.65               122.82         0.745          pass              0.347             39.6                           0.329               -2.65              0.828                                 ok           False                  False
+    MU           67.86               28            2.43             11.53        673.18               124.07         0.700          pass              0.208              6.0                           0.142               -6.51              0.814                                 ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot         event_type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                detail
+2026-12-08T11:10:06.630945-05:00 early_entry_1110 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-08T11:05:05.646705-05:00 early_entry_1105 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-08T11:00:06.177545-05:00 early_entry_1100 early_entry_shadow   {"contract_symbol": "VRTX270108C00540000", "current_drop_pct": 0.71, "early_entry_score": 0.746, "early_reclaim_pct": 70.4, "entry_ask": 22.7, "entry_bid": 18.3, "entry_mode": "early", "entry_option_price": 20.5, "hypothetical_budget": 23689.65, "hypothetical_contracts": 11, "matched_signals": 36, "option_liquidity_status": "low_open_interest,low_volume,wide_spread", "option_open_interest": 5.0, "option_spread_pct": 21.46, "option_volume": 2.0, "reason": "shadow_option_failed_liquidity", "recovery_stability_score": 0.64, "shadow_only": true, "success_rate": 91.67, "ticker": "VRTX", "timing_score": 0.507, "top_candidates": [{"current_drop_pct": 0.71, "early_entry_score": 0.746, "early_reclaim_pct": 70.4, "matched_signals": 36, "recovery_stability_score": 0.64, "success_rate": 91.67, "ticker": "VRTX", "timing_score": 0.507, "trend_health_status": "ok"}], "trend_health_status": "ok", "would_enter": false}
 2026-12-08T10:55:04.208466-05:00 early_entry_1055 early_entry_shadow {"contract_symbol": "VRTX270108C00540000", "current_drop_pct": 0.87, "early_entry_score": 0.746, "early_reclaim_pct": 63.7, "entry_ask": 22.7, "entry_bid": 18.3, "entry_mode": "early", "entry_option_price": 20.5, "hypothetical_budget": 23689.65, "hypothetical_contracts": 11, "matched_signals": 31, "option_liquidity_status": "low_open_interest,low_volume,wide_spread", "option_open_interest": 5.0, "option_spread_pct": 21.46, "option_volume": 2.0, "reason": "shadow_option_failed_liquidity", "recovery_stability_score": 0.556, "shadow_only": true, "success_rate": 93.55, "ticker": "VRTX", "timing_score": 0.532, "top_candidates": [{"current_drop_pct": 0.87, "early_entry_score": 0.746, "early_reclaim_pct": 63.7, "matched_signals": 31, "recovery_stability_score": 0.556, "success_rate": 93.55, "ticker": "VRTX", "timing_score": 0.532, "trend_health_status": "ok"}], "trend_health_status": "ok", "would_enter": false}
@@ -75,7 +76,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-08T10:35:05.750222-05:00 early_entry_1035 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-08T10:30:05.298606-05:00 early_entry_1030 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-08T10:25:05.659828-05:00 early_entry_1025 early_entry_shadow               {"contract_symbol": "VRTX270108C00540000", "current_drop_pct": 0.8, "early_entry_score": 0.799, "early_reclaim_pct": 66.7, "entry_ask": 20.8, "entry_bid": 18.2, "entry_mode": "early", "entry_option_price": 19.5, "hypothetical_budget": 23689.65, "hypothetical_contracts": 12, "matched_signals": 35, "option_liquidity_status": "low_open_interest,low_volume", "option_open_interest": 5.0, "option_spread_pct": 13.33, "option_volume": 6.0, "reason": "shadow_option_failed_liquidity", "recovery_stability_score": 0.801, "shadow_only": true, "success_rate": 94.29, "ticker": "VRTX", "timing_score": 0.512, "top_candidates": [{"current_drop_pct": 0.8, "early_entry_score": 0.799, "early_reclaim_pct": 66.7, "matched_signals": 35, "recovery_stability_score": 0.801, "success_rate": 94.29, "ticker": "VRTX", "timing_score": 0.512, "trend_health_status": "ok"}], "trend_health_status": "ok", "would_enter": false}
-2026-12-08T10:20:06.346533-05:00 early_entry_1020 early_entry_shadow             {"contract_symbol": "VRTX270108C00540000", "current_drop_pct": 0.83, "early_entry_score": 0.762, "early_reclaim_pct": 65.4, "entry_ask": 20.8, "entry_bid": 18.2, "entry_mode": "early", "entry_option_price": 19.5, "hypothetical_budget": 23689.65, "hypothetical_contracts": 12, "matched_signals": 32, "option_liquidity_status": "low_open_interest,low_volume", "option_open_interest": 5.0, "option_spread_pct": 13.33, "option_volume": 6.0, "reason": "shadow_option_failed_liquidity", "recovery_stability_score": 0.787, "shadow_only": true, "success_rate": 93.75, "ticker": "VRTX", "timing_score": 0.528, "top_candidates": [{"current_drop_pct": 0.83, "early_entry_score": 0.762, "early_reclaim_pct": 65.4, "matched_signals": 32, "recovery_stability_score": 0.787, "success_rate": 93.75, "ticker": "VRTX", "timing_score": 0.528, "trend_health_status": "ok"}], "trend_health_status": "ok", "would_enter": false}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208110505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208111006)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208110505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208111006)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208110505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208111006)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208110505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208111006)
 
 </details>
