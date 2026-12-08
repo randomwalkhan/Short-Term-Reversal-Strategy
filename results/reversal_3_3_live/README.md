@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-08 09:35:01 EST`
+Latest checkpoint (ET): `2026-12-08 09:40:05 EST`
 Last processed slot: `manage_0930`
 
 ## Active Configuration
@@ -37,7 +37,7 @@ Last processed slot: `manage_0930`
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 51925.0        15.25          16.75      480.35        479.38     last_price_stale                        NaN                unavailable                   False          4650.0                   9.84         100.0               13              1.03         31.83            1.56                  30.47                1596.0           46.0               0.09                      ok
+  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 51925.0        15.25          16.75      480.35        480.73     last_price_stale                        NaN                unavailable                   False          4650.0                   9.84         100.0               13              1.03         31.83            1.56                  30.47                1596.0           46.0               0.09                      ok
 ```
 
 ## Today's Closed Trades (2026-12-08)
@@ -47,19 +47,19 @@ _None_
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day     trend_health_status  call_candidate  early_entry_candidate
-  AMGN          100.00               22            0.60              2.01        480.40                30.73         0.591          pass              0.627             29.4                           0.373                6.54              0.479                      ok            True                  False
-   CSX          100.00               13            1.30              0.47         51.48                22.29         0.553          pass              0.544             23.0                           0.205                2.59              0.385                      ok            True                  False
-   AEP           93.33               15            0.69              0.62        128.09                16.21         0.551          pass              0.460              5.3                           0.063                0.22              0.145                      ok            True                  False
-  SBUX           94.12               17            1.12              0.85        108.87                28.39         0.549          pass              0.478              0.0                           0.175                1.56              0.224                      ok            True                  False
-  REGN           96.67               30            0.78              5.68       1032.80                30.09         0.527          pass              0.662             25.5                           0.184                9.01              0.710                      ok            True                  False
-  COST          100.00                1            0.62              4.75       1094.70                16.16         0.657          pass              0.557             30.3                           0.307                2.06              0.160                      ok           False                  False
-   KHC          100.00                2            2.32              0.42         25.52                30.64         0.594          pass              0.459              0.0                           0.163                1.60              0.021                      ok           False                  False
-   EXC           83.33                6            0.63              0.20         45.87                11.78         0.588          pass              0.199             17.1                           0.273                0.08             -0.004                      ok           False                  False
-  TTWO           93.02               43            0.02              0.02        232.02                60.22         0.575          pass              0.886             93.9                           0.708               10.81              0.715                      ok           False                  False
-   PEP           80.00               10            0.90              0.87        137.28                20.68         0.573          pass              0.074              5.7                           0.143               -1.67             -0.321 downtrend_blocked_slope           False                  False
-  VRTX           77.78                9            2.32              8.88        542.24                39.36         0.560          pass              0.058              0.7                           0.252               -0.96             -0.212                      ok           False                  False
-   KDP           88.89               36            0.47              0.12         34.73                38.43         0.510          pass              0.660             66.3                           0.697               -2.30             -0.244                      ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
+   PEP           81.82               11            0.69              0.66        137.37                20.68         0.582          pass              0.214             33.5                           0.418               -1.45             -0.311                  ok            True                  False
+  VRTX           84.62               13            2.02              7.73        542.74                39.36         0.563          pass              0.245             15.4                           0.190               -0.66             -0.198                  ok            True                  False
+   CSX          100.00               12            1.41              0.51         51.46                22.29         0.553          pass              0.517             16.1                           0.152                2.47              0.379                  ok            True                  False
+   AEP           93.33               15            0.73              0.66        128.08                16.21         0.549          pass              0.475             10.5                           0.198                0.18              0.143                  ok            True                  False
+  SBUX           94.44               18            1.05              0.80        108.90                28.39         0.546          pass              0.552             19.7                           0.169                1.63              0.227                  ok            True                  False
+   CEG           89.74               39            0.98              1.67        242.52                66.55         0.508          pass              0.504              0.0                           0.177               -4.32              0.182                  ok            True                  False
+  MRVL           80.00               40            0.15              0.15        146.65               113.94         0.718          pass              0.418             48.8                           0.356                1.21              1.163                  ok           False                  False
+   WDC           80.95               42            0.07              0.14        298.77               105.75         0.701          pass              0.523             75.9                           0.433                0.52              0.969                  ok           False                  False
+   STX           74.36               39            0.52              1.84        508.84               109.78         0.689          pass              0.392             43.2                           0.231               -2.52              0.726                  ok           False                  False
+  COST          100.00                2            0.23              1.78       1095.97                16.16         0.673          pass              0.689             73.8                           0.635                2.46              0.177                  ok           False                  False
+  MCHP           89.47               38            0.10              0.04         60.54                78.44         0.659          pass              0.548             14.3                           0.260               -1.18              0.611                  ok           False                  False
+  INTC           66.67               42            0.52              0.20         55.55                96.46         0.634          pass              0.320             18.9                           0.240               -7.22              0.100                  ok           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208093501)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208094005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208093501)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208094005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208093501)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208094005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208093501)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208094005)
 
 </details>
