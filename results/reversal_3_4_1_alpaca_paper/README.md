@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-08 09:55:53 EST`
+Latest checkpoint (ET): `2026-12-08 10:00:57 EST`
 Last slot: `manage_1000`
 
 ## Alpaca Paper Account
@@ -45,6 +45,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot         event_type                                                                                                                         detail
+2026-12-08T10:00:57.053627-05:00 early_entry_1000 early_entry_shadow                                                          {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-07T15:08:13.462144-05:00       entry_1500      entry_skipped {"entry_mode": "regular", "option_liquidity_status": "low_volume", "reason": "no_trade_low_option_liquidity", "ticker": "TXN"}
 2026-12-07T15:02:08.241626-05:00       entry_1500      entry_skipped {"entry_mode": "regular", "option_liquidity_status": "low_volume", "reason": "no_trade_low_option_liquidity", "ticker": "TXN"}
 2026-12-07T14:55:58.856085-05:00       entry_1500      entry_skipped {"entry_mode": "regular", "option_liquidity_status": "low_volume", "reason": "no_trade_low_option_liquidity", "ticker": "TXN"}
@@ -64,5 +65,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-07T10:43:21.470826-05:00 early_entry_1040 early_entry_shadow                                                          {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-07T10:37:14.162748-05:00 early_entry_1035 early_entry_shadow                                                          {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-07T10:31:08.079663-05:00 early_entry_1030 early_entry_shadow                                                          {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-07T10:24:59.114684-05:00 early_entry_1020 early_entry_shadow                                                          {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
