@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-08 14:10:05 EST`
-Last processed slot: `manage_1400`
+Latest checkpoint (ET): `2026-12-08 14:15:05 EST`
+Last processed slot: `manual`
 
 ## Active Configuration
 
@@ -28,16 +28,16 @@ Last processed slot: `manage_1400`
 ## Portfolio Snapshot
 
 - Cash: `$47,379.30`
-- Equity: `$97,599.30`
+- Equity: `$97,676.80`
 - Realized PnL: `$84,654.30`
-- Unrealized PnL: `$2,945.00`
+- Unrealized PnL: `$3,022.50`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 50220.0        15.25           16.2      480.35         482.8          bid_ask_mid                       16.2                bid_ask_mid                    True          2945.0                   6.23         100.0               13              1.03         31.83           31.37                  30.47                1596.0           46.0               0.09                      ok
+  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 50297.5        15.25          16.23      480.35        482.94          bid_ask_mid                      16.23                bid_ask_mid                    True          3022.5                   6.39         100.0               13              1.03         31.83           31.83                  30.47                1596.0           46.0               0.09                      ok
 ```
 
 ## Today's Closed Trades (2026-12-08)
@@ -48,18 +48,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  NXPI           90.91               33            1.16              2.10        257.36                71.71         0.573          pass              0.541             13.0                           0.175               -0.30              0.783                  ok            True                  False
-  PYPL          100.00               20            1.10              0.44         57.65                34.50         0.556          pass              0.634             37.1                           0.375                3.81              0.241                  ok            True                  False
-   LIN          100.00               19            0.58              2.12        521.25                18.38         0.551          pass              0.691             58.7                           0.689                0.72              0.090                  ok            True                  False
-   CSX          100.00               12            1.41              0.51         51.46                22.29         0.544          pass              0.629             53.8                           0.733                2.47              0.379                  ok            True                  False
-  SBUX           95.65               23            0.80              0.61        108.98                28.39         0.530          pass              0.676             45.3                           0.496                1.89              0.239                  ok            True                  False
-  VRTX           94.29               35            0.80              3.04        544.75                39.36         0.512          pass              0.799             66.7                           0.618                0.59             -0.141                  ok            True                   True
-  SOXL           67.65               34            1.27              0.30         33.23               279.10         0.952          pass              0.478             74.4                           0.746              -23.78             -0.133                  ok           False                  False
-   ADI           95.35               43            0.03              0.08        339.23               101.36         0.734          pass              0.959             95.2                           0.727              -10.17              0.057                  ok           False                  False
-    MU           67.65               34            1.06              5.05        675.95               124.07         0.734          pass              0.424             63.5                           0.635               -5.20              0.877                  ok           False                  False
-   STX           75.00               40            0.16              0.58        509.38               109.78         0.689          pass              0.551             93.9                           0.827               -2.17              0.742                  ok           False                  False
-  KLAC           74.29               35            0.49              0.48        139.98                95.67         0.667          pass              0.447             71.4                           0.622               -4.35              0.366                  ok           False                  False
-   WDC           78.95               38            1.10              2.30        297.85               105.75         0.641          pass              0.452             66.9                           0.574               -0.52              0.922                  ok           False                  False
+   WDC           80.00               40            0.84              1.76        298.08               105.75         0.645          pass              0.488             74.6                           0.674               -0.26              0.934                  ok            True                  False
+  NXPI           91.43               35            0.98              1.77        257.50                71.71         0.572          pass              0.609             26.7                           0.224               -0.12              0.791                  ok            True                  False
+   CSX          100.00               12            1.44              0.52         51.46                22.29         0.542          pass              0.626             52.8                           0.727                2.44              0.378                  ok            True                  False
+   LIN          100.00               21            0.57              2.08        521.27                18.38         0.539          pass              0.706             59.5                           0.681                0.73              0.090                  ok            True                  False
+  SBUX           95.24               21            0.88              0.67        108.95                28.39         0.538          pass              0.646             39.6                           0.360                1.81              0.235                  ok            True                  False
+  PYPL          100.00               24            1.05              0.43         57.66                34.50         0.533          pass              0.665             39.6                           0.355                3.85              0.242                  ok            True                  False
+  VRTX           91.67               36            0.74              2.84        544.83                39.36         0.504          pass              0.742             68.9                           0.653                0.64             -0.139                  ok            True                   True
+  SOXL           68.57               35            0.64              0.15         33.30               279.10         0.958          pass              0.524             87.0                           0.823              -23.29             -0.105                  ok           False                  False
+    MU           68.57               35            0.76              3.63        676.57               124.07         0.745          pass              0.463             73.8                           0.701               -4.91              0.891                  ok           False                  False
+   ADI           95.35               43            0.02              0.06        339.24               101.36         0.734          pass              0.963             96.5                           0.731              -10.17              0.057                  ok           False                  False
+  KLAC           75.68               37            0.33              0.32        140.04                95.67         0.666          pass              0.489             80.7                           0.667               -4.20              0.373                  ok           False                  False
+  AVGO           74.29               35            0.31              0.68        309.93                82.57         0.640          pass              0.469             79.3                           0.811               -1.37              0.410                  ok           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208141005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208141505)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208141005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208141505)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208141005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208141505)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208141005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208141505)
 
 </details>
