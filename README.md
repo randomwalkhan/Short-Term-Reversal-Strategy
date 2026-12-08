@@ -3,8 +3,8 @@
 <!-- reversal-3.3-live:start -->
 ## Reversal 3.5 Live Paper Test
 
-- Latest checkpoint (ET): `2026-12-08 16:05:01 EST`
-- Equity: `$96,646.80` | Realized: `$84,654.30` | Unrealized: `$1,992.50` | Open positions: `2`
+- Latest checkpoint (ET): `2026-12-08 16:10:06 EST`
+- Equity: `$96,279.30` | Realized: `$84,654.30` | Unrealized: `$1,625.00` | Open positions: `2`
 - Today closed trades: `0`
 - Current slot: `manage_1600`
 - Universe: `qqq_plus_leverage_etfs`
@@ -14,35 +14,35 @@
 
 ```text
 ticker asset_type execution_mode          instrument  units  cash_spent  current_position_value  current_price  unrealized_pnl  unrealized_return_pct  business_days_held
-  AMGN     option         option AMGN270115C00490000     31     47275.0                 49987.5          16.12          2712.5                   5.74                   1
-  NXPI     option         option NXPI270115C00250000     24     47160.0                 46440.0          19.35          -720.0                  -1.53                   0
+  AMGN     option         option AMGN270115C00490000     31     47275.0                 50220.0           16.2          2945.0                   6.23                   1
+  NXPI     option         option NXPI270115C00250000     24     47160.0                 45840.0           19.1         -1320.0                  -2.80                   0
 ```
 
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](assets/reversal_3_3_live_equity_overall.png?v=20261208160501)
+![Reversal 3.5 Live Equity Overall](assets/reversal_3_3_live_equity_overall.png?v=20261208161006)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](assets/reversal_3_3_live_equity_1d.png?v=20261208160501)
+![Reversal 3.5 Live Equity 1D](assets/reversal_3_3_live_equity_1d.png?v=20261208161006)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](assets/reversal_3_3_live_equity.png?v=20261208160501)
+![Reversal 3.5 Live Equity 1W](assets/reversal_3_3_live_equity.png?v=20261208161006)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](assets/reversal_3_3_live_equity_1m.png?v=20261208160501)
+![Reversal 3.5 Live Equity 1M](assets/reversal_3_3_live_equity_1m.png?v=20261208161006)
 
 </details>
 
