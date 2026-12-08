@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-08 10:40:06 EST`
-Last processed slot: `manage_1030`
+Latest checkpoint (ET): `2026-12-08 10:45:05 EST`
+Last processed slot: `early_entry_1045`
 
 ## Active Configuration
 
@@ -28,16 +28,16 @@ Last processed slot: `manage_1030`
 ## Portfolio Snapshot
 
 - Cash: `$47,379.30`
-- Equity: `$96,514.30`
+- Equity: `$95,351.80`
 - Realized PnL: `$84,654.30`
-- Unrealized PnL: `$1,860.00`
+- Unrealized PnL: `$697.50`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 49135.0        15.25          15.85      480.35        479.82          bid_ask_mid                      15.85                bid_ask_mid                    True          1860.0                   3.93         100.0               13              1.03         31.83           34.12                  30.47                1596.0           46.0               0.09                      ok
+  AMGN     option         option AMGN270115C00490000       2026-12-07                   1     31     47275.0                 47972.5        15.25          15.48      480.35        479.42          bid_ask_mid                      15.48                bid_ask_mid                    True           697.5                   1.48         100.0               13              1.03         31.83           33.83                  30.47                1596.0           46.0               0.09                      ok
 ```
 
 ## Today's Closed Trades (2026-12-08)
@@ -48,24 +48,25 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-   LIN          100.00               11            0.87              3.16        520.80                18.38         0.586          pass              0.526             20.3                           0.318                0.43              0.077                                 ok            True                  False
-  VRTX           93.10               29            1.13              4.32        544.20                39.36         0.528          pass              0.687             52.7                           0.549                0.25             -0.156                                 ok            True                  False
-   CEG           82.61               23            2.33              3.97        241.53                66.55         0.505          pass              0.222              5.2                           0.181               -5.63              0.119                                 ok            True                  False
-  SOXL           65.62               32            2.28              0.53         33.13               279.10         0.946          pass              0.273             10.7                           0.123              -24.55             -0.180                                 ok           False                  False
-  NVDA           72.97               37            0.21              0.19        130.79               126.55         0.810          pass              0.448             62.5                           0.399              -20.75             -1.869 downtrend_blocked_slope_and_streak           False                  False
-  DRAM           65.71               35            0.56              0.15         39.49               119.78         0.766          pass              0.262              6.4                           0.084               -0.58              1.183                                 ok           False                  False
-  MPWR           73.53               34            0.52              4.73       1305.25               122.82         0.748          pass              0.395             53.5                           0.335               -2.50              0.835                                 ok           False                  False
-    MU           65.62               32            1.78              8.43        674.51               124.07         0.713          pass              0.256             12.8                           0.142               -5.88              0.844                                 ok           False                  False
-  MRVL           79.49               39            0.89              0.92        146.32               113.94         0.678          pass              0.296             11.5                           0.159                0.46              1.129                                 ok           False                  False
-  UPRO           82.05               39            0.02              0.01        118.33                81.29         0.662          pass              0.314              0.0                           0.217               -1.19              0.174                                 ok           False                  False
-  KLAC           76.47               34            1.06              1.04        139.74                95.67         0.647          pass              0.281             18.7                           0.194               -4.90              0.340                                 ok           False                  False
-  MCHP           88.57               35            0.46              0.20         60.48                78.44         0.646          pass              0.655             65.0                           0.487               -1.54              0.594                                 ok           False                  False
+  MCHP           86.21               29            1.02              0.43         60.37                78.44         0.647          pass              0.424             22.5                           0.289               -2.09              0.569                                 ok            True                  False
+   LIN          100.00               10            0.98              3.57        520.63                18.38         0.586          pass              0.489             10.1                           0.240                0.32              0.071                                 ok            True                  False
+  NXPI           92.11               38            0.77              1.39        257.67                71.71         0.570          pass              0.604             12.4                           0.132                0.10              0.801                                 ok            True                  False
+  VRTX           93.10               29            1.15              4.40        544.16                39.36         0.527          pass              0.684             51.8                           0.502                0.23             -0.157                                 ok            True                  False
+  FAST           92.00               25            0.77              0.29         52.92                27.30         0.510          pass              0.471              0.0                           0.227                1.09              0.188                                 ok            True                  False
+   HON           92.59               27            0.79              1.27        229.70                30.67         0.505          pass              0.500              0.0                           0.305                2.91              0.409                                 ok            True                  False
+  SOXL           64.52               31            2.76              0.64         33.08               279.10         0.938          pass              0.304             23.3                           0.258              -24.93             -0.202                                 ok           False                  False
+  NVDA           72.97               37            0.21              0.19        130.79               126.55         0.810          pass              0.454             64.5                           0.421              -20.75             -1.869 downtrend_blocked_slope_and_streak           False                  False
+  DRAM           66.67               33            0.91              0.25         39.45               119.78         0.758          pass              0.259             10.0                           0.126               -0.94              1.167                                 ok           False                  False
+  MPWR           72.73               33            0.61              5.61       1304.88               122.82         0.748          pass              0.363             44.9                           0.286               -2.60              0.830                                 ok           False                  False
+    MU           66.67               30            2.27             10.75        673.51               124.07         0.697          pass              0.225              7.2                           0.133               -6.35              0.822                                 ok           False                  False
+  MRVL           78.38               37            1.09              1.12        146.23               113.94         0.674          pass              0.320             24.2                           0.236                0.26              1.120                                 ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot         event_type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    detail
+2026-12-08T10:45:05.199492-05:00 early_entry_1045 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-08T10:40:06.542984-05:00 early_entry_1040 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-08T10:35:05.750222-05:00 early_entry_1035 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-08T10:30:05.298606-05:00 early_entry_1030 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -75,7 +76,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-08T10:10:05.395222-05:00 early_entry_1010 early_entry_shadow    {"contract_symbol": "VRTX270115C00540000", "current_drop_pct": 0.86, "early_entry_score": 0.746, "early_reclaim_pct": 63.8, "entry_ask": 25.0, "entry_bid": 18.5, "entry_mode": "early", "entry_option_price": 21.75, "hypothetical_budget": 23689.65, "hypothetical_contracts": 10, "matched_signals": 31, "option_liquidity_status": "low_volume,wide_spread", "option_open_interest": 513.0, "option_spread_pct": 29.89, "option_volume": 1.0, "reason": "shadow_option_failed_liquidity", "recovery_stability_score": 0.709, "shadow_only": true, "success_rate": 93.55, "ticker": "VRTX", "timing_score": 0.532, "top_candidates": [{"current_drop_pct": 0.86, "early_entry_score": 0.746, "early_reclaim_pct": 63.8, "matched_signals": 31, "recovery_stability_score": 0.709, "success_rate": 93.55, "ticker": "VRTX", "timing_score": 0.532, "trend_health_status": "ok"}], "trend_health_status": "ok", "would_enter": false}
 2026-12-08T10:05:04.406408-05:00 early_entry_1005 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-08T10:00:06.360480-05:00 early_entry_1000 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-08T00:00:05.141627-05:00     data_refresh       data_refresh                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 {'saved': 91, 'empty': 2}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208104006)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261208104505)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208104006)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261208104505)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208104006)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261208104505)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208104006)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261208104505)
 
 </details>
