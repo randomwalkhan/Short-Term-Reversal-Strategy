@@ -1,7 +1,7 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 47379.30035667421,
+  "cash": 219.30035667421907,
   "positions": [
     {
       "position_id": "AMGN_20261207T145004",
@@ -31,6 +31,36 @@
       "option_open_interest": 1596.0,
       "option_volume": 46.0,
       "option_spread_pct": 0.0918032786885245,
+      "option_liquidity_status": "ok"
+    },
+    {
+      "position_id": "NXPI_20261208T145004",
+      "ticker": "NXPI",
+      "asset_type": "option",
+      "execution_mode": "option",
+      "contract_symbol": "NXPI270115C00250000",
+      "expiry": "2027-01-15",
+      "strike": 250.0,
+      "entry_timestamp": "2026-12-08T14:50:04.397194-05:00",
+      "entry_trade_date": "2026-12-08",
+      "entry_slot": "entry_1500",
+      "entry_spot": 256.1000061035156,
+      "entry_option_price": 19.65,
+      "entry_bid": 18.7,
+      "entry_ask": 20.6,
+      "entry_iv_pct": 50.08594836425782,
+      "contracts": 24,
+      "allocated_cash": 47159.99999999999,
+      "success_rate": 91.89,
+      "matched_signals": 37,
+      "current_drop_pct": 0.84,
+      "rolling_sigma_20d_pct": 71.71,
+      "planned_tp_day1": 22.597499999999997,
+      "planned_tp_day2": 22.597499999999997,
+      "planned_stop": 17.685,
+      "option_open_interest": 579.0,
+      "option_volume": 20.0,
+      "option_spread_pct": 0.09669211195928765,
       "option_liquidity_status": "ok"
     }
   ],
@@ -5617,7 +5647,9 @@
     "2026-12-07": [
       "entry_1500"
     ],
-    "2026-12-08": []
+    "2026-12-08": [
+      "entry_1500"
+    ]
   },
   "start_date": "2026-03-24"
 }
