@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-09 12:38:33 EST`
-Last slot: `manage_1230`
+Latest checkpoint (ET): `2026-12-09 13:23:37 EST`
+Last slot: `manage_1330`
 
 ## Alpaca Paper Account
 
@@ -15,7 +15,7 @@ Last slot: `manage_1230`
 
 ```text
 ticker status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-  NXPI   open    regular NXPI270115C00250000          2                20.5                 21.15          bid_ask_mid                      21.15                    True          4230.0           130.0               3.170732                   1
+  NXPI   open    regular NXPI270115C00250000          2                20.5                 21.05          bid_ask_mid                      21.05                    True          4210.0           110.0               2.682927                   1
 ```
 
 ## Closed Trades
