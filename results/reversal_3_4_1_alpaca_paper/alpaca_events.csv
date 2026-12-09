@@ -11150,3 +11150,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-08T14:50:48.735039-05:00,2026-12-08,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_volume"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""LIN""}"
 2026-12-08T14:57:02.250862-05:00,2026-12-08,entry_1500,entry_order_submitted,"{""alpaca_order_id"": ""6a278c02-6aac-44a3-93af-3a54ab01a86a"", ""contract_symbol"": ""NXPI270115C00250000"", ""contracts"": 2, ""entry_mode"": ""regular"", ""limit_price"": ""20.50"", ""ticker"": ""NXPI""}"
 2026-12-08T15:03:12.750629-05:00,2026-12-08,entry_1500,entry_filled,"{""contract_symbol"": ""NXPI270115C00250000"", ""contracts"": 2, ""filled_price"": 20.5, ""ticker"": ""NXPI""}"
+2026-12-09T10:42:09.512738-05:00,2026-12-09,early_entry_1040,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
