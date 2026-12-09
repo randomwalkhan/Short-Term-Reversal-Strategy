@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-09 14:11:23 EST`
-Last processed slot: `manage_1400`
+Latest checkpoint (ET): `2026-12-09 16:50:04 EST`
+Last processed slot: `share_ext_1650`
 
 ## Active Configuration
 
@@ -28,17 +28,17 @@ Last processed slot: `manage_1400`
 ## Portfolio Snapshot
 
 - Cash: `$219.30`
-- Equity: `$89,394.30`
+- Equity: `$105,114.30`
 - Realized PnL: `$84,654.30`
-- Unrealized PnL: `$-5,260.00`
+- Unrealized PnL: `$10,460.00`
 - Open positions: `2`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  NXPI     option         option NXPI270115C00250000       2026-12-08                   1     24     47160.0                 45000.0        19.65          18.75      256.10        255.32          bid_ask_mid                      18.75                bid_ask_mid                    True         -2160.0                  -4.58         91.89               37              0.84         50.09           55.09                  71.71                 579.0           20.0               0.10                      ok
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   2     31     47275.0                 44175.0        15.25          14.25      480.35        480.47          bid_ask_mid                      14.25                bid_ask_mid                    True         -3100.0                  -6.56        100.00               13              1.03         31.83           31.69                  30.47                1596.0           46.0               0.09                      ok
+  NXPI     option         option NXPI270115C00250000       2026-12-08                   1     24     47160.0                 57000.0        19.65          23.75      256.10        262.06          bid_ask_mid                      23.75                bid_ask_mid                    True          9840.0                  20.87         91.89               37              0.84         50.09           51.78                  71.71                 579.0           20.0               0.10                      ok
+  AMGN     option         option AMGN270115C00490000       2026-12-07                   2     31     47275.0                 47895.0        15.25          15.45      480.35        481.24          bid_ask_mid                      15.45                bid_ask_mid                    True           620.0                   1.31        100.00               13              1.03         31.83           33.25                  30.47                1596.0           46.0               0.09                      ok
 ```
 
 ## Today's Closed Trades (2026-12-09)
@@ -47,21 +47,7 @@ _None_
 
 ## Current Screener Snapshot
 
-```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day      trend_health_status  call_candidate  early_entry_candidate
-  PANW           86.36               22            2.71              8.95        467.28                75.83         0.574          pass              0.405             32.7                           0.370               29.84              3.192                       ok            True                  False
-  AMZN           82.61               23            1.42              2.58        258.32                39.04         0.534          pass              0.217              2.5                           0.159                1.37              0.248                       ok            True                  False
-  AAPL           93.75               16            1.34              3.33        352.62                17.52         0.520          pass              0.461              0.6                           0.177               -1.35             -0.201                       ok            True                  False
-  MDLZ          100.00               11            1.56              0.73         66.70                13.01         0.518          pass              0.465              2.3                           0.157               -1.56             -0.183                       ok            True                  False
-  REGN           96.43               28            0.84              6.23       1057.81                30.51         0.516          pass              0.729             52.5                           0.430                6.53              0.795                       ok            True                  False
-  INSM           86.05               43            0.13              0.15        170.71                82.30         0.730          pass              0.476             14.0                           0.322                0.24              0.019                       ok           False                  False
-  KLAC           73.53               34            0.57              0.56        139.47                89.80         0.672          pass              0.470             81.0                           0.498                3.94              0.314                       ok           False                  False
-  AMAT           71.05               38            0.21              0.46        316.18                88.75         0.661          pass              0.532             93.1                           0.509               -2.48             -0.200                       ok           False                  False
-  COST          100.00                3            0.45              3.43       1084.39                16.49         0.661          pass              0.466              0.0                             NaN               -0.99              0.006                       ok           False                  False
-  DXCM           84.00               25            1.33              0.73         77.74                72.47         0.653          pass              0.280              2.8                           0.245               -9.01             -1.424  downtrend_blocked_slope           False                  False
-  LRCX           74.29               35            0.92              1.21        188.45                90.94         0.647          pass              0.439             69.3                           0.423               -4.40             -0.143 downtrend_blocked_streak           False                  False
-  AVGO           73.53               34            0.33              0.73        311.73                76.81         0.642          pass              0.477             84.4                           0.451                3.29              0.227                       ok           False                  False
-```
+_None_
 
 ## Recent Events
 
@@ -86,27 +72,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261209141123)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261209165004)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261209141123)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261209165004)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261209141123)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261209165004)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261209141123)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261209165004)
 
 </details>
