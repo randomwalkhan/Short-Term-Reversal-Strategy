@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-09 09:25:22 EST`
-Last processed slot: `manage_0930`
+Latest checkpoint (ET): `2026-12-09 09:56:12 EST`
+Last processed slot: `manage_1000`
 
 ## Active Configuration
 
@@ -28,17 +28,17 @@ Last processed slot: `manage_0930`
 ## Portfolio Snapshot
 
 - Cash: `$219.30`
-- Equity: `$101,304.30`
+- Equity: `$102,289.30`
 - Realized PnL: `$84,654.30`
-- Unrealized PnL: `$6,650.00`
+- Unrealized PnL: `$7,635.00`
 - Open positions: `2`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   2     31     47275.0                 50685.0        15.25          16.35      480.35        480.51     last_price_stale                        NaN                unavailable                   False          3410.0                   7.21        100.00               13              1.03         31.83            1.56                  30.47                1596.0           46.0               0.09                      ok
-  NXPI     option         option NXPI270115C00250000       2026-12-08                   1     24     47160.0                 50400.0        19.65          21.00      256.10        253.50     last_price_stale                        NaN                unavailable                   False          3240.0                   6.87         91.89               37              0.84         50.09            0.00                  71.71                 579.0           20.0               0.10                      ok
+  NXPI     option         option NXPI270115C00250000       2026-12-08                   1     24     47160.0                 53400.0        19.65          22.25      256.10        259.57          bid_ask_mid                      22.25                bid_ask_mid                    True          6240.0                  13.23         91.89               37              0.84         50.09           52.58                  71.71                 579.0           20.0               0.10                      ok
+  AMGN     option         option AMGN270115C00490000       2026-12-07                   2     31     47275.0                 48670.0        15.25          15.70      480.35        484.66          bid_ask_mid                      15.70                bid_ask_mid                    True          1395.0                   2.95        100.00               13              1.03         31.83           31.59                  30.47                1596.0           46.0               0.09                      ok
 ```
 
 ## Today's Closed Trades (2026-12-09)
@@ -47,7 +47,21 @@ _None_
 
 ## Current Screener Snapshot
 
-_None_
+```text
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day     trend_health_status  call_candidate  early_entry_candidate
+    ZS           81.82               22            2.30              4.63        285.38                93.86         0.636          pass              0.334             47.2                           0.675               21.21              2.420                      ok            True                  False
+  CRWD           80.77               26            2.20              3.95        255.54                84.38         0.574          pass              0.334             49.7                           0.703               19.31              2.258                      ok            True                  False
+  PANW           82.86               35            1.33              4.39        469.23                75.83         0.568          pass              0.500             66.9                           0.781               31.68              3.256                      ok            True                  False
+  FTNT           80.77               26            2.14              2.76        183.37                68.98         0.524          pass              0.293             37.8                           0.546               36.31              3.555                      ok            True                  False
+  SBUX           96.55               29            0.56              0.43        108.37                25.22         0.518          pass              0.638             19.7                           0.300                1.47              0.106                      ok            True                  False
+  COST          100.00                3            0.30              2.30       1084.87                16.49         0.663          pass              0.641             58.1                           0.495               -0.84              0.013                      ok           False                  False
+  DXCM           90.48               42            0.37              0.20         77.96                72.47         0.616          pass              0.757             72.1                           0.564               -8.13             -1.380 downtrend_blocked_slope           False                  False
+   KHC           95.45               22            0.08              0.01         25.33                30.96         0.605          pass              0.809             89.5                           0.682                0.60             -0.055                      ok           False                  False
+   EXC           92.31               13            0.34              0.11         45.30                12.81         0.582          pass              0.551             48.3                           0.527               -1.34             -0.109                      ok           False                  False
+   PEP           92.00               25            0.04              0.03        137.09                20.64         0.553          pass              0.754             92.9                           0.656               -2.92             -0.422 downtrend_blocked_slope           False                  False
+  ASML           66.67               24            1.53             14.25       1323.46                55.42         0.552          pass              0.335             62.2                           0.657               -2.01              0.031                      ok           False                  False
+   KDP           85.19               27            0.75              0.18         34.51                38.21         0.551          pass              0.319              4.1                           0.197               -4.10             -0.280 downtrend_blocked_slope           False                  False
+```
 
 ## Recent Events
 
@@ -72,27 +86,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261209092522)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261209095612)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261209092522)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261209095612)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261209092522)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261209095612)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261209092522)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261209095612)
 
 </details>
