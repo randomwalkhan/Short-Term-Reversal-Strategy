@@ -1,13 +1,13 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-09 14:17:58 EST`
-Last slot: `manual`
+Latest checkpoint (ET): `2026-12-09 16:25:10 EST`
+Last slot: `share_ext_1625`
 
 ## Alpaca Paper Account
 
 - Status: `ACTIVE`
 - Cash: `$74,221.55`
-- Portfolio value: `$77,961.55`
+- Portfolio value: `$78,701.55`
 - Strategy capital cap: `$10,000.00`
 - Options level: `3`
 
@@ -15,7 +15,7 @@ Last slot: `manual`
 
 ```text
 ticker status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-  NXPI   open    regular NXPI270115C00250000          2                20.5                  21.0          bid_ask_mid                       21.0                    True          4200.0           100.0               2.439024                   1
+  NXPI   open    regular NXPI270115C00250000          2                20.5                 23.25          bid_ask_mid                      23.25                    True          4650.0           550.0              13.414634                   1
 ```
 
 ## Closed Trades
