@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-09 12:25:05 EST`
-Last processed slot: `manage_1230`
+Latest checkpoint (ET): `2026-12-09 13:30:05 EST`
+Last processed slot: `manage_1330`
 
 ## Active Configuration
 
@@ -28,17 +28,17 @@ Last processed slot: `manage_1230`
 ## Portfolio Snapshot
 
 - Cash: `$219.30`
-- Equity: `$98,324.30`
+- Equity: `$96,619.30`
 - Realized PnL: `$84,654.30`
-- Unrealized PnL: `$3,670.00`
+- Unrealized PnL: `$1,965.00`
 - Open positions: `2`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  NXPI     option         option NXPI270115C00250000       2026-12-08                   1     24     47160.0                 50520.0        19.65          21.05      256.10        257.53          bid_ask_mid                      21.05                bid_ask_mid                    True          3360.0                   7.12         91.89               37              0.84         50.09           52.87                  71.71                 579.0           20.0               0.10                      ok
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   2     31     47275.0                 47585.0        15.25          15.35      480.35        480.63          bid_ask_mid                      15.35                bid_ask_mid                    True           310.0                   0.66        100.00               13              1.03         31.83           31.81                  30.47                1596.0           46.0               0.09                      ok
+  NXPI     option         option NXPI270115C00250000       2026-12-08                   1     24     47160.0                 50520.0        19.65          21.05      256.10        257.18          bid_ask_mid                      21.05                bid_ask_mid                    True          3360.0                   7.12         91.89               37              0.84         50.09           52.82                  71.71                 579.0           20.0               0.10                      ok
+  AMGN     option         option AMGN270115C00490000       2026-12-07                   2     31     47275.0                 45880.0        15.25          14.80      480.35        481.91          bid_ask_mid                      14.80                bid_ask_mid                    True         -1395.0                  -2.95        100.00               13              1.03         31.83           31.31                  30.47                1596.0           46.0               0.09                      ok
 ```
 
 ## Today's Closed Trades (2026-12-09)
@@ -49,18 +49,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day      trend_health_status  call_candidate  early_entry_candidate
-    ZS           80.00               20            2.71              5.45        285.02                93.86         0.622          pass              0.244             38.4                           0.487               20.70              2.401                       ok            True                  False
-  PANW           86.96               23            2.56              8.45        467.49                75.83         0.577          pass              0.439             36.4                           0.334               30.04              3.199                       ok            True                  False
-  REGN          100.00               15            1.62             12.05       1055.32                30.51         0.559          pass              0.514              8.2                           0.111                5.69              0.759                       ok            True                  False
-   MAR          100.00               21            0.69              2.10        431.19                20.36         0.537          pass              0.632             35.1                           0.527                3.09              0.311                       ok            True                  False
-   CSX          100.00               17            1.04              0.37         50.62                21.38         0.534          pass              0.585             28.2                           0.481                0.61              0.084                       ok            True                  False
-  INSM           86.05               43            0.08              0.10        170.73                82.30         0.734          pass              0.435              0.0                             NaN                0.28              0.021                       ok           False                  False
-  UPRO           82.35               34            0.37              0.31        119.80                77.14         0.673          pass              0.533             81.0                           0.468                1.33              0.025                       ok           False                  False
-  KLAC           75.76               33            0.73              0.71        139.40                89.80         0.672          pass              0.448             75.7                           0.416                3.77              0.307                       ok           False                  False
-  LRCX           74.29               35            0.85              1.13        188.49                90.94         0.651          pass              0.446             71.5                           0.489               -4.33             -0.140 downtrend_blocked_streak           False                  False
-  DXCM           90.48               42            0.28              0.15         77.98                72.47         0.621          pass              0.778             78.8                           0.727               -8.05             -1.376  downtrend_blocked_slope           False                  False
-   EXC           83.33                6            0.69              0.22         45.26                12.81         0.589          pass              0.264             38.8                           0.393               -1.69             -0.125                       ok           False                  False
-   KHC          100.00                2            2.41              0.43         25.16                30.96         0.585          pass              0.481              7.6                           0.189               -1.74             -0.162                       ok           False                  False
+  PANW           86.36               22            2.84              9.37        467.10                75.83         0.566          pass              0.395             29.5                           0.254               29.67              3.186                       ok            True                  False
+   MAR          100.00               12            1.27              3.84        430.44                20.36         0.557          pass              0.483              4.6                           0.186                2.49              0.284                       ok            True                  False
+  SBUX           92.31               13            1.43              1.09        108.08                25.22         0.552          pass              0.495             30.4                           0.383                0.58              0.066                       ok            True                  False
+  GOOG           80.00               30            0.66              1.30        279.50                43.62         0.551          pass              0.344             51.9                           0.597                0.67              0.177                       ok            True                  False
+   CSX          100.00               17            1.04              0.37         50.62                21.38         0.534          pass              0.585             28.2                           0.257                0.61              0.084                       ok            True                  False
+ CMCSA           92.86               28            0.88              0.17         27.24                36.90         0.516          pass              0.601             28.7                           0.214                6.66              0.312                       ok            True                  False
+  GEHC           93.33               15            1.56              0.90         82.35                21.40         0.508          pass              0.535             31.7                           0.455               -1.30             -0.089                       ok            True                  False
+  INSM           86.05               43            0.12              0.15        170.71                82.30         0.730          pass              0.482             16.0                           0.279                0.24              0.019                       ok           False                  False
+  KLAC           75.68               37            0.20              0.20        139.62                89.80         0.678          pass              0.527             93.2                           0.792                4.32              0.331                       ok           False                  False
+  UPRO           81.82               33            0.46              0.39        119.76                77.14         0.673          pass              0.497             76.0                           0.483                1.23              0.020                       ok           False                  False
+  LRCX           74.36               39            0.07              0.09        188.93                90.94         0.672          pass              0.554             97.8                           0.842               -3.58             -0.104 downtrend_blocked_streak           False                  False
+  COST          100.00                3            0.35              2.63       1084.73                16.49         0.659          pass              0.658             64.2                           0.543               -0.88              0.011                       ok           False                  False
 ```
 
 ## Recent Events
@@ -86,27 +86,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261209122505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261209133005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261209122505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261209133005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261209122505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261209133005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261209122505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261209133005)
 
 </details>
