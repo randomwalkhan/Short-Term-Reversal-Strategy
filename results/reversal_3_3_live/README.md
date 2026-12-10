@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-10 09:26:09 EST`
-Last processed slot: `manage_0930`
+Latest checkpoint (ET): `2026-12-10 10:55:01 EST`
+Last processed slot: `manage_1100`
 
 ## Active Configuration
 
@@ -27,42 +27,56 @@ Last processed slot: `manage_0930`
 
 ## Portfolio Snapshot
 
-- Cash: `$219.30`
-- Equity: `$91,559.30`
-- Realized PnL: `$84,654.30`
-- Unrealized PnL: `$-3,095.00`
-- Open positions: `2`
+- Cash: `$85,210.80`
+- Equity: `$85,210.80`
+- Realized PnL: `$75,210.80`
+- Unrealized PnL: `$0.00`
+- Open positions: `0`
 
 ## Open Positions
 
-```text
-ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  NXPI     option         option NXPI270115C00250000       2026-12-08                   2     24     47160.0                 46080.0        19.65           19.2      256.10        256.82     last_price_stale                        NaN                unavailable                   False         -1080.0                  -2.29         91.89               37              0.84         50.09            0.00                  71.71                 579.0           20.0               0.10                      ok
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   3     31     47275.0                 45260.0        15.25           14.6      480.35        476.30     last_price_stale                        NaN                unavailable                   False         -2015.0                  -4.26        100.00               13              1.03         31.83            1.56                  30.47                1596.0           46.0               0.09                      ok
-```
+_None_
 
 ## Today's Closed Trades (2026-12-10)
 
-_None_
+```text
+ticker asset_type execution_mode          instrument  units entry_trade_date_et exit_trade_date_et  entry_price  exit_price     pnl  return_pct           exit_reason
+  AMGN     option         option AMGN270115C00490000     31          2026-12-07         2026-12-10        15.25      13.725 -4727.5       -10.0 stop_loss_hit_at_scan
+  NXPI     option         option NXPI270115C00250000     24          2026-12-08         2026-12-10        19.65      17.685 -4716.0       -10.0 stop_loss_hit_at_scan
+```
 
 ## Current Screener Snapshot
 
-_None_
+```text
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score   timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
+   ADI           90.91               11            3.04              7.36        342.36                96.77         0.734            pass              0.465             31.4                           0.524                0.88             -0.198                  ok            True                  False
+  CRWD           82.14               28            1.93              3.33        244.94                85.96         0.603            pass              0.334             32.0                           0.442               15.44              1.551                  ok            True                  False
+  PANW           83.33               36            1.13              3.59        454.33                77.17         0.592            pass              0.471             49.9                           0.458               26.56              2.657                  ok            True                  False
+  VRTX           85.71               14            1.73              6.56        538.26                39.44         0.579            pass              0.286             16.5                           0.268               -5.75             -0.008                  ok            True                  False
+   MAR          100.00               14            1.11              3.33        424.90                18.86         0.547            pass              0.602             40.2                           0.645                1.40              0.163                  ok            True                  False
+ CMCSA           90.91               22            1.16              0.22         27.08                37.05         0.540            pass              0.577             50.8                           0.599                4.37              0.475                  ok            True                  False
+  IDXX          100.00               12            2.01             10.13        715.13                21.92         0.526            pass              0.473              2.5                           0.207               -0.63              0.044                  ok            True                  False
+  CHTR           84.62               39            0.76              0.97        181.65                65.18         0.525            pass              0.535             55.4                           0.577               22.69              2.154                  ok            True                  False
+   CEG           91.89               37            0.92              1.56        241.65                54.46         0.521            pass              0.766             72.3                           0.839                2.04              0.039                  ok            True                   True
+  CDNS           80.95               21            2.36              5.14        309.67                55.21         0.521            pass              0.185             11.4                           0.290                3.27              0.064                  ok            True                  False
+  REGN           96.15               26            0.87              6.39       1049.27                30.72         0.517            pass              0.651             30.7                           0.329                6.21              0.853                  ok            True                  False
+  MDLZ          100.00               16            1.34              0.62         66.23                13.31         0.500 below_threshold              0.546             18.7                           0.335               -3.24             -0.226                  ok            True                  False
+```
 
 ## Recent Events
 
 ```text
-                    timestamp_et             slot         event_type                                                                                                                                                                                                                                                                                                                                                                                                                                detail
-2026-12-10T00:00:05.769183-05:00     data_refresh       data_refresh                                                                                                                                                                                                                                                                                                                                                                                                             {'saved': 91, 'empty': 2}
-2026-12-09T11:40:01.733034-05:00 early_entry_1140 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                 {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-09T11:00:53.730668-05:00 early_entry_1100 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                 {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-09T00:00:05.940724-05:00     data_refresh       data_refresh                                                                                                                                                                                                                                                                                                                                                                                                             {'saved': 91, 'empty': 2}
-2026-12-08T15:10:04.471114-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                       {"reason": "already_processed"}
-2026-12-08T15:05:05.758425-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                       {"reason": "already_processed"}
-2026-12-08T15:00:06.418140-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                       {"reason": "already_processed"}
-2026-12-08T14:55:05.713477-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                       {"reason": "already_processed"}
-2026-12-08T14:50:04.397194-05:00       entry_1500              entry {"allocated_cash": 47160.0, "asset_type": "option", "contract_symbol": "NXPI270115C00250000", "contracts": 24, "early_entry_score": 0.678, "entry_mode": "regular", "entry_option_price": 19.65, "execution_mode": "option", "matched_signals": 37, "option_liquidity_status": "ok", "option_open_interest": 579.0, "option_spread_pct": 9.67, "option_volume": 20.0, "success_rate": 91.89, "ticker": "NXPI", "timing_score": 0.568}
-2026-12-08T14:50:04.397194-05:00       entry_1500     timing_overlay                                                                                                                                                                                                                                                                                                                          {"status": "cached", "threshold": 0.5, "trade_date_et": "2026-12-08", "training_samples": 6110, "window": 5}
+                    timestamp_et             slot         event_type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            detail
+2026-12-10T10:55:01.586877-05:00 early_entry_1055 early_entry_shadow {"contract_symbol": "CEG270115C00240000", "current_drop_pct": 0.92, "early_entry_score": 0.766, "early_reclaim_pct": 72.3, "entry_ask": 14.6, "entry_bid": 14.0, "entry_mode": "early", "entry_option_price": 14.3, "hypothetical_budget": 42605.4, "hypothetical_contracts": 29, "matched_signals": 37, "option_liquidity_status": "ok", "option_open_interest": 632.0, "option_spread_pct": 4.2, "option_volume": 57.0, "reason": "shadow_mode_no_order", "recovery_stability_score": 0.839, "shadow_only": true, "success_rate": 91.89, "ticker": "CEG", "timing_score": 0.521, "top_candidates": [{"current_drop_pct": 0.92, "early_entry_score": 0.766, "early_reclaim_pct": 72.3, "matched_signals": 37, "recovery_stability_score": 0.839, "success_rate": 91.89, "ticker": "CEG", "timing_score": 0.521, "trend_health_status": "ok"}], "trend_health_status": "ok", "would_enter": true}
+2026-12-10T10:55:01.586877-05:00      manage_1100               exit                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"asset_type": "option", "contract_symbol": "NXPI270115C00250000", "fill_price": 17.685, "pnl": -4716.0, "reason": "stop_loss_hit_at_scan", "return_pct": -10.0, "ticker": "NXPI"}
+2026-12-10T10:55:01.586877-05:00      manage_1100               exit                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"asset_type": "option", "contract_symbol": "AMGN270115C00490000", "fill_price": 13.725, "pnl": -4727.5, "reason": "stop_loss_hit_at_scan", "return_pct": -10.0, "ticker": "AMGN"}
+2026-12-10T00:00:05.769183-05:00     data_refresh       data_refresh                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         {'saved': 91, 'empty': 2}
+2026-12-09T11:40:01.733034-05:00 early_entry_1140 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-09T11:00:53.730668-05:00 early_entry_1100 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-09T00:00:05.940724-05:00     data_refresh       data_refresh                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         {'saved': 91, 'empty': 2}
+2026-12-08T15:10:04.471114-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   {"reason": "already_processed"}
+2026-12-08T15:05:05.758425-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   {"reason": "already_processed"}
+2026-12-08T15:00:06.418140-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   {"reason": "already_processed"}
 ```
 
 ## Equity Curves
@@ -72,27 +86,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261210092609)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261210105501)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261210092609)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261210105501)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261210092609)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261210105501)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261210092609)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261210105501)
 
 </details>
