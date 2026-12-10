@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-10 08:15:06 EST`
-Last processed slot: `share_ext_0815`
+Latest checkpoint (ET): `2026-12-10 08:20:01 EST`
+Last processed slot: `share_ext_0820`
 
 ## Active Configuration
 
@@ -37,8 +37,8 @@ Last processed slot: `share_ext_0815`
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  NXPI     option         option NXPI270115C00250000       2026-12-08                   2     24     47160.0                 46080.0        19.65           19.2      256.10        266.20     last_price_stale                        NaN                unavailable                   False         -1080.0                  -2.29         91.89               37              0.84         50.09            0.00                  71.71                 579.0           20.0               0.10                      ok
-  AMGN     option         option AMGN270115C00490000       2026-12-07                   3     31     47275.0                 45260.0        15.25           14.6      480.35        477.24     last_price_stale                        NaN                unavailable                   False         -2015.0                  -4.26        100.00               13              1.03         31.83            1.56                  30.47                1596.0           46.0               0.09                      ok
+  NXPI     option         option NXPI270115C00250000       2026-12-08                   2     24     47160.0                 46080.0        19.65           19.2      256.10         266.2     last_price_stale                        NaN                unavailable                   False         -1080.0                  -2.29         91.89               37              0.84         50.09            0.00                  71.71                 579.0           20.0               0.10                      ok
+  AMGN     option         option AMGN270115C00490000       2026-12-07                   3     31     47275.0                 45260.0        15.25           14.6      480.35         478.0     last_price_stale                        NaN                unavailable                   False         -2015.0                  -4.26        100.00               13              1.03         31.83            1.56                  30.47                1596.0           46.0               0.09                      ok
 ```
 
 ## Today's Closed Trades (2026-12-10)
@@ -72,27 +72,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261210081506)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261210082001)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261210081506)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261210082001)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261210081506)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261210082001)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261210081506)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261210082001)
 
 </details>
