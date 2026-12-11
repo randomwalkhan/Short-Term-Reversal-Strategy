@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-11 14:50:05 EST`
+Latest checkpoint (ET): `2026-12-11 14:55:04 EST`
 Last processed slot: `entry_1500`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `entry_1500`
 ## Portfolio Snapshot
 
 - Cash: `$43,523.30`
-- Equity: `$85,210.80`
+- Equity: `$84,923.30`
 - Realized PnL: `$75,210.80`
-- Unrealized PnL: `$0.00`
+- Unrealized PnL: `$-287.50`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  CRWD     option         option CRWD270115C00232500       2026-12-11                   0     23     41687.5                 41687.5        18.12          18.12      232.04        231.91          bid_ask_mid                      18.12                bid_ask_mid                    True             0.0                    0.0         84.21               38              1.08         63.41           63.41                   87.9                 524.0          236.0               0.06                      ok
+  CRWD     option         option CRWD270115C00232500       2026-12-11                   0     23     41687.5                 41400.0        18.12           18.0      232.04         231.2          bid_ask_mid                       18.0                bid_ask_mid                    True          -287.5                  -0.69         84.21               38              1.08         63.41           64.23                   87.9                 524.0          236.0               0.06                      ok
 ```
 
 ## Today's Closed Trades (2026-12-11)
@@ -48,24 +48,25 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-  CRWD           84.21               38            1.08              1.77        233.81                87.90         0.587          pass              0.499             47.0                           0.333                6.83              0.482                                 ok            True                  False
-   TRI           95.00               20            1.31              0.98        105.97                41.28         0.557          pass              0.574             17.2                           0.353               -6.02             -0.128                                 ok            True                  False
-  SNPS           81.25               32            1.13              3.49        440.87                64.24         0.552          pass              0.413             59.2                           0.356                4.12              0.350                                 ok            True                  False
-  INTU           80.00               40            0.54              1.05        278.86                59.37         0.529          pass              0.468             71.6                           0.408                2.16              0.364                                 ok            True                  False
-  ALNY           83.33               36            1.12              1.36        172.94                55.85         0.507          pass              0.345             10.6                           0.155                5.46              0.862                                 ok            True                  False
-  COST          100.00                4            0.41              3.04       1065.02                16.15         0.640          pass              0.672             69.3                           0.595               -3.26             -0.192           downtrend_blocked_streak           False                  False
-    ZS           79.41               34            1.49              2.74        261.15                97.90         0.628          pass              0.337             38.1                           0.293                7.90              0.604                                 ok           False                  False
-   KHC           93.75               16            0.38              0.07         24.97                33.06         0.599          pass              0.562             31.9                           0.271               -4.48             -0.142                                 ok           False                  False
-   EXC           83.33                6            1.11              0.35         44.29                14.05         0.558          pass              0.164              6.6                           0.200               -4.96             -0.341 downtrend_blocked_slope_and_streak           False                  False
-   AEP           87.50                8            1.17              1.01        123.64                19.41         0.551          pass              0.278              7.5                           0.144               -3.96             -0.347            downtrend_blocked_slope           False                  False
-   XEL          100.00                1            2.14              1.17         77.40                13.93         0.545          pass              0.467              4.0                           0.156               -6.43             -0.563 downtrend_blocked_slope_and_streak           False                  False
-  GOOG           77.78               18            1.69              3.18        266.98                44.72         0.536          pass              0.260             51.0                           0.611               -3.10             -0.677 downtrend_blocked_slope_and_streak           False                  False
+  CRWD           82.86               35            1.39              2.29        233.59                87.90         0.586          pass              0.396             31.4                           0.286                6.49              0.468                                 ok            True                  False
+   TRI           95.45               22            1.13              0.84        106.03                41.28         0.556          pass              0.622             28.8                           0.456               -5.84             -0.120                                 ok            True                  False
+  INTU           80.00               40            0.83              1.62        278.62                59.37         0.512          pass              0.420             56.3                           0.328                1.86              0.351                                 ok            True                  False
+  INSM           86.67               45            0.00              0.00        170.40                82.77         0.716          pass              0.749            100.0                           0.546               -0.02             -0.012                                 ok           False                  False
+   STX           73.17               41            0.02              0.07        504.54               102.59         0.676          pass              0.565             99.1                           0.528               -1.02             -1.050                                 ok           False                  False
+    ZS           78.57               28            1.82              3.35        260.90                97.90         0.644          pass              0.258             24.6                           0.238                7.54              0.589                                 ok           False                  False
+  COST          100.00                4            0.45              3.40       1064.86                16.15         0.637          pass              0.661             65.8                           0.547               -3.31             -0.194           downtrend_blocked_streak           False                  False
+   KHC           93.75               16            0.43              0.08         24.97                33.06         0.596          pass              0.534             22.6                           0.214               -4.53             -0.144                                 ok           False                  False
+   EXC           83.33                6            1.06              0.33         44.30                14.05         0.561          pass              0.179             11.3                           0.244               -4.90             -0.339 downtrend_blocked_slope_and_streak           False                  False
+  SNPS           78.57               28            1.35              4.16        440.59                64.24         0.560          pass              0.330             51.3                           0.310                3.89              0.340                                 ok           False                  False
+   AEP           87.50                8            1.10              0.96        123.66                19.41         0.555          pass              0.294             12.9                           0.245               -3.89             -0.344            downtrend_blocked_slope           False                  False
+   XEL          100.00                1            2.16              1.18         77.39                13.93         0.544          pass              0.464              3.2                           0.148               -6.45             -0.564 downtrend_blocked_slope_and_streak           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot         event_type                                                                                                                                                                                                                                                                                                                                                                                                                                  detail
+2026-12-11T14:55:04.311648-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                         {"reason": "already_processed"}
 2026-12-11T14:50:05.308017-05:00       entry_1500              entry {"allocated_cash": 41687.5, "asset_type": "option", "contract_symbol": "CRWD270115C00232500", "contracts": 23, "early_entry_score": 0.499, "entry_mode": "regular", "entry_option_price": 18.125, "execution_mode": "option", "matched_signals": 38, "option_liquidity_status": "ok", "option_open_interest": 524.0, "option_spread_pct": 5.79, "option_volume": 236.0, "success_rate": 84.21, "ticker": "CRWD", "timing_score": 0.587}
 2026-12-11T14:50:05.308017-05:00       entry_1500     timing_overlay                                                                                                                                                                                                                                                                                                                            {"status": "cached", "threshold": 0.5, "trade_date_et": "2026-12-11", "training_samples": 6120, "window": 5}
 2026-12-11T12:00:05.129133-05:00 early_entry_1200 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -75,7 +76,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-11T11:40:06.202352-05:00 early_entry_1140 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-11T11:35:05.187365-05:00 early_entry_1135 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-11T11:30:05.104695-05:00 early_entry_1130 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-11T11:25:04.293252-05:00 early_entry_1125 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261211145005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261211145504)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261211145005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261211145504)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261211145005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261211145504)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261211145005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261211145504)
 
 </details>
