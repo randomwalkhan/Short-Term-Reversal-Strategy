@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-11 15:38:33 EST`
-Last slot: `manage_1530`
+Latest checkpoint (ET): `2026-12-11 15:43:37 EST`
+Last slot: `manual`
 
 ## Alpaca Paper Account
 
@@ -15,7 +15,7 @@ Last slot: `manage_1530`
 
 ```text
 ticker status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-  CRWD   open    regular CRWD270115C00232500          2               18.35                  17.7          bid_ask_mid                       17.7                    True          3540.0          -130.0              -3.542234                   0
+  CRWD   open    regular CRWD270115C00232500          2               18.35                  17.6          bid_ask_mid                       17.6                    True          3520.0          -150.0              -4.087193                   0
 ```
 
 ## Closed Trades
