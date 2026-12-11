@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-11 14:20:01 EST`
+Latest checkpoint (ET): `2026-12-11 14:25:05 EST`
 Last processed slot: `manage_1430`
 
 ## Active Configuration
@@ -45,18 +45,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-  CRWD           84.21               38            1.24              2.04        233.69                87.90         0.578          pass              0.473             38.8                           0.208                6.65              0.475                                 ok            True                  False
-  SNPS           81.82               33            0.82              2.53        441.29                64.24         0.564          pass              0.470             70.4                           0.369                4.45              0.364                                 ok            True                  False
-   TRI           94.74               19            1.47              1.10        105.92                41.28         0.554          pass              0.522              4.6                           0.143               -6.17             -0.136                                 ok            True                  False
-  INSM           86.67               45            0.00              0.00        170.40                82.77         0.716          pass              0.749             99.9                           0.423               -0.02             -0.012                                 ok           False                  False
-    ZS           75.86               29            1.67              3.07        261.01                97.90         0.643          pass              0.283             30.7                           0.179                7.70              0.596                                 ok           False                  False
-  COST          100.00                4            0.42              3.13       1064.98                16.15         0.639          pass              0.669             68.5                           0.514               -3.28             -0.192           downtrend_blocked_streak           False                  False
-   KHC           95.00               20            0.18              0.03         24.99                33.06         0.590          pass              0.601             25.0                           0.158               -4.29             -0.133                                 ok           False                  False
-   EXC           83.33                6            0.96              0.30         44.31                14.05         0.568          pass              0.146              0.0                           0.082               -4.80             -0.334 downtrend_blocked_slope_and_streak           False                  False
-   AEP           91.67               12            0.87              0.75        123.75                19.41         0.552          pass              0.389              3.2                           0.175               -3.66             -0.333            downtrend_blocked_slope           False                  False
-  INTU           80.00               40            0.22              0.43        279.13                59.37         0.549          pass              0.520             88.5                           0.542                2.49              0.379                                 ok           False                  False
- GOOGL           76.47               17            1.73              3.29        270.57                47.13         0.544          pass              0.259             52.6                           0.431               -2.72             -0.636 downtrend_blocked_slope_and_streak           False                  False
-  GOOG           76.47               17            1.86              3.49        266.84                44.72         0.531          pass              0.238             46.1                           0.420               -3.26             -0.685 downtrend_blocked_slope_and_streak           False                  False
+  CRWD           84.21               38            1.32              2.16        233.64                87.90         0.574          pass              0.462             35.3                           0.189                6.58              0.471                                 ok            True                  False
+  SNPS           82.35               34            0.69              2.15        441.45                64.24         0.566          pass              0.504             74.9                           0.410                4.58              0.370                                 ok            True                  False
+   TRI           95.00               20            1.32              0.98        105.97                41.28         0.557          pass              0.573             16.9                           0.275               -6.02             -0.129                                 ok            True                  False
+  ALNY           86.05               43            0.58              0.70        173.22                55.85         0.504          pass              0.412              0.0                           0.150                6.04              0.887                                 ok            True                  False
+  INSM           86.67               45            0.01              0.01        170.40                82.77         0.716          pass              0.524             25.0                           0.155               -0.03             -0.013                                 ok           False                  False
+    ZS           75.86               29            1.67              3.07        261.01                97.90         0.643          pass              0.283             30.7                           0.176                7.70              0.596                                 ok           False                  False
+  COST          100.00                4            0.38              2.87       1065.09                16.15         0.641          pass              0.677             71.1                           0.579               -3.24             -0.191           downtrend_blocked_streak           False                  False
+   KHC           95.00               20            0.18              0.03         24.99                33.06         0.590          pass              0.601             25.0                           0.161               -4.29             -0.133                                 ok           False                  False
+   EXC           83.33                6            0.91              0.28         44.32                14.05         0.571          pass              0.160              4.7                           0.256               -4.76             -0.332 downtrend_blocked_slope_and_streak           False                  False
+   AEP           91.67               12            0.89              0.78        123.74                19.41         0.550          pass              0.387              2.6                           0.149               -3.69             -0.334            downtrend_blocked_slope           False                  False
+  INTU           80.00               40            0.25              0.48        279.10                59.37         0.547          pass              0.516             87.0                           0.459                2.46              0.377                                 ok           False                  False
+ GOOGL           75.00               16            1.78              3.39        270.53                47.13         0.545          pass              0.248             51.1                           0.324               -2.77             -0.639 downtrend_blocked_slope_and_streak           False                  False
 ```
 
 ## Recent Events
@@ -82,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261211142001)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261211142505)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261211142001)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261211142505)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261211142001)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261211142505)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261211142001)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261211142505)
 
 </details>
