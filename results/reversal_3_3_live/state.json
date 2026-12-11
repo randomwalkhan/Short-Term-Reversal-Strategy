@@ -1,8 +1,39 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 85210.80035667421,
-  "positions": [],
+  "cash": 43523.30035667421,
+  "positions": [
+    {
+      "position_id": "CRWD_20261211T145005",
+      "ticker": "CRWD",
+      "asset_type": "option",
+      "execution_mode": "option",
+      "contract_symbol": "CRWD270115C00232500",
+      "expiry": "2027-01-15",
+      "strike": 232.5,
+      "entry_timestamp": "2026-12-11T14:50:05.308017-05:00",
+      "entry_trade_date": "2026-12-11",
+      "entry_slot": "entry_1500",
+      "entry_spot": 232.0399932861328,
+      "entry_option_price": 18.125,
+      "entry_bid": 17.6,
+      "entry_ask": 18.65,
+      "entry_iv_pct": 63.40978973388673,
+      "contracts": 23,
+      "allocated_cash": 41687.5,
+      "success_rate": 84.21,
+      "matched_signals": 38,
+      "current_drop_pct": 1.08,
+      "rolling_sigma_20d_pct": 87.9,
+      "planned_tp_day1": 20.84375,
+      "planned_tp_day2": 20.84375,
+      "planned_stop": 16.3125,
+      "option_open_interest": 524.0,
+      "option_volume": 236.0,
+      "option_spread_pct": 0.057931034482758464,
+      "option_liquidity_status": "ok"
+    }
+  ],
   "processed_slots": {
     "2026-03-24": [
       "manage_1330",
@@ -5591,7 +5622,9 @@
     ],
     "2026-12-09": [],
     "2026-12-10": [],
-    "2026-12-11": []
+    "2026-12-11": [
+      "entry_1500"
+    ]
   },
   "start_date": "2026-03-24"
 }
