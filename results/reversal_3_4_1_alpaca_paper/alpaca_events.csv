@@ -11156,3 +11156,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-10T11:43:18.752559-05:00,2026-12-10,exit,exit_filled,"{""contract_symbol"": ""NXPI270115C00250000"", ""exit_price"": 15.3, ""pnl"": -1040.0, ""reason"": ""stop_loss_hit_at_scan"", ""ticker"": ""NXPI""}"
 2026-12-10T11:43:18.752559-05:00,2026-12-10,early_entry_1140,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-10T14:53:58.146670-05:00,2026-12-10,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_volume"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""NXPI""}"
+2026-12-11T10:03:35.139099-05:00,2026-12-11,early_entry_1000,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
