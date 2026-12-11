@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-11 09:25:04 EST`
+Latest checkpoint (ET): `2026-12-11 09:30:01 EST`
 Last processed slot: `manage_0930`
 
 ## Active Configuration
@@ -43,7 +43,21 @@ _None_
 
 ## Current Screener Snapshot
 
-_None_
+```text
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
+    ZS           80.00               35            1.13              2.08        261.44                97.90         0.656          pass              0.264             10.5                           0.210                8.30              0.621                                 ok            True                  False
+  CRWD           84.62               39            0.62              1.02        234.13                87.90         0.610          pass              0.570             64.1                           0.366                7.33              0.503                                 ok            True                  False
+  PANW           84.62               39            0.55              1.70        438.39                79.44         0.596          pass              0.584             69.2                           0.366               19.07              1.733                                 ok            True                  False
+  SNPS           81.25               32            0.93              2.87        441.14                64.24         0.580          pass              0.238              0.0                           0.200                4.33              0.359                                 ok            True                  False
+  FTNT           83.87               31            1.37              1.65        170.68                74.35         0.572          pass              0.300              0.0                           0.308               21.19              2.437                                 ok            True                  False
+  NVDA           70.00               40            0.00              0.00        125.57               125.96         0.788          pass              0.579            100.0                           0.606              -16.43             -2.374 downtrend_blocked_slope_and_streak           False                  False
+  MRVL           80.00               40            0.30              0.30        145.04               106.96         0.691          pass              0.539             89.9                           0.549                2.99             -0.030                                 ok           False                  False
+  COST          100.00                4            0.12              0.92       1065.92                16.15         0.661          pass              0.670             68.1                           0.399               -2.99             -0.179           downtrend_blocked_streak           False                  False
+   ADI          100.00                5            5.10             12.33        340.22                96.50         0.660          pass              0.474              2.7                           0.252               -4.94             -0.769            downtrend_blocked_slope           False                  False
+  MSTR           68.42               38            1.04              0.47         64.13               106.66         0.636          pass              0.424             57.8                           0.474              -22.00             -3.001            downtrend_blocked_slope           False                  False
+  NXPI           95.12               41            0.19              0.33        251.12                72.09         0.631          pass              0.663              0.0                           0.350               -0.55             -0.331                                 ok           False                  False
+  CSCO           75.00               32            0.72              0.59        115.83                57.42         0.554          pass              0.356             51.2                           0.375               18.76              2.130                                 ok           False                  False
+```
 
 ## Recent Events
 
@@ -68,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261211092504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261211093001)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261211092504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261211093001)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261211092504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261211093001)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261211092504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261211093001)
 
 </details>
