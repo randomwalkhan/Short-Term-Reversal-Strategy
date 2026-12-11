@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-11 14:52:02 EST`
+Latest checkpoint (ET): `2026-12-11 14:58:04 EST`
 Last slot: `entry_1500`
 
 ## Alpaca Paper Account
@@ -14,8 +14,8 @@ Last slot: `entry_1500`
 ## Open / Pending Positions
 
 ```text
-ticker          status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price  unrealized_pnl  unrealized_return_pct
-  CRWD entry_submitted    regular CRWD270115C00232500          2                18.0                   NaN             NaN                    NaN
+ticker status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
+  CRWD   open    regular CRWD270115C00232500          2               18.35                 17.95          bid_ask_mid                      17.95                    True          3590.0           -80.0              -2.179837                   0
 ```
 
 ## Closed Trades
@@ -48,6 +48,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot            event_type                                                                                                                                                                                   detail
+2026-12-11T14:58:04.680772-05:00       entry_1500          entry_filled                                                                                      {"contract_symbol": "CRWD270115C00232500", "contracts": 2, "filled_price": 18.35, "ticker": "CRWD"}
 2026-12-11T14:52:02.818870-05:00       entry_1500 entry_order_submitted {"alpaca_order_id": "a80301fe-7863-4f92-96b1-c05a89fb0968", "contract_symbol": "CRWD270115C00232500", "contracts": 2, "entry_mode": "regular", "limit_price": "18.40", "ticker": "CRWD"}
 2026-12-11T11:59:24.484803-05:00 early_entry_1155    early_entry_shadow                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-11T11:53:13.626683-05:00 early_entry_1150    early_entry_shadow                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -67,5 +68,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-11T10:28:00.509544-05:00 early_entry_1025    early_entry_shadow                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-11T10:21:47.835236-05:00 early_entry_1020    early_entry_shadow                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-11T10:15:41.911702-05:00 early_entry_1015    early_entry_shadow                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-11T10:09:41.355719-05:00 early_entry_1005    early_entry_shadow                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```

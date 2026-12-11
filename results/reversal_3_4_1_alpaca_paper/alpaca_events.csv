@@ -11177,3 +11177,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-11T11:53:13.626683-05:00,2026-12-11,early_entry_1150,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-11T11:59:24.484803-05:00,2026-12-11,early_entry_1155,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-11T14:52:02.818870-05:00,2026-12-11,entry_1500,entry_order_submitted,"{""alpaca_order_id"": ""a80301fe-7863-4f92-96b1-c05a89fb0968"", ""contract_symbol"": ""CRWD270115C00232500"", ""contracts"": 2, ""entry_mode"": ""regular"", ""limit_price"": ""18.40"", ""ticker"": ""CRWD""}"
+2026-12-11T14:58:04.680772-05:00,2026-12-11,entry_1500,entry_filled,"{""contract_symbol"": ""CRWD270115C00232500"", ""contracts"": 2, ""filled_price"": 18.35, ""ticker"": ""CRWD""}"
