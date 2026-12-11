@@ -2,7 +2,36 @@
   "blocked_trade_dates": [
     "2026-05-11"
   ],
-  "positions": [],
+  "positions": [
+    {
+      "allocated_cash": 3600.0,
+      "alpaca_entry_client_order_id": "rev-20261211145202-crwd-regular",
+      "alpaca_entry_order_id": "a80301fe-7863-4f92-96b1-c05a89fb0968",
+      "asset_type": "option",
+      "contract_symbol": "CRWD270115C00232500",
+      "contracts": 2,
+      "current_drop_pct": 1.21,
+      "early_entry_score": 0.478,
+      "entry_mode": "regular",
+      "entry_option_price": 18.0,
+      "entry_slot": "entry_1500",
+      "entry_spot": 231.72999572753906,
+      "entry_timestamp": "2026-12-11T14:52:02.818870-05:00",
+      "entry_trade_date": "2026-12-11",
+      "execution_mode": "alpaca_paper_option",
+      "expiry": "2027-01-15",
+      "matched_signals": 38,
+      "planned_stop": 16.2,
+      "planned_tp_day1": 20.7,
+      "planned_tp_day2": 20.7,
+      "position_id": "CRWD_20261211T145202",
+      "status": "entry_submitted",
+      "strike": 232.5,
+      "success_rate": 84.21,
+      "ticker": "CRWD",
+      "timing_score": 0.58
+    }
+  ],
   "start_date": "2026-03-24",
   "version": "3.5-alpaca-paper.1"
 }
