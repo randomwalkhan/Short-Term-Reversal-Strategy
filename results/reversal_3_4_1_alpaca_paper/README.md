@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-12 13:19:20 EST`
+Latest checkpoint (ET): `2026-12-12 13:24:24 EST`
 Last slot: `manage_1330`
 
 ## Alpaca Paper Account
@@ -47,25 +47,25 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 ## Recent Events
 
 ```text
-                    timestamp_et             slot    event_type                                      detail
-2026-12-12T13:19:20.681806-05:00      manage_1330 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T13:14:16.884869-05:00           manual market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T13:09:12.767303-05:00      manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T13:04:08.483133-05:00      manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:59:04.484894-05:00      manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:54:00.534052-05:00      manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:48:56.826684-05:00      manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:43:53.147021-05:00           manual market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:38:49.319491-05:00      manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:33:45.652417-05:00      manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:28:41.834568-05:00      manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:23:37.900760-05:00      manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:18:33.882242-05:00      manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:13:30.122410-05:00           manual market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:08:25.973944-05:00      manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T12:03:21.343195-05:00      manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T11:58:17.551861-05:00      manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T11:53:13.751531-05:00      manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T11:48:09.943805-05:00      manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T11:43:06.134597-05:00 early_entry_1140 market_closed {"holiday_name": null, "reason": "weekend"}
+                    timestamp_et        slot    event_type                                      detail
+2026-12-12T13:24:24.387329-05:00 manage_1330 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T13:19:20.681806-05:00 manage_1330 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T13:14:16.884869-05:00      manual market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T13:09:12.767303-05:00 manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T13:04:08.483133-05:00 manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:59:04.484894-05:00 manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:54:00.534052-05:00 manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:48:56.826684-05:00 manage_1300 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:43:53.147021-05:00      manual market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:38:49.319491-05:00 manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:33:45.652417-05:00 manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:28:41.834568-05:00 manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:23:37.900760-05:00 manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:18:33.882242-05:00 manage_1230 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:13:30.122410-05:00      manual market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:08:25.973944-05:00 manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T12:03:21.343195-05:00 manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T11:58:17.551861-05:00 manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T11:53:13.751531-05:00 manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
+2026-12-12T11:48:09.943805-05:00 manage_1200 market_closed {"holiday_name": null, "reason": "weekend"}
 ```
