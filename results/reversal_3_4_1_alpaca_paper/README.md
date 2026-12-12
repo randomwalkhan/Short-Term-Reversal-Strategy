@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-12 08:45:49 EST`
-Last slot: `share_ext_0845`
+Latest checkpoint (ET): `2026-12-12 08:50:53 EST`
+Last slot: `share_ext_0850`
 
 ## Alpaca Paper Account
 
@@ -48,6 +48,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et           slot    event_type                                      detail
+2026-12-12T08:50:53.191019-05:00 share_ext_0850 market_closed {"holiday_name": null, "reason": "weekend"}
 2026-12-12T08:45:49.473841-05:00 share_ext_0845 market_closed {"holiday_name": null, "reason": "weekend"}
 2026-12-12T08:40:45.393390-05:00 share_ext_0840 market_closed {"holiday_name": null, "reason": "weekend"}
 2026-12-12T08:35:41.557009-05:00 share_ext_0835 market_closed {"holiday_name": null, "reason": "weekend"}
@@ -67,5 +68,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-12T07:24:47.707897-05:00 share_ext_0720 market_closed {"holiday_name": null, "reason": "weekend"}
 2026-12-12T07:19:43.819719-05:00 share_ext_0715 market_closed {"holiday_name": null, "reason": "weekend"}
 2026-12-12T07:14:40.092498-05:00 share_ext_0710 market_closed {"holiday_name": null, "reason": "weekend"}
-2026-12-12T07:09:36.445569-05:00 share_ext_0705 market_closed {"holiday_name": null, "reason": "weekend"}
 ```
