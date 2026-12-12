@@ -11310,3 +11310,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-12T10:57:30.337050-05:00,2026-12-12,manage_1100,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
 2026-12-12T11:02:34.104957-05:00,2026-12-12,manage_1100,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
 2026-12-12T11:07:38.027928-05:00,2026-12-12,manage_1100,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
+2026-12-12T11:12:41.894533-05:00,2026-12-12,early_entry_1110,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
