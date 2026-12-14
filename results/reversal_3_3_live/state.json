@@ -1,8 +1,39 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 81042.05035667421,
-  "positions": [],
+  "cash": 40575.05035667421,
+  "positions": [
+    {
+      "position_id": "KHC_20261214T150114",
+      "ticker": "KHC",
+      "asset_type": "option",
+      "execution_mode": "option",
+      "contract_symbol": "KHC270115C00025000",
+      "expiry": "2027-01-15",
+      "strike": 25.0,
+      "entry_timestamp": "2026-12-14T15:01:14.603850-05:00",
+      "entry_trade_date": "2026-12-14",
+      "entry_slot": "entry_1500",
+      "entry_spot": 24.434999465942383,
+      "entry_option_price": 0.615,
+      "entry_bid": 0.59,
+      "entry_ask": 0.64,
+      "entry_iv_pct": 30.51827294921875,
+      "contracts": 658,
+      "allocated_cash": 40467.0,
+      "success_rate": 92.86,
+      "matched_signals": 14,
+      "current_drop_pct": 0.55,
+      "rolling_sigma_20d_pct": 33.67,
+      "planned_tp_day1": 0.7072499999999999,
+      "planned_tp_day2": 0.7072499999999999,
+      "planned_stop": 0.5535,
+      "option_open_interest": 16200.0,
+      "option_volume": 911.0,
+      "option_spread_pct": 0.08130081300813015,
+      "option_liquidity_status": "ok"
+    }
+  ],
   "processed_slots": {
     "2026-03-24": [
       "manage_1330",
@@ -5632,7 +5663,9 @@
       "share_ext_0250",
       "share_ext_0255"
     ],
-    "2026-12-14": []
+    "2026-12-14": [
+      "entry_1500"
+    ]
   },
   "start_date": "2026-03-24"
 }
