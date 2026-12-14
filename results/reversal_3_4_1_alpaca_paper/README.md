@@ -1,13 +1,13 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-14 14:05:58 EST`
-Last slot: `manage_1400`
+Latest checkpoint (ET): `2026-12-14 15:07:53 EST`
+Last slot: `entry_1500`
 
 ## Alpaca Paper Account
 
 - Status: `ACTIVE`
 - Cash: `$73,611.28`
-- Portfolio value: `$76,751.28`
+- Portfolio value: `$76,621.28`
 - Strategy capital cap: `$10,000.00`
 - Options level: `3`
 
@@ -15,7 +15,7 @@ Last slot: `manage_1400`
 
 ```text
 ticker         status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-  CRWD exit_submitted    regular CRWD270115C00232500          2               18.35                 16.35          bid_ask_mid                      16.35                    True          3270.0          -400.0             -10.899183                   1
+  CRWD exit_submitted    regular CRWD270115C00232500          2               18.35                  15.7          bid_ask_mid                       15.7                    True          3140.0          -530.0             -14.441417                   1
 ```
 
 ## Closed Trades
@@ -48,6 +48,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot           event_type                                                                                                                                                                                    detail
+2026-12-14T15:07:53.873220-05:00       entry_1500        entry_skipped                                                            {"entry_mode": "regular", "option_liquidity_status": "low_volume", "reason": "no_trade_low_option_liquidity", "ticker": "ADP"}
 2026-12-14T11:47:42.362270-05:00 early_entry_1145   early_entry_shadow                                                                                                                     {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-14T10:44:51.773760-05:00 early_entry_1040   early_entry_shadow                                                                                                                     {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-14T09:56:56.892906-05:00      manage_1000 exit_order_submitted {"alpaca_order_id": "19e3a34d-f19d-4162-a31c-51a07ff43e3d", "contract_symbol": "CRWD270115C00232500", "limit_price": "21.85", "reason": "take_profit_day1_hit_at_scan", "ticker": "CRWD"}
@@ -67,5 +68,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-13T22:50:54.341980-05:00   share_ext_2250        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
 2026-12-13T22:45:49.996946-05:00   share_ext_2245        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
 2026-12-13T22:35:14.002688-05:00   share_ext_2235        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T22:30:10.198622-05:00   share_ext_2230        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
 ```
