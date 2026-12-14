@@ -11722,3 +11722,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-14T10:44:51.773760-05:00,2026-12-14,early_entry_1040,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-14T11:47:42.362270-05:00,2026-12-14,early_entry_1145,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-14T15:07:53.873220-05:00,2026-12-14,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_volume"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""ADP""}"
+2026-12-14T16:28:37.315750-05:00,2026-12-14,exit,exit_not_filled,"{""contract_symbol"": ""CRWD270115C00232500"", ""status"": ""expired"", ""ticker"": ""CRWD""}"
