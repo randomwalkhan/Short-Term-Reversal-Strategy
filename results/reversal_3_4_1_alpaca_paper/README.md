@@ -1,13 +1,13 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-14 09:56:56 EST`
-Last slot: `manage_1000`
+Latest checkpoint (ET): `2026-12-14 10:44:51 EST`
+Last slot: `early_entry_1040`
 
 ## Alpaca Paper Account
 
 - Status: `ACTIVE`
 - Cash: `$73,611.28`
-- Portfolio value: `$77,451.28`
+- Portfolio value: `$77,291.28`
 - Strategy capital cap: `$10,000.00`
 - Options level: `3`
 
@@ -15,7 +15,7 @@ Last slot: `manage_1000`
 
 ```text
 ticker         status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-  CRWD exit_submitted    regular CRWD270115C00232500          2               18.35                22.575          bid_ask_mid                     22.575                    True          4515.0           845.0              23.024523                   1
+  CRWD exit_submitted    regular CRWD270115C00232500          2               18.35                19.025          bid_ask_mid                     19.025                    True          3805.0           135.0               3.678474                   1
 ```
 
 ## Closed Trades
@@ -47,25 +47,25 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 ## Recent Events
 
 ```text
-                    timestamp_et           slot           event_type                                                                                                                                                                                    detail
-2026-12-14T09:56:56.892906-05:00    manage_1000 exit_order_submitted {"alpaca_order_id": "19e3a34d-f19d-4162-a31c-51a07ff43e3d", "contract_symbol": "CRWD270115C00232500", "limit_price": "21.85", "reason": "take_profit_day1_hit_at_scan", "ticker": "CRWD"}
-2026-12-13T23:56:55.633050-05:00 share_ext_2355        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:51:51.665162-05:00 share_ext_2350        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:46:47.429231-05:00 share_ext_2345        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:41:42.407287-05:00 share_ext_2340        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:36:36.143286-05:00 share_ext_2335        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:31:29.114394-05:00 share_ext_2330        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:26:25.136887-05:00 share_ext_2325        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:21:20.846508-05:00 share_ext_2320        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:16:17.029353-05:00 share_ext_2315        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:11:12.852234-05:00 share_ext_2310        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:06:08.700640-05:00 share_ext_2305        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:01:02.734016-05:00 share_ext_2300        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T22:55:58.800463-05:00 share_ext_2255        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T22:50:54.341980-05:00 share_ext_2250        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T22:45:49.996946-05:00 share_ext_2245        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T22:35:14.002688-05:00 share_ext_2235        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T22:30:10.198622-05:00 share_ext_2230        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T22:25:06.405425-05:00 share_ext_2225        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
-2026-12-13T22:20:02.712110-05:00 share_ext_2220        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+                    timestamp_et             slot           event_type                                                                                                                                                                                    detail
+2026-12-14T10:44:51.773760-05:00 early_entry_1040   early_entry_shadow                                                                                                                     {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-14T09:56:56.892906-05:00      manage_1000 exit_order_submitted {"alpaca_order_id": "19e3a34d-f19d-4162-a31c-51a07ff43e3d", "contract_symbol": "CRWD270115C00232500", "limit_price": "21.85", "reason": "take_profit_day1_hit_at_scan", "ticker": "CRWD"}
+2026-12-13T23:56:55.633050-05:00   share_ext_2355        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:51:51.665162-05:00   share_ext_2350        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:46:47.429231-05:00   share_ext_2345        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:41:42.407287-05:00   share_ext_2340        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:36:36.143286-05:00   share_ext_2335        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:31:29.114394-05:00   share_ext_2330        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:26:25.136887-05:00   share_ext_2325        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:21:20.846508-05:00   share_ext_2320        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:16:17.029353-05:00   share_ext_2315        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:11:12.852234-05:00   share_ext_2310        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:06:08.700640-05:00   share_ext_2305        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T23:01:02.734016-05:00   share_ext_2300        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T22:55:58.800463-05:00   share_ext_2255        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T22:50:54.341980-05:00   share_ext_2250        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T22:45:49.996946-05:00   share_ext_2245        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T22:35:14.002688-05:00   share_ext_2235        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T22:30:10.198622-05:00   share_ext_2230        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
+2026-12-13T22:25:06.405425-05:00   share_ext_2225        market_closed                                                                                                                                               {"holiday_name": null, "reason": "weekend"}
 ```
