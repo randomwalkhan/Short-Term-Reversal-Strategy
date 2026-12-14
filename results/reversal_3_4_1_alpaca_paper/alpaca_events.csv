@@ -11677,3 +11677,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-13T20:13:25.006587-05:00,2026-12-13,share_ext_2010,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
 2026-12-13T20:18:28.827876-05:00,2026-12-13,share_ext_2015,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
 2026-12-13T20:23:32.625280-05:00,2026-12-13,share_ext_2020,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
+2026-12-13T20:28:36.417263-05:00,2026-12-13,share_ext_2025,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
