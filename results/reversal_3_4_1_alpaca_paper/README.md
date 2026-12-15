@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-15 10:53:00 EST`
+Latest checkpoint (ET): `2026-12-15 10:59:06 EST`
 Last slot: `manage_1100`
 
 ## Alpaca Paper Account
@@ -45,6 +45,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot           event_type                                                                                                                                                                                                               detail
+2026-12-15T10:59:06.295302-05:00 early_entry_1055   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:53:00.592775-05:00 early_entry_1050   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:46:54.219442-05:00 early_entry_1045   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:40:52.570202-05:00 early_entry_1040   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -64,5 +65,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-14T16:28:37.315750-05:00             exit      exit_not_filled                                                                                                                                    {"contract_symbol": "CRWD270115C00232500", "status": "expired", "ticker": "CRWD"}
 2026-12-14T15:07:53.873220-05:00       entry_1500        entry_skipped                                                                                       {"entry_mode": "regular", "option_liquidity_status": "low_volume", "reason": "no_trade_low_option_liquidity", "ticker": "ADP"}
 2026-12-14T11:47:42.362270-05:00 early_entry_1145   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-14T10:44:51.773760-05:00 early_entry_1040   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
