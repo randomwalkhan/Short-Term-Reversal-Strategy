@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-15 11:29:43 EST`
+Latest checkpoint (ET): `2026-12-15 11:35:47 EST`
 Last slot: `manage_1130`
 
 ## Alpaca Paper Account
@@ -45,6 +45,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot           event_type                                                                                                                                                                                                               detail
+2026-12-15T11:35:47.136523-05:00 early_entry_1135   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T11:29:43.544389-05:00 early_entry_1125   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T11:23:36.578609-05:00 early_entry_1120   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T11:17:24.335166-05:00 early_entry_1115   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -64,5 +65,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-15T09:49:11.448938-05:00      manage_1000 exit_order_submitted                                   {"alpaca_order_id": "a4bf89ef-eec0-48f1-b055-a495d162ae90", "contract_symbol": "CRWD270115C00232500", "limit_price": "12.35", "reason": "stop_loss_hit_at_scan", "ticker": "CRWD"}
 2026-12-15T09:39:03.915712-05:00      manage_0930         exit_skipped {"contract_symbol": "CRWD270115C00232500", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 15.43, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "CRWD"}
 2026-12-15T09:33:59.832791-05:00      manage_0930         exit_skipped {"contract_symbol": "CRWD270115C00232500", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 15.43, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "CRWD"}
-2026-12-15T09:28:55.925651-05:00      manage_0930         exit_skipped {"contract_symbol": "CRWD270115C00232500", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 15.43, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "CRWD"}
 ```
