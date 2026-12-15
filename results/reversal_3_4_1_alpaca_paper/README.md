@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-15 10:34:46 EST`
+Latest checkpoint (ET): `2026-12-15 10:40:52 EST`
 Last slot: `manage_1030`
 
 ## Alpaca Paper Account
@@ -45,6 +45,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot           event_type                                                                                                                                                                                                               detail
+2026-12-15T10:40:52.570202-05:00 early_entry_1040   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:34:46.248984-05:00 early_entry_1030   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:28:38.339745-05:00 early_entry_1025   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:22:30.285543-05:00 early_entry_1020   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -64,5 +65,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-14T10:44:51.773760-05:00 early_entry_1040   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-14T09:56:56.892906-05:00      manage_1000 exit_order_submitted                            {"alpaca_order_id": "19e3a34d-f19d-4162-a31c-51a07ff43e3d", "contract_symbol": "CRWD270115C00232500", "limit_price": "21.85", "reason": "take_profit_day1_hit_at_scan", "ticker": "CRWD"}
 2026-12-13T23:56:55.633050-05:00   share_ext_2355        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:51:51.665162-05:00   share_ext_2350        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 ```
