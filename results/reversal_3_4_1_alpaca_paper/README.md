@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-15 09:49:11 EST`
+Latest checkpoint (ET): `2026-12-15 09:54:15 EST`
 Last slot: `manage_1000`
 
 ## Alpaca Paper Account
@@ -13,16 +13,12 @@ Last slot: `manage_1000`
 
 ## Open / Pending Positions
 
-```text
-ticker         status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-  CRWD exit_submitted    regular CRWD270115C00232500          2               18.35                14.425          bid_ask_mid                     14.425                    True          2885.0          -785.0             -21.389646                   2
-```
+_None_
 
 ## Closed Trades
 
 ```text
 ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_price  exit_option_price  contracts     pnl  return_pct                  exit_reason
-   CEG  CEG261120C00290000          2026-10-12         2026-10-13               18.70              21.30          2   520.0   13.903743 take_profit_day1_hit_at_scan
   SNPS SNPS261120C00500000          2026-10-13         2026-10-14               25.50              20.00          1  -550.0  -21.568627        stop_loss_hit_at_scan
    CEG  CEG261120C00270000          2026-10-15         2026-10-16               19.50              17.10          2  -480.0  -12.307692        stop_loss_hit_at_scan
   CSCO CSCO261120C00115000          2026-10-14         2026-10-19                5.85               2.96          8 -2312.0  -49.401709        stop_loss_hit_at_scan
@@ -42,12 +38,14 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
    APP  APP270115C00420000          2026-12-02         2026-12-04               37.10              25.60          1 -1150.0  -30.997305        stop_loss_hit_at_scan
   AMGN AMGN270115C00480000          2026-12-03         2026-12-04               20.00              23.50          2   700.0   17.500000 take_profit_day1_hit_at_scan
   NXPI NXPI270115C00250000          2026-12-08         2026-12-10               20.50              15.30          2 -1040.0  -25.365854        stop_loss_hit_at_scan
+  CRWD CRWD270115C00232500          2026-12-11         2026-12-15               18.35              13.65          2  -940.0  -25.613079        stop_loss_hit_at_scan
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot           event_type                                                                                                                                                                                                               detail
+2026-12-15T09:54:15.515444-05:00             exit          exit_filled                                                                                  {"contract_symbol": "CRWD270115C00232500", "exit_price": 13.65, "pnl": -940.0, "reason": "stop_loss_hit_at_scan", "ticker": "CRWD"}
 2026-12-15T09:49:11.448938-05:00      manage_1000 exit_order_submitted                                   {"alpaca_order_id": "a4bf89ef-eec0-48f1-b055-a495d162ae90", "contract_symbol": "CRWD270115C00232500", "limit_price": "12.35", "reason": "stop_loss_hit_at_scan", "ticker": "CRWD"}
 2026-12-15T09:39:03.915712-05:00      manage_0930         exit_skipped {"contract_symbol": "CRWD270115C00232500", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 15.43, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "CRWD"}
 2026-12-15T09:33:59.832791-05:00      manage_0930         exit_skipped {"contract_symbol": "CRWD270115C00232500", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 15.43, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "CRWD"}
@@ -67,5 +65,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-13T23:31:29.114394-05:00   share_ext_2330        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 2026-12-13T23:26:25.136887-05:00   share_ext_2325        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 2026-12-13T23:21:20.846508-05:00   share_ext_2320        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:16:17.029353-05:00   share_ext_2315        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 ```
