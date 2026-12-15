@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-15 10:10:29 EST`
-Last slot: `manage_1000`
+Latest checkpoint (ET): `2026-12-15 10:16:27 EST`
+Last slot: `early_entry_1015`
 
 ## Alpaca Paper Account
 
@@ -45,6 +45,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot           event_type                                                                                                                                                                                                               detail
+2026-12-15T10:16:27.970619-05:00 early_entry_1015   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:10:29.730599-05:00 early_entry_1010   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:04:22.368804-05:00 early_entry_1000   early_entry_shadow                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T09:54:15.515444-05:00             exit          exit_filled                                                                                  {"contract_symbol": "CRWD270115C00232500", "exit_price": 13.65, "pnl": -940.0, "reason": "stop_loss_hit_at_scan", "ticker": "CRWD"}
@@ -64,5 +65,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-13T23:46:47.429231-05:00   share_ext_2345        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 2026-12-13T23:41:42.407287-05:00   share_ext_2340        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 2026-12-13T23:36:36.143286-05:00   share_ext_2335        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:31:29.114394-05:00   share_ext_2330        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 ```
