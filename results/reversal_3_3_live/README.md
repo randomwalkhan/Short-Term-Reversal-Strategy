@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-15 09:35:05 EST`
+Latest checkpoint (ET): `2026-12-15 09:40:05 EST`
 Last processed slot: `manage_0930`
 
 ## Active Configuration
@@ -48,18 +48,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-  AMGN          100.00               18            0.84              2.78        473.64                31.64         0.601          pass              0.616             34.1                           0.258                0.91             -0.097                                 ok            True                  False
-  FTNT           82.76               29            1.45              1.71        167.64                75.00         0.567          pass              0.301             14.8                           0.223               14.04              1.176                                 ok            True                  False
-  SNPS           82.35               34            0.92              2.93        452.30                66.12         0.564          pass              0.384             34.8                           0.313                3.09              0.688                                 ok            True                  False
-  PANW           80.65               31            1.86              5.61        427.73                78.38         0.556          pass              0.250             12.3                           0.220                6.18              0.252                                 ok            True                  False
-   ADP           94.74               19            0.64              1.38        307.81                20.55         0.554          pass              0.559             17.0                           0.226               -1.33             -0.176                                 ok            True                  False
-   APP           88.64               44            0.50              1.53        431.28                71.65         0.538          pass              0.671             62.4                           0.374                0.45              0.738                                 ok            True                  False
-  VRTX           91.89               37            0.68              2.53        528.42                41.25         0.514          pass              0.601             17.7                           0.185                1.18             -0.161                                 ok            True                  False
-  CTAS           90.91               22            0.77              1.19        220.05                19.02         0.511          pass              0.502             26.8                           0.255               -2.36             -0.102                                 ok            True                  False
-  NVDA           61.76               34            0.84              0.73        123.31               126.11         0.787          pass              0.344             35.1                           0.271              -21.63             -2.475 downtrend_blocked_slope_and_streak           False                  False
-  INSM           86.67               45            0.03              0.04        170.45                81.91         0.722          pass              0.643             64.3                           0.649               -0.28             -0.024                                 ok           False                  False
-    ZS           75.00               32            1.63              2.89        252.47                98.78         0.642          pass              0.273             20.7                           0.314               -3.22             -0.964 downtrend_blocked_slope_and_streak           False                  False
-  DXCM           86.11               36            0.93              0.50         77.32                72.30         0.623          pass              0.478             26.5                           0.217               -9.43             -0.459            downtrend_blocked_slope           False                  False
+  AMGN          100.00               18            0.77              2.56        473.73                31.64         0.605          pass              0.631             39.2                           0.257                0.97             -0.094                                 ok            True                  False
+   ADP           94.44               18            0.71              1.52        307.75                20.55         0.555          pass              0.570             25.3                           0.184               -1.39             -0.178                                 ok            True                  False
+  INTU           81.08               37            1.17              2.26        275.09                59.15         0.518          pass              0.343             27.3                           0.254               -0.33              0.080                                 ok            True                  False
+  CTAS           90.91               22            0.79              1.23        220.03                19.02         0.509          pass              0.498             25.4                           0.213               -2.38             -0.103                                 ok            True                  False
+  NVDA           62.86               35            0.77              0.67        123.33               126.11         0.786          pass              0.367             40.6                           0.397              -21.58             -2.471 downtrend_blocked_slope_and_streak           False                  False
+  INSM           86.67               45            0.04              0.04        170.45                81.91         0.722          pass              0.621             57.1                           0.597               -0.28             -0.025                                 ok           False                  False
+    ZS           82.22               45            0.07              0.13        253.65                98.78         0.657          pass              0.615             96.8                           0.631               -1.69             -0.893 downtrend_blocked_slope_and_streak           False                  False
+   KHC           92.31               13            0.47              0.08         24.38                32.50         0.627          pass              0.455             14.8                           0.121               -0.51             -0.263                                 ok           False                  False
+  DXCM           86.49               37            0.92              0.50         77.33                72.30         0.618          pass              0.497             27.6                           0.209               -9.42             -0.458            downtrend_blocked_slope           False                  False
+  CRWD           81.58               38            0.84              1.33        226.77                88.14         0.606          pass              0.482             64.1                           0.376               -3.23             -1.006 downtrend_blocked_slope_and_streak           False                  False
+  COST           66.67                3            0.67              4.88       1034.47                16.82         0.597          pass              0.073              4.5                           0.059               -4.41             -0.584 downtrend_blocked_slope_and_streak           False                  False
+  MSTR           67.65               34            2.18              0.90         58.66               106.74         0.590          pass              0.343             41.4                           0.259              -32.36             -3.442 downtrend_blocked_slope_and_streak           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261215093505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261215094005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261215093505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261215094005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261215093505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261215094005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261215093505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261215094005)
 
 </details>
