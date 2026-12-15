@@ -1,21 +1,21 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-15 09:44:07 EST`
-Last slot: `manual`
+Latest checkpoint (ET): `2026-12-15 09:49:11 EST`
+Last slot: `manage_1000`
 
 ## Alpaca Paper Account
 
 - Status: `ACTIVE`
-- Cash: `$73,611.28`
-- Portfolio value: `$76,651.28`
+- Cash: `$76,341.23`
+- Portfolio value: `$76,341.23`
 - Strategy capital cap: `$10,000.00`
 - Options level: `3`
 
 ## Open / Pending Positions
 
 ```text
-ticker status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-  CRWD   open    regular CRWD270115C00232500          2               18.35                 15.43     last_price_stale                        NaN                   False          3086.0          -584.0             -15.912807                   2
+ticker         status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
+  CRWD exit_submitted    regular CRWD270115C00232500          2               18.35                14.425          bid_ask_mid                     14.425                    True          2885.0          -785.0             -21.389646                   2
 ```
 
 ## Closed Trades
@@ -48,6 +48,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot           event_type                                                                                                                                                                                                               detail
+2026-12-15T09:49:11.448938-05:00      manage_1000 exit_order_submitted                                   {"alpaca_order_id": "a4bf89ef-eec0-48f1-b055-a495d162ae90", "contract_symbol": "CRWD270115C00232500", "limit_price": "12.35", "reason": "stop_loss_hit_at_scan", "ticker": "CRWD"}
 2026-12-15T09:39:03.915712-05:00      manage_0930         exit_skipped {"contract_symbol": "CRWD270115C00232500", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 15.43, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "CRWD"}
 2026-12-15T09:33:59.832791-05:00      manage_0930         exit_skipped {"contract_symbol": "CRWD270115C00232500", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 15.43, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "CRWD"}
 2026-12-15T09:28:55.925651-05:00      manage_0930         exit_skipped {"contract_symbol": "CRWD270115C00232500", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 15.43, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "CRWD"}
@@ -67,5 +68,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-13T23:26:25.136887-05:00   share_ext_2325        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 2026-12-13T23:21:20.846508-05:00   share_ext_2320        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 2026-12-13T23:16:17.029353-05:00   share_ext_2315        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
-2026-12-13T23:11:12.852234-05:00   share_ext_2310        market_closed                                                                                                                                                                          {"holiday_name": null, "reason": "weekend"}
 ```
