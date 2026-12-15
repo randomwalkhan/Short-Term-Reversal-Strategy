@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-15 09:55:05 EST`
+Latest checkpoint (ET): `2026-12-15 10:00:05 EST`
 Last processed slot: `manage_1000`
 
 ## Active Configuration
@@ -27,45 +27,47 @@ Last processed slot: `manage_1000`
 
 ## Portfolio Snapshot
 
-- Cash: `$40,575.05`
-- Equity: `$80,055.05`
-- Realized PnL: `$71,042.05`
-- Unrealized PnL: `$-987.00`
-- Open positions: `1`
+- Cash: `$76,995.35`
+- Equity: `$76,995.35`
+- Realized PnL: `$66,995.35`
+- Unrealized PnL: `$0.00`
+- Open positions: `0`
 
 ## Open Positions
 
-```text
-ticker asset_type execution_mode         instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-   KHC     option         option KHC270115C00025000       2026-12-14                   1    658     40467.0                 39480.0         0.62            0.6       24.43         24.01          bid_ask_mid                        0.6                bid_ask_mid                    True          -987.0                  -2.44         92.86               14              0.55         30.52           36.82                  33.67               16200.0          911.0               0.08                      ok
-```
+_None_
 
 ## Today's Closed Trades (2026-12-15)
 
-_None_
+```text
+ticker asset_type execution_mode         instrument  units entry_trade_date_et exit_trade_date_et  entry_price  exit_price     pnl  return_pct           exit_reason
+   KHC     option         option KHC270115C00025000    658          2026-12-14         2026-12-15        0.615      0.5535 -4046.7       -10.0 stop_loss_hit_at_scan
+```
 
 ## Current Screener Snapshot
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-  AMGN          100.00               15            1.04              3.44        473.36                31.64         0.609          pass              0.549             18.4                           0.146                0.70             -0.106                                 ok            True                  False
-  VRTX           93.55               31            0.94              3.47        528.01                41.25         0.537          pass              0.625             23.5                           0.175                0.93             -0.173                                 ok            True                  False
-  CTAS           90.00               20            0.88              1.36        219.98                19.02         0.516          pass              0.437             17.3                           0.177               -2.47             -0.107                                 ok            True                  False
-  VRSK           93.55               31            0.50              0.75        211.02                31.83         0.508          pass              0.766             71.4                           0.565                4.30              0.604                                 ok            True                   True
-  REGN           96.55               29            0.78              5.68       1032.04                27.85         0.502          pass              0.681             34.6                           0.220                4.96              0.499                                 ok            True                  False
-  NVDA           61.76               34            0.87              0.75        123.30               126.11         0.786          pass              0.338             33.1                           0.267              -21.65             -2.476 downtrend_blocked_slope_and_streak           False                  False
-  DRAM           63.16               38            0.08              0.02         39.36               114.99         0.746          pass              0.538             92.1                           0.546               -8.26             -0.953            downtrend_blocked_slope           False                  False
-  INSM           86.96               46            0.01              0.01        170.47                81.91         0.719          pass              0.736             92.9                           0.778               -0.25             -0.023                                 ok           False                  False
-    ZS           80.95               42            0.41              0.73        253.40                98.78         0.654          pass              0.538             82.5                           0.465               -2.03             -0.908 downtrend_blocked_slope_and_streak           False                  False
-  LRCX           71.79               39            0.06              0.08        174.46                91.98         0.654          pass              0.518             86.4                           0.370              -15.68             -1.830            downtrend_blocked_slope           False                  False
-  DXCM           82.76               29            1.24              0.67         77.25                72.30         0.643          pass              0.282              5.9                           0.147               -9.71             -0.473            downtrend_blocked_slope           False                  False
-   KHC          100.00                2            1.62              0.28         24.29                32.50         0.631          pass              0.491              9.2                           0.179               -1.66             -0.315            downtrend_blocked_slope           False                  False
+  AMGN          100.00               11            1.32              4.40        472.95                31.64         0.617          pass              0.471              0.8                           0.021                0.41             -0.119                                 ok            True                  False
+  VRTX           94.29               35            0.78              2.88        528.27                41.25         0.521          pass              0.709             36.6                           0.261                1.09             -0.166                                 ok            True                  False
+  CTAS           90.91               22            0.74              1.15        220.07                19.02         0.512          pass              0.520             32.6                           0.296               -2.33             -0.101                                 ok            True                  False
+  NVDA           62.86               35            0.70              0.61        123.36               126.11         0.789          pass              0.383             45.9                           0.455              -21.52             -2.468 downtrend_blocked_slope_and_streak           False                  False
+  DRAM           65.71               35            0.74              0.20         39.30               114.99         0.733          pass              0.322             27.5                           0.255               -8.82             -0.980            downtrend_blocked_slope           False                  False
+  INSM           86.36               44            0.04              0.05        170.45                81.91         0.727          pass              0.603             53.6                           0.494               -0.28             -0.025                                 ok           False                  False
+    ZS           77.78               36            1.08              1.91        252.89                98.78         0.649          pass              0.402             54.4                           0.436               -2.68             -0.939 downtrend_blocked_slope_and_streak           False                  False
+  DXCM           78.26               23            1.66              0.90         77.15                72.30         0.647          pass              0.151              0.0                           0.150              -10.10             -0.492            downtrend_blocked_slope           False                  False
+  AMAT           66.67               36            0.78              1.62        296.58                93.43         0.638          pass              0.285             16.0                           0.233              -14.64             -1.504            downtrend_blocked_slope           False                  False
+   KHC          100.00                2            1.60              0.27         24.28                32.50         0.632          pass              0.488              8.2                           0.082               -1.68             -0.316            downtrend_blocked_slope           False                  False
+  LRCX           71.05               38            0.66              0.80        174.15                91.98         0.621          pass              0.342             31.0                           0.285              -16.18             -1.857            downtrend_blocked_slope           False                  False
+  COST           80.00                5            0.41              2.95       1035.30                16.82         0.618          pass              0.207             48.3                           0.452               -4.15             -0.572 downtrend_blocked_slope_and_streak           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot         event_type                                                                                                                                                                                                                                                                                                                                                                                                                                  detail
+2026-12-15T10:00:05.702239-05:00 early_entry_1000 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-15T10:00:05.702239-05:00      manage_1000               exit                                                                                                                                                                                                                                                        {"asset_type": "option", "contract_symbol": "KHC270115C00025000", "fill_price": 0.5535, "pnl": -4046.7, "reason": "stop_loss_hit_at_scan", "return_pct": -10.0, "ticker": "KHC"}
 2026-12-15T00:00:06.440554-05:00     data_refresh       data_refresh                                                                                                                                                                                                                                                                                                                                                                                                               {'saved': 91, 'empty': 2}
 2026-12-14T15:01:14.603850-05:00       entry_1500              entry {"allocated_cash": 40467.0, "asset_type": "option", "contract_symbol": "KHC270115C00025000", "contracts": 658, "early_entry_score": 0.609, "entry_mode": "regular", "entry_option_price": 0.615, "execution_mode": "option", "matched_signals": 14, "option_liquidity_status": "ok", "option_open_interest": 16200.0, "option_spread_pct": 8.13, "option_volume": 911.0, "success_rate": 92.86, "ticker": "KHC", "timing_score": 0.599}
 2026-12-14T15:01:14.603850-05:00       entry_1500     timing_overlay                                                                                                                                                                                                                                                                                                                            {"status": "cached", "threshold": 0.5, "trade_date_et": "2026-12-14", "training_samples": 6085, "window": 5}
@@ -74,8 +76,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-14T10:36:06.534824-05:00 early_entry_1035 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-14T03:00:43.048893-05:00     data_refresh       data_refresh                                                                                                                                                                                                                                                                                                                                                                                                               {'saved': 91, 'empty': 2}
 2026-12-12T02:55:06.120373-05:00   share_ext_0255      market_closed                                                                                                                                                                                                                                                                                                                                                                                             {"holiday_name": null, "reason": "weekend"}
-2026-12-12T02:50:05.673983-05:00   share_ext_0250      market_closed                                                                                                                                                                                                                                                                                                                                                                                             {"holiday_name": null, "reason": "weekend"}
-2026-12-12T02:45:03.550859-05:00   share_ext_0245      market_closed                                                                                                                                                                                                                                                                                                                                                                                             {"holiday_name": null, "reason": "weekend"}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261215095505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261215100005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261215095505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261215100005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261215095505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261215100005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261215095505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261215100005)
 
 </details>
