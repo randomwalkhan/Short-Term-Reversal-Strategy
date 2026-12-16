@@ -2,39 +2,7 @@
   "blocked_trade_dates": [
     "2026-05-11"
   ],
-  "positions": [
-    {
-      "allocated_cash": 4725.0,
-      "alpaca_entry_client_order_id": "rev-20261215145251-pep-regular",
-      "alpaca_entry_order_id": "530ee144-b35b-42eb-8b31-4b0c28fe3d2d",
-      "alpaca_exit_order_id": "1e56bf1d-c4eb-4b09-9ef9-8b79dabe30aa",
-      "asset_type": "option",
-      "contract_symbol": "PEP270115C00140000",
-      "contracts": 15,
-      "current_drop_pct": 0.63,
-      "early_entry_score": 0.57,
-      "entry_mode": "regular",
-      "entry_option_price": 3.15,
-      "entry_slot": "entry_1500",
-      "entry_spot": 137.92999267578125,
-      "entry_timestamp": "2026-12-15T14:52:51.972652-05:00",
-      "entry_trade_date": "2026-12-15",
-      "execution_mode": "alpaca_paper_option",
-      "exit_reason": "stop_loss_hit_at_scan",
-      "exit_reference_price": 1.65,
-      "expiry": "2027-01-15",
-      "matched_signals": 12,
-      "planned_stop": 2.835,
-      "planned_tp_day1": 3.6224999999999996,
-      "planned_tp_day2": 3.6224999999999996,
-      "position_id": "PEP_20261215T145251",
-      "status": "exit_submitted",
-      "strike": 140.0,
-      "success_rate": 91.67,
-      "ticker": "PEP",
-      "timing_score": 0.593
-    }
-  ],
+  "positions": [],
   "start_date": "2026-03-24",
   "version": "3.5-alpaca-paper.1"
 }
