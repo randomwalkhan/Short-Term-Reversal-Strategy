@@ -1,39 +1,8 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 38553.350356674215,
-  "positions": [
-    {
-      "position_id": "PEP_20261215T145004",
-      "ticker": "PEP",
-      "asset_type": "option",
-      "execution_mode": "option",
-      "contract_symbol": "PEP270115C00140000",
-      "expiry": "2027-01-15",
-      "strike": 140.0,
-      "entry_timestamp": "2026-12-15T14:50:04.722652-05:00",
-      "entry_trade_date": "2026-12-15",
-      "entry_slot": "entry_1500",
-      "entry_spot": 137.89999389648438,
-      "entry_option_price": 2.98,
-      "entry_bid": 2.81,
-      "entry_ask": 3.15,
-      "entry_iv_pct": 25.147232910156248,
-      "contracts": 129,
-      "allocated_cash": 38442.0,
-      "success_rate": 90.91,
-      "matched_signals": 11,
-      "current_drop_pct": 0.66,
-      "rolling_sigma_20d_pct": 22.93,
-      "planned_tp_day1": 3.4269999999999996,
-      "planned_tp_day2": 3.4269999999999996,
-      "planned_stop": 2.682,
-      "option_open_interest": 8290.0,
-      "option_volume": 487.0,
-      "option_spread_pct": 0.11409395973154357,
-      "option_liquidity_status": "ok"
-    }
-  ],
+  "cash": 73151.15035667422,
+  "positions": [],
   "processed_slots": {
     "2026-03-24": [
       "manage_1330",
