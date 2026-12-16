@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-16 13:45:05 EST`
-Last processed slot: `manual`
+Latest checkpoint (ET): `2026-12-16 13:50:05 EST`
+Last processed slot: `manage_1400`
 
 ## Active Configuration
 
@@ -47,19 +47,19 @@ ticker asset_type execution_mode         instrument  units entry_trade_date_et e
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-  CHTR           95.12               41            0.55              0.66        173.19                66.50         0.570          pass              0.876             72.9                           0.731               13.28              1.631                                 ok            True                   True
-  SHOP           80.00               25            2.01              2.37        167.51                70.33         0.558          pass              0.227             23.7                           0.413               15.84              1.862                                 ok            True                  False
- CMCSA           93.75               16            1.55              0.28         25.67                38.99         0.545          pass              0.619             52.7                           0.715                0.40              0.374                                 ok            True                  False
-  INSM           85.37               41            0.09              0.11        170.15                82.18         0.725          pass              0.476             20.0                           0.245               -0.33             -0.028                                 ok           False                  False
-   KHC           91.67               12            0.74              0.12         23.59                34.31         0.603          pass              0.574             63.2                           0.543               -6.69             -0.743 downtrend_blocked_slope_and_streak           False                  False
-   PEP           85.71                7            1.19              1.14        136.87                22.90         0.572          pass              0.343             44.5                           0.442               -2.96             -0.211           downtrend_blocked_streak           False                  False
-  TTWO          100.00               16            2.43              3.53        206.17                62.85         0.564          pass              0.647             50.3                           0.677              -15.67             -1.453            downtrend_blocked_slope           False                  False
-   TRI           95.65               23            0.76              0.53         99.51                44.03         0.561          pass              0.769             75.4                           0.617               -9.96             -1.031 downtrend_blocked_slope_and_streak           False                  False
-   MAR          100.00               16            0.97              2.72        396.85                22.22         0.537          pass              0.615             40.6                           0.323               -7.73             -0.743 downtrend_blocked_slope_and_streak           False                  False
-  SBUX           88.24               17            1.10              0.79        102.56                27.29         0.534          pass              0.473             51.1                           0.518               -7.49             -0.851 downtrend_blocked_slope_and_streak           False                  False
-   HON           92.31               26            1.00              1.52        216.63                32.21         0.505          pass              0.633             49.3                           0.702               -8.96             -0.888            downtrend_blocked_slope           False                  False
-  AMZN           82.76               29            0.86              1.50        250.23                38.11         0.502          pass              0.429             59.6                           0.577               -5.24             -0.425            downtrend_blocked_slope           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score   timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
+  SHOP           80.77               26            1.64              1.93        167.69                70.33         0.575            pass              0.298             37.7                           0.526               16.27              1.879                                 ok            True                  False
+ CMCSA           95.00               20            1.30              0.23         25.69                38.99         0.535            pass              0.701             60.4                           0.765                0.65              0.386                                 ok            True                  False
+  INSM           85.37               41            0.10              0.12        170.15                82.18         0.725            pass              0.461             15.0                           0.219               -0.33             -0.029                                 ok           False                  False
+   KHC           91.67               12            0.78              0.13         23.58                34.31         0.600            pass              0.568             61.1                           0.545               -6.73             -0.745 downtrend_blocked_slope_and_streak           False                  False
+  CHTR           95.35               43            0.28              0.34        173.32                66.50         0.573            pass              0.915             86.0                           0.825               13.58              1.643                                 ok           False                  False
+  TTWO          100.00               16            2.32              3.37        206.23                62.85         0.570            pass              0.654             52.5                           0.726              -15.58             -1.448            downtrend_blocked_slope           False                  False
+   PEP           83.33                6            1.29              1.24        136.83                22.90         0.569            pass              0.264             39.5                           0.419               -3.06             -0.215           downtrend_blocked_streak           False                  False
+   MAR          100.00               18            0.82              2.27        397.04                22.22         0.534            pass              0.658             50.3                           0.416               -7.58             -0.736 downtrend_blocked_slope_and_streak           False                  False
+   TRI           90.00               30            0.55              0.38         99.58                44.03         0.520            pass              0.699             82.2                           0.693               -9.77             -1.021 downtrend_blocked_slope_and_streak           False                  False
+  SBUX           92.00               25            0.73              0.52        102.68                27.29         0.510            pass              0.674             67.5                           0.666               -7.14             -0.834 downtrend_blocked_slope_and_streak           False                  False
+  TMUS           87.50               16            1.20              1.31        155.30                23.05         0.503            pass              0.429             46.3                           0.524              -11.31             -1.149 downtrend_blocked_slope_and_streak           False                  False
+  AMZN           82.35               34            0.43              0.76        250.54                38.11         0.495 below_threshold              0.511             79.5                           0.722               -4.83             -0.406            downtrend_blocked_slope           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261216134505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261216135005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261216134505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261216135005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261216134505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261216135005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261216134505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261216135005)
 
 </details>
