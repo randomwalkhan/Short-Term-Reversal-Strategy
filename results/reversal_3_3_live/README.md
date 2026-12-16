@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-16 00:40:07 EST`
-Last processed slot: `share_ext_0040`
+Latest checkpoint (ET): `2026-12-16 00:45:06 EST`
+Last processed slot: `share_ext_0045`
 
 ## Active Configuration
 
@@ -51,17 +51,17 @@ _None_
 ## Recent Events
 
 ```text
-                    timestamp_et         slot   event_type                          detail
-2026-12-16T00:40:07.138960-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
-2026-12-16T00:35:07.406596-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
-2026-12-16T00:30:06.244581-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
-2026-12-16T00:25:07.120941-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
-2026-12-16T00:20:05.902935-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
-2026-12-16T00:15:06.919562-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
-2026-12-16T00:10:05.765515-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
-2026-12-16T00:05:05.000834-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
-2026-12-16T00:00:04.806897-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
-2026-12-15T15:10:06.104014-05:00   entry_1500 slot_skipped {"reason": "already_processed"}
+                    timestamp_et         slot   event_type                    detail
+2026-12-16T00:45:06.925998-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
+2026-12-16T00:40:07.138960-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
+2026-12-16T00:35:07.406596-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
+2026-12-16T00:30:06.244581-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
+2026-12-16T00:25:07.120941-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
+2026-12-16T00:20:05.902935-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
+2026-12-16T00:15:06.919562-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
+2026-12-16T00:10:05.765515-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
+2026-12-16T00:05:05.000834-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
+2026-12-16T00:00:04.806897-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 ```
 
 ## Equity Curves
@@ -71,27 +71,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261216004007)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261216004506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261216004007)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261216004506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261216004007)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261216004506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261216004007)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261216004506)
 
 </details>
