@@ -11774,3 +11774,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-16T11:49:17.976242-05:00,2026-12-16,early_entry_1145,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-16T11:55:28.437739-05:00,2026-12-16,early_entry_1155,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-16T14:48:14.553112-05:00,2026-12-16,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""CHTR""}"
+2026-12-16T14:54:44.805736-05:00,2026-12-16,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""CHTR""}"
