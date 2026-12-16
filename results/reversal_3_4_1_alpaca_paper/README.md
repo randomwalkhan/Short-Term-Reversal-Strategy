@@ -1,21 +1,21 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-16 09:43:32 EST`
-Last slot: `manual`
+Latest checkpoint (ET): `2026-12-16 09:48:36 EST`
+Last slot: `manage_1000`
 
 ## Alpaca Paper Account
 
 - Status: `ACTIVE`
-- Cash: `$71,615.51`
-- Portfolio value: `$74,240.51`
+- Cash: `$74,240.14`
+- Portfolio value: `$74,240.14`
 - Strategy capital cap: `$10,000.00`
 - Options level: `3`
 
 ## Open / Pending Positions
 
 ```text
-ticker status entry_mode    contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-   PEP   open    regular PEP270115C00140000         15                3.15                  2.91     last_price_stale                        NaN                   False          4365.0          -360.0              -7.619048                   1
+ticker         status entry_mode    contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
+   PEP exit_submitted    regular PEP270115C00140000         15                3.15                 1.775          bid_ask_mid                      1.775                    True          2662.5         -2062.5             -43.650794                   1
 ```
 
 ## Closed Trades
@@ -48,6 +48,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot            event_type                                                                                                                                                                                 detail
+2026-12-16T09:48:36.288472-05:00      manage_1000  exit_order_submitted        {"alpaca_order_id": "1e56bf1d-c4eb-4b09-9ef9-8b79dabe30aa", "contract_symbol": "PEP270115C00140000", "limit_price": "1.65", "reason": "stop_loss_hit_at_scan", "ticker": "PEP"}
 2026-12-15T14:59:02.160056-05:00       entry_1500          entry_filled                                                                                      {"contract_symbol": "PEP270115C00140000", "contracts": 15, "filled_price": 3.15, "ticker": "PEP"}
 2026-12-15T14:52:51.972652-05:00       entry_1500 entry_order_submitted {"alpaca_order_id": "530ee144-b35b-42eb-8b31-4b0c28fe3d2d", "contract_symbol": "PEP270115C00140000", "contracts": 15, "entry_mode": "regular", "limit_price": "3.15", "ticker": "PEP"}
 2026-12-15T12:00:16.734717-05:00 early_entry_1200    early_entry_shadow                                                                                                                  {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -67,5 +68,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-15T10:34:46.248984-05:00 early_entry_1030    early_entry_shadow                                                                                                                  {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:28:38.339745-05:00 early_entry_1025    early_entry_shadow                                                                                                                  {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-15T10:22:30.285543-05:00 early_entry_1020    early_entry_shadow                                                                                                                  {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-15T10:16:27.970619-05:00 early_entry_1015    early_entry_shadow                                                                                                                  {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
