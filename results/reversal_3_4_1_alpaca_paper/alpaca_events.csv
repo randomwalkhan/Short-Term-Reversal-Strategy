@@ -11799,3 +11799,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-17T11:56:20.893852-05:00,2026-12-17,early_entry_1155,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-17T14:49:04.542012-05:00,2026-12-17,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,low_volume,wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""SHOP""}"
 2026-12-17T14:55:21.525186-05:00,2026-12-17,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,low_volume,wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""SHOP""}"
+2026-12-17T15:01:35.277806-05:00,2026-12-17,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,low_volume,wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""SHOP""}"
