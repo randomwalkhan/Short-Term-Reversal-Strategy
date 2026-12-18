@@ -11803,3 +11803,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-17T15:07:43.995748-05:00,2026-12-17,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,low_volume,wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""SHOP""}"
 2026-12-18T10:00:53.826306-05:00,2026-12-18,early_entry_1000,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-18T10:07:01.942615-05:00,2026-12-18,early_entry_1005,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
+2026-12-18T10:13:05.363686-05:00,2026-12-18,early_entry_1010,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
