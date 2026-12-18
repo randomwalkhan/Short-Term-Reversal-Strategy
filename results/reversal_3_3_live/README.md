@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-18 15:55:04 EST`
+Latest checkpoint (ET): `2026-12-18 16:00:04 EST`
 Last processed slot: `manage_1600`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `manage_1600`
 ## Portfolio Snapshot
 
 - Cash: `$40,438.65`
-- Equity: `$73,176.15`
+- Equity: `$73,601.15`
 - Realized PnL: `$63,151.15`
-- Unrealized PnL: `$25.00`
+- Unrealized PnL: `$450.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode        instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-    MU     option         option MU270129C00800000       2026-12-18                   0      5     32712.5                 32737.5        65.42          65.47      801.24        808.72          bid_ask_mid                      65.47                bid_ask_mid                    True            25.0                   0.08         81.82               11              6.81         59.03           55.43                 125.49                 126.0          349.0               0.05                      ok
+    MU     option         option MU270129C00800000       2026-12-18                   0      5     32712.5                 33162.5        65.42          66.32      801.24        804.57          bid_ask_mid                      66.32                bid_ask_mid                    True           450.0                   1.38         81.82               11              6.81         59.03           57.45                 125.49                 126.0          349.0               0.05                      ok
 ```
 
 ## Today's Closed Trades (2026-12-18)
@@ -47,19 +47,19 @@ _None_
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-   WDC           80.00               25            3.73              9.91        375.78               107.88         0.610          pass              0.305             48.1                           0.719               15.91              2.006                  ok            True                  False
-  SHOP           85.71               35            0.84              0.98        166.21                67.82         0.529          pass              0.566             64.6                           0.349               16.63              1.721                  ok            True                  False
-  CPRT           86.67               30            1.17              0.27         32.46                46.47         0.521          pass              0.363              0.0                           0.197               13.42              1.465                  ok            True                  False
-  MPWR           74.36               39            0.34              3.72       1538.38               117.65         0.750          pass              0.542             91.2                           0.667               14.55              1.275                  ok           False                  False
-  MRVL           76.92               39            0.99              1.22        176.16               110.35         0.684          pass              0.489             75.8                           0.742               15.16              1.496                  ok           False                  False
-  LRCX           74.29               35            1.45              2.02        198.78                99.21         0.656          pass              0.449             72.2                           0.579                0.13             -0.104                  ok           False                  False
-   STX           69.44               36            2.62             11.58        625.82               113.39         0.622          pass              0.409             57.9                           0.692               13.09              1.549                  ok           False                  False
-  DXCM           90.48               42            0.50              0.28         79.38                72.69         0.607          pass              0.722             60.8                           0.365                9.08              0.533                  ok           False                  False
-  INSM           86.67               45            0.01              0.01        170.29                81.18         0.583          pass              0.706             90.0                           0.752               -0.13             -0.025                  ok           False                  False
-    MU           75.00               16            5.88             35.37        844.65               125.49         0.557          pass              0.237             47.0                           0.628               11.31              1.907                  ok           False                  False
-  DRAM           63.16               19            5.46              1.70         43.67               117.38         0.554          pass              0.229             38.0                           0.553               -0.60              0.331                  ok           False                  False
-  CTAS           92.00               25            0.47              0.75        225.07                23.57         0.509          pass              0.648             59.0                           0.421                0.87              0.013                  ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
+    MU           83.33               12            6.20             37.33        843.81               125.49         0.575          pass              0.292             44.1                           0.656               10.92              1.892                                 ok            True                  False
+  CPRT           88.24               34            0.80              0.18         32.49                46.47         0.520          pass              0.544             37.3                           0.302               13.85              1.482                                 ok            True                  False
+  MPWR           75.00               40            0.13              1.38       1539.38               117.65         0.756          pass              0.566             96.7                           0.663               14.80              1.285                                 ok           False                  False
+  MRVL           77.50               40            0.77              0.96        176.28               110.35         0.691          pass              0.512             81.1                           0.818               15.41              1.506                                 ok           False                  False
+  LRCX           72.22               36            1.24              1.73        198.91                99.21         0.658          pass              0.468             76.2                           0.687                0.35             -0.095                                 ok           False                  False
+   STX           67.65               34            2.71             11.95        625.66               113.39         0.627          pass              0.392             56.5                           0.746               13.00              1.545                                 ok           False                  False
+  DXCM           90.48               42            0.43              0.24         79.40                72.69         0.611          pass              0.739             66.3                           0.392                9.16              0.536                                 ok           False                  False
+   WDC           76.92               26            3.56              9.48        375.97               107.88         0.609          pass              0.319             50.4                           0.788               16.11              2.014                                 ok           False                  False
+  DRAM           63.16               19            5.56              1.73         43.66               117.38         0.548          pass              0.225             36.8                           0.578               -0.71              0.326                                 ok           False                  False
+  SHOP           88.10               42            0.49              0.57        166.38                67.82         0.509          pass              0.705             79.3                           0.396               17.04              1.737                                 ok           False                  False
+  CTAS           92.31               26            0.40              0.63        225.12                23.57         0.507          pass              0.682             65.5                           0.402                0.95              0.016                                 ok           False                  False
+  ORLY           95.65               23            0.99              0.60         86.84                26.40         0.503          pass              0.596             19.6                           0.278               -5.30             -0.707 downtrend_blocked_slope_and_streak           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261218155504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261218160004)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261218155504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261218160004)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261218155504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261218160004)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261218155504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261218160004)
 
 </details>
