@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-18 13:10:06 EST`
-Last processed slot: `manage_1300`
+Latest checkpoint (ET): `2026-12-18 13:15:04 EST`
+Last processed slot: `manual`
 
 ## Active Configuration
 
@@ -45,18 +45,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-    MU           80.00               10            7.15             43.04        841.37               125.49         0.529          pass              0.160             35.6                           0.623                9.80              1.845                                 ok            True                  False
-  SOXL           67.57               37            1.03              0.33         44.96               286.31         0.967          pass              0.547             90.2                           0.644               16.85              1.746                                 ok           False                  False
-  MPWR           72.97               37            0.82              8.87       1536.17               117.65         0.738          pass              0.491             79.1                           0.521               14.00              1.253                                 ok           False                  False
-  AMAT           66.67               33            1.07              2.45        325.52                98.03         0.677          pass              0.454             77.7                           0.662                0.46             -0.126                                 ok           False                  False
-  MRVL           76.32               38            1.30              1.60        176.00               110.35         0.673          pass              0.459             68.3                           0.608               14.80              1.482                                 ok           False                  False
-  LRCX           74.19               31            1.88              2.63        198.52                99.21         0.655          pass              0.397             63.9                           0.661               -0.31             -0.124                                 ok           False                  False
-  INTC           65.79               38            0.88              0.36         58.44               100.12         0.647          pass              0.496             81.5                           0.670               -0.74             -0.164                                 ok           False                  False
-  MSTR           71.05               38            1.41              0.58         58.55               112.33         0.645          pass              0.488             78.8                           0.757               -9.98             -1.807 downtrend_blocked_slope_and_streak           False                  False
-   STX           68.00               25            3.73             16.46        623.73               113.39         0.626          pass              0.283             40.2                           0.487               11.81              1.497                                 ok           False                  False
-  INSM           86.05               43            0.04              0.04        170.28                81.18         0.592          pass              0.570             50.0                           0.393               -0.15             -0.026                                 ok           False                  False
-  DRAM           75.00               12            6.06              1.88         43.59               117.38         0.581          pass              0.165             31.2                           0.567               -1.23              0.303                                 ok           False                  False
-   WDC           76.19               21            4.95             13.16        374.39               107.88         0.561          pass              0.223             31.1                           0.428               14.44              1.948                                 ok           False                  False
+    MU           81.82               11            6.76             40.68        842.37               125.49         0.548          pass              0.227             39.1                           0.668               10.26              1.865                                 ok            True                  False
+  SOXL           67.57               37            0.92              0.29         44.98               286.31         0.968          pass              0.550             91.2                           0.737               16.98              1.751                                 ok           False                  False
+  MPWR           72.97               37            0.53              5.71       1537.52               117.65         0.752          pass              0.515             86.5                           0.613               14.34              1.267                                 ok           False                  False
+  MRVL           76.32               38            1.17              1.45        176.07               110.35         0.680          pass              0.469             71.4                           0.648               14.95              1.488                                 ok           False                  False
+  AMAT           67.65               34            1.02              2.33        325.57                98.03         0.675          pass              0.464             78.8                           0.711                0.51             -0.123                                 ok           False                  False
+  LRCX           74.19               31            1.95              2.73        198.48                99.21         0.651          pass              0.392             62.5                           0.671               -0.38             -0.128                                 ok           False                  False
+  MSTR           71.79               39            1.36              0.56         58.56               112.33         0.643          pass              0.496             79.6                           0.746               -9.94             -1.805 downtrend_blocked_slope_and_streak           False                  False
+  INTC           65.00               40            0.80              0.33         58.45               100.12         0.638          pass              0.513             83.2                           0.714               -0.67             -0.160                                 ok           False                  False
+   STX           68.00               25            3.83             16.92        623.53               113.39         0.620          pass              0.277             38.5                           0.481               11.69              1.492                                 ok           False                  False
+  DXCM           88.64               44            0.14              0.08         79.47                72.69         0.613          pass              0.759             89.0                           0.466                9.47              0.549                                 ok           False                  False
+  INSM           86.36               44            0.03              0.04        170.28                81.18         0.587          pass              0.603             58.3                           0.443               -0.15             -0.025                                 ok           False                  False
+  DRAM           71.43               14            5.93              1.84         43.61               117.38         0.570          pass              0.181             32.6                           0.605               -1.10              0.309                                 ok           False                  False
 ```
 
 ## Recent Events
@@ -82,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261218131006)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261218131504)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261218131006)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261218131504)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261218131006)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261218131504)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261218131006)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261218131504)
 
 </details>
