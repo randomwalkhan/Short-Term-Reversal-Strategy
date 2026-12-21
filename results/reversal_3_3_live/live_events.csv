@@ -8315,3 +8315,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-21T03:00:06.114976-05:00,2026-12-21,data_refresh,data_refresh,"{'saved': 91, 'empty': 2}"
 2026-12-21T09:50:05.567289-05:00,2026-12-21,manage_1000,exit,"{""asset_type"": ""option"", ""contract_symbol"": ""MU270129C00800000"", ""fill_price"": 58.8825, ""pnl"": -3271.25, ""reason"": ""stop_loss_hit_at_scan"", ""return_pct"": -10.0, ""ticker"": ""MU""}"
 2026-12-21T10:00:05.420634-05:00,2026-12-21,early_entry_1000,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
+2026-12-21T10:05:06.402429-05:00,2026-12-21,early_entry_1005,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
