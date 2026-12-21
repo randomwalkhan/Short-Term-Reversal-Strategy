@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-21 15:35:04 EST`
+Latest checkpoint (ET): `2026-12-21 15:40:05 EST`
 Last processed slot: `manage_1530`
 
 ## Active Configuration
@@ -37,7 +37,7 @@ Last processed slot: `manage_1530`
 
 ```text
 ticker asset_type execution_mode         instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-   TXN     option         option TXN270219C00285000       2026-12-21                   0     12     32310.0                 32550.0        26.92          27.12      295.99        295.99          bid_ask_mid                      27.12                bid_ask_mid                    True           240.0                   0.74          88.0               25               1.3         45.67           46.64                  85.65                 270.0           35.0               0.05                      ok
+   TXN     option         option TXN270219C00285000       2026-12-21                   0     12     32310.0                 32550.0        26.92          27.12      295.99        296.24          bid_ask_mid                      27.12                bid_ask_mid                    True           240.0                   0.74          88.0               25               1.3         45.67           46.23                  85.65                 270.0           35.0               0.05                      ok
 ```
 
 ## Today's Closed Trades (2026-12-21)
@@ -51,18 +51,18 @@ ticker asset_type execution_mode        instrument  units entry_trade_date_et ex
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-   ADI           93.33               30            1.08              2.77        365.96               102.76         0.746          pass              0.716             50.7                           0.412                7.05              0.762                  ok            True                  False
-   TXN           88.00               25            1.30              2.74        298.73                85.65         0.684          pass              0.522             46.8                           0.577                7.90              0.672                  ok            True                  False
-  NXPI           81.25               16            2.45              4.70        271.58                79.05         0.645          pass              0.208             23.2                           0.249                3.75              0.518                  ok            True                  False
-  AMGN          100.00               19            0.85              2.83        474.33                29.81         0.578          pass              0.593             25.0                           0.253               -2.03             -0.227                  ok            True                  False
-  SNPS           82.86               35            1.07              3.59        479.34                67.30         0.559          pass              0.322              7.9                           0.237               18.97              1.444                  ok            True                  False
- CMCSA           92.59               27            1.07              0.20         26.53                40.94         0.536          pass              0.558             18.6                           0.204                4.67             -0.123                  ok            True                  False
-  CTAS           90.91               22            0.65              1.02        224.05                23.00         0.524          pass              0.501             26.0                           0.215                1.32              0.071                  ok            True                  False
-  CDNS           84.62               39            0.51              1.16        323.83                57.87         0.521          pass              0.457             29.5                           0.306               11.22              0.837                  ok            True                  False
-  CHTR           90.00               10            3.90              5.02        181.76                65.47         0.521          pass              0.377             19.5                           0.292               10.45              0.390                  ok            True                  False
-  SOXL           60.71               28            6.59              2.09         44.37               284.77         0.821          pass              0.284             27.2                           0.393               26.75              3.070                  ok           False                  False
-  NVDA           65.00               40            0.23              0.22        141.12               133.93         0.762          pass              0.483             68.9                           0.557                7.66              0.646                  ok           False                  False
-  DRAM           66.67               36            0.57              0.17         41.89               119.20         0.714          pass              0.447             67.6                           0.612                5.46              0.616                  ok           False                  False
+   ADI           94.12               34            0.89              2.28        366.17               102.76         0.736          pass              0.789             59.5                           0.544                7.26              0.770                  ok            True                  False
+   TXN           88.89               27            1.22              2.56        298.80                85.65         0.678          pass              0.569             50.2                           0.546                7.99              0.676                  ok            True                  False
+  NXPI           82.35               17            2.31              4.42        271.69                79.05         0.648          pass              0.257             27.7                           0.264                3.90              0.524                  ok            True                  False
+  AMGN          100.00               18            0.88              2.94        474.28                29.81         0.583          pass              0.578             22.2                           0.205               -2.06             -0.229                  ok            True                  False
+  SNPS           80.00               30            1.46              4.91        478.77                67.30         0.561          pass              0.210              7.0                           0.206               18.49              1.426                  ok            True                  False
+ CMCSA           92.31               26            1.11              0.21         26.53                40.94         0.540          pass              0.536             15.7                           0.175                4.63             -0.125                  ok            True                  False
+  CTAS           90.48               21            0.74              1.17        223.99                23.00         0.524          pass              0.450             15.0                           0.156                1.22              0.067                  ok            True                  False
+  CHTR           90.00               10            3.99              5.13        181.71                65.47         0.516          pass              0.371             17.7                           0.291               10.35              0.386                  ok            True                  False
+  CDNS           84.21               38            0.73              1.65        323.62                57.87         0.513          pass              0.361              3.5                           0.281               10.97              0.827                  ok            True                  False
+  SOXL           60.71               28            5.94              1.88         44.46               284.77         0.842          pass              0.307             34.4                           0.418               27.64              3.102                  ok           False                  False
+  DRAM           66.67               36            0.52              0.15         41.89               119.20         0.716          pass              0.456             70.3                           0.632                5.51              0.618                  ok           False                  False
+  MPWR           64.00               25            2.46             26.44       1526.34               117.48         0.680          pass              0.225             19.1                           0.221               14.73              1.652                  ok           False                  False
 ```
 
 ## Recent Events
@@ -88,27 +88,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261221153504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261221154005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261221153504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261221154005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261221153504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261221154005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261221153504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261221154005)
 
 </details>
