@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-21 09:20:05 EST`
+Latest checkpoint (ET): `2026-12-21 09:25:06 EST`
 Last processed slot: `manage_0930`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `manage_0930`
 ## Portfolio Snapshot
 
 - Cash: `$40,438.65`
-- Equity: `$72,951.15`
+- Equity: `$73,576.15`
 - Realized PnL: `$63,151.15`
-- Unrealized PnL: `$-200.00`
+- Unrealized PnL: `$425.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode        instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-    MU     option         option MU270129C00800000       2026-12-18                   1      5     32712.5                 32512.5        65.42          65.03      801.24         806.6          bid_ask_mid                      65.03                bid_ask_mid                    True          -200.0                  -0.61         81.82               11              6.81         59.03           58.34                 125.49                 126.0          349.0               0.05                      ok
+    MU     option         option MU270129C00800000       2026-12-18                   1      5     32712.5                 33137.5        65.42          66.28      801.24         807.8          bid_ask_mid                      66.28                bid_ask_mid                    True           425.0                    1.3         81.82               11              6.81         59.03           59.52                 125.49                 126.0          349.0               0.05                      ok
 ```
 
 ## Today's Closed Trades (2026-12-21)
@@ -71,27 +71,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261221092005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261221092506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261221092005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261221092506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261221092005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261221092506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261221092005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261221092506)
 
 </details>
