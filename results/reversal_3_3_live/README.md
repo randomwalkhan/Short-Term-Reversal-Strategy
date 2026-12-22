@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-22 10:25:05 EST`
+Latest checkpoint (ET): `2026-12-22 10:30:05 EST`
 Last processed slot: `manage_1030`
 
 ## Active Configuration
@@ -47,25 +47,26 @@ ticker asset_type execution_mode         instrument  units entry_trade_date_et e
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  ODFL           86.21               29            0.81              0.96        169.05                34.20         0.517          pass              0.405             20.5                           0.245               -3.67             -0.364                  ok            True                  False
-  NXPI           80.00               10            4.75              9.06        268.47                74.39         0.507          pass              0.086             11.8                           0.328                2.10              0.655                  ok            True                  False
-   ADI           87.50                8            4.55             11.72        363.20                97.60         0.647          pass              0.287              7.5                           0.216                3.93              0.875                  ok           False                  False
-  MCHP           78.57               28            1.32              0.60         64.67                83.54         0.626          pass              0.391             69.5                           0.674                9.34              1.129                  ok           False                  False
-    ZS           80.95               42            0.43              0.87        285.82                92.53         0.597          pass              0.529             81.2                           0.818               -0.84              0.432                  ok           False                  False
-  PANW           82.93               41            0.01              0.05        493.24                65.12         0.591          pass              0.635             99.3                           0.897                4.69              0.936                  ok           False                  False
-  CRWD           81.40               43            0.43              0.76        255.79                82.90         0.583          pass              0.545             83.2                           0.835               -0.86              0.437                  ok           False                  False
-  UPRO           72.41               29            1.37              1.18        122.73                77.43         0.575          pass              0.308             41.5                           0.568                1.35              0.526                  ok           False                  False
-   TXN           87.50                8            4.72              9.88        294.80                79.98         0.549          pass              0.276              7.0                           0.211                3.17              0.746                  ok           False                  False
- GOOGL           78.38               37            0.24              0.50        289.95                46.46         0.526          pass              0.473             80.1                           0.749                1.72              0.349                  ok           False                  False
-  CSCO           79.41               34            0.56              0.52        131.28                45.60         0.518          pass              0.401             63.0                           0.586               11.75              1.273                  ok           False                  False
-    MU           62.50               24            3.98             22.28        790.45               113.80         0.518          pass              0.262             39.0                           0.691               15.49              1.596                  ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day     trend_health_status  call_candidate  early_entry_candidate
+  MCHP           81.25               32            0.86              0.39         64.76                83.54         0.632          pass              0.483             80.0                           0.810                9.85              1.150                      ok            True                  False
+    ZS           80.00               40            0.60              1.21        285.67                92.53         0.599          pass              0.481             73.8                           0.788               -1.01              0.424                      ok            True                  False
+  CRWD           80.00               40            0.54              0.97        255.71                82.90         0.593          pass              0.495             78.7                           0.813               -0.97              0.431                      ok            True                  False
+   TXN           80.00               10            4.34              9.08        295.14                79.98         0.550          pass              0.099             14.6                           0.384                3.58              0.765                      ok            True                  False
+  NXPI           81.82               11            4.56              8.69        268.62                74.39         0.514          pass              0.153             15.3                           0.441                2.31              0.665                      ok            True                  False
+  ODFL           87.50               32            0.65              0.77        169.13                34.20         0.509          pass              0.507             36.4                           0.332               -3.51             -0.357                      ok            True                  False
+   ADI           88.89                9            4.26             10.97        363.52                97.60         0.658          pass              0.343             13.4                           0.350                4.24              0.888                      ok           False                  False
+  UPRO           73.33               30            1.25              1.07        122.78                77.43         0.577          pass              0.331             46.7                           0.675                1.48              0.532                      ok           False                  False
+    MU           64.00               25            3.67             20.56        791.19               113.80         0.531          pass              0.284             43.7                           0.737               15.86              1.611                      ok           False                  False
+  CSCO           79.41               34            0.51              0.47        131.30                45.60         0.521          pass              0.412             66.5                           0.659               11.81              1.275                      ok           False                  False
+ GOOGL           80.49               41            0.04              0.07        290.13                46.46         0.515          pass              0.556             97.0                           0.846                1.93              0.359                      ok           False                  False
+  VRTX           91.30               23            1.48              5.41        521.82                40.95         0.513          pass              0.517             25.8                           0.261               -4.37             -0.314 downtrend_blocked_slope           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot         event_type                                                                                                                                                                                                             detail
+2026-12-22T10:30:05.292686-05:00 early_entry_1030 early_entry_shadow                                                                                                                                              {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-22T10:25:05.693811-05:00 early_entry_1025 early_entry_shadow                                                                                                                                              {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-22T10:20:06.301184-05:00 early_entry_1020 early_entry_shadow                                                                                                                                              {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-22T10:15:05.597609-05:00 early_entry_1015 early_entry_shadow                                                                                                                                              {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -75,7 +76,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-22T09:50:04.460332-05:00      manage_1000               exit                                  {"asset_type": "option", "contract_symbol": "TXN270219C00285000", "fill_price": 24.2325, "pnl": -3231.0, "reason": "stop_loss_hit_at_scan", "return_pct": -10.0, "ticker": "TXN"}
 2026-12-22T09:40:06.483316-05:00      manage_0930       exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
 2026-12-22T09:35:05.321193-05:00      manage_0930       exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
-2026-12-22T09:30:05.490042-05:00      manage_0930       exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261222102505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261222103005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261222102505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261222103005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261222102505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261222103005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261222102505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261222103005)
 
 </details>
