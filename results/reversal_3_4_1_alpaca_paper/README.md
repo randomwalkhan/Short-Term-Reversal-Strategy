@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-22 11:53:28 EST`
+Latest checkpoint (ET): `2026-12-22 11:59:33 EST`
 Last slot: `manage_1200`
 
 ## Alpaca Paper Account
@@ -44,25 +44,25 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 ## Recent Events
 
 ```text
-                    timestamp_et             slot         event_type                                                                                                                                                       detail
-2026-12-22T11:53:28.560955-05:00 early_entry_1150 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T11:47:23.314527-05:00 early_entry_1145 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T11:41:15.258577-05:00 early_entry_1140 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T11:35:06.961711-05:00 early_entry_1135 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T11:28:59.142883-05:00 early_entry_1125 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T11:22:51.899173-05:00 early_entry_1120 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T11:16:45.743758-05:00 early_entry_1115 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T11:10:34.798113-05:00 early_entry_1110 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T11:04:28.573340-05:00 early_entry_1100 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:58:21.944917-05:00 early_entry_1055 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:52:21.486891-05:00 early_entry_1050 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:46:16.940859-05:00 early_entry_1045 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:40:15.107566-05:00 early_entry_1040 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:34:07.731530-05:00 early_entry_1030 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:28:06.539167-05:00 early_entry_1025 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:22:01.060092-05:00 early_entry_1020 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:15:56.702840-05:00 early_entry_1015 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:09:49.642788-05:00 early_entry_1005 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-22T10:03:45.814715-05:00 early_entry_1000 early_entry_shadow                                                                                        {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-21T15:11:03.486208-05:00       entry_1500      entry_skipped {"entry_mode": "regular", "option_liquidity_status": "low_open_interest,low_volume,wide_spread", "reason": "no_trade_low_option_liquidity", "ticker": "ADI"}
+                    timestamp_et             slot         event_type                                                                detail
+2026-12-22T11:59:33.506159-05:00 early_entry_1155 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T11:53:28.560955-05:00 early_entry_1150 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T11:47:23.314527-05:00 early_entry_1145 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T11:41:15.258577-05:00 early_entry_1140 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T11:35:06.961711-05:00 early_entry_1135 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T11:28:59.142883-05:00 early_entry_1125 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T11:22:51.899173-05:00 early_entry_1120 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T11:16:45.743758-05:00 early_entry_1115 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T11:10:34.798113-05:00 early_entry_1110 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T11:04:28.573340-05:00 early_entry_1100 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:58:21.944917-05:00 early_entry_1055 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:52:21.486891-05:00 early_entry_1050 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:46:16.940859-05:00 early_entry_1045 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:40:15.107566-05:00 early_entry_1040 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:34:07.731530-05:00 early_entry_1030 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:28:06.539167-05:00 early_entry_1025 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:22:01.060092-05:00 early_entry_1020 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:15:56.702840-05:00 early_entry_1015 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:09:49.642788-05:00 early_entry_1005 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T10:03:45.814715-05:00 early_entry_1000 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
