@@ -1,8 +1,39 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 66648.90035667422,
-  "positions": [],
+  "cash": 34008.90035667422,
+  "positions": [
+    {
+      "position_id": "QCOM_20261222T145004",
+      "ticker": "QCOM",
+      "asset_type": "option",
+      "execution_mode": "option",
+      "contract_symbol": "QCOM270219C00150000",
+      "expiry": "2027-02-19",
+      "strike": 150.0,
+      "entry_timestamp": "2026-12-22T14:50:04.317757-05:00",
+      "entry_trade_date": "2026-12-22",
+      "entry_slot": "entry_1500",
+      "entry_spot": 162.14500427246094,
+      "entry_option_price": 20.4,
+      "entry_bid": 19.95,
+      "entry_ask": 20.85,
+      "entry_iv_pct": 53.79684875488282,
+      "contracts": 16,
+      "allocated_cash": 32639.999999999996,
+      "success_rate": 80.77,
+      "matched_signals": 26,
+      "current_drop_pct": 1.82,
+      "rolling_sigma_20d_pct": 70.59,
+      "planned_tp_day1": 23.459999999999997,
+      "planned_tp_day2": 23.459999999999997,
+      "planned_stop": 18.36,
+      "option_open_interest": 1040.0,
+      "option_volume": 21.0,
+      "option_spread_pct": 0.044117647058823636,
+      "option_liquidity_status": "ok"
+    }
+  ],
   "processed_slots": {
     "2026-03-24": [
       "manage_1330",
@@ -5688,7 +5719,9 @@
     "2026-12-21": [
       "entry_1500"
     ],
-    "2026-12-22": []
+    "2026-12-22": [
+      "entry_1500"
+    ]
   },
   "start_date": "2026-03-24"
 }
