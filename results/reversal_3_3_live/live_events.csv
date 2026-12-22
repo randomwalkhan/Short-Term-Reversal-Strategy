@@ -8383,3 +8383,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-22T14:50:04.317757-05:00,2026-12-22,entry_1500,entry,"{""allocated_cash"": 32640.0, ""asset_type"": ""option"", ""contract_symbol"": ""QCOM270219C00150000"", ""contracts"": 16, ""early_entry_score"": 0.361, ""entry_mode"": ""regular"", ""entry_option_price"": 20.4, ""execution_mode"": ""option"", ""matched_signals"": 26, ""option_liquidity_status"": ""ok"", ""option_open_interest"": 1040.0, ""option_spread_pct"": 4.41, ""option_volume"": 21.0, ""success_rate"": 80.77, ""ticker"": ""QCOM"", ""timing_score"": 0.548}"
 2026-12-22T14:55:06.194893-05:00,2026-12-22,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
 2026-12-22T15:00:06.056579-05:00,2026-12-22,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
+2026-12-22T15:05:04.429585-05:00,2026-12-22,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
