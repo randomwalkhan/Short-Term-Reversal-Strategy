@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-22 09:55:05 EST`
+Latest checkpoint (ET): `2026-12-22 10:00:04 EST`
 Last processed slot: `manage_1000`
 
 ## Active Configuration
@@ -48,34 +48,34 @@ ticker asset_type execution_mode         instrument  units entry_trade_date_et e
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day      trend_health_status  call_candidate  early_entry_candidate
-  FTNT           85.71               42            0.63              0.85        194.76                67.53         0.569          pass              0.550             47.0                           0.303                5.07              0.979                       ok            True                  False
-   TXN           80.00               10            4.35              9.11        295.13                79.98         0.554          pass              0.067              3.8                           0.256                3.57              0.764                       ok            True                  False
-  NXPI           80.00               10            4.73              9.02        268.48                74.39         0.512          pass              0.065              4.6                           0.185                2.12              0.656                       ok            True                  False
-  ODFL           86.21               29            0.91              1.08        169.00                34.20         0.511          pass              0.363              6.7                           0.086               -3.77             -0.369                       ok            True                  False
-   ADI           88.89                9            4.25             10.95        363.53                97.60         0.662          pass              0.314              3.6                           0.133                4.25              0.889                       ok           False                  False
-  MCHP           73.91               23            1.89              0.86         64.56                83.54         0.618          pass              0.317             56.1                           0.617                8.70              1.102                       ok           False                  False
-  CRWD           76.67               30            1.71              3.07        254.80                82.90         0.585          pass              0.288             32.1                           0.243               -2.14              0.377 downtrend_blocked_streak           False                  False
-    ZS           73.33               30            1.92              3.85        284.54                92.53         0.577          pass              0.241             16.8                           0.207               -2.32              0.363 downtrend_blocked_streak           False                  False
-  CHTR          100.00               42            0.30              0.37        174.76                67.33         0.563          pass              0.662              1.9                           0.222               -2.24             -0.145                       ok           False                  False
-  UPRO           70.37               27            1.91              1.65        122.55                77.43         0.555          pass              0.183              4.8                           0.226                0.81              0.502                       ok           False                  False
-   CEG           85.37               41            0.40              0.79        280.39                56.87         0.544          pass              0.638             80.1                           0.802               16.44              2.035                       ok           False                  False
-  PANW           78.12               32            1.74              6.00        490.69                65.12         0.541          pass              0.235             11.4                           0.106                2.88              0.857                       ok           False                  False
+  PANW           80.56               36            1.03              3.55        491.74                65.12         0.560          pass              0.387             47.6                           0.497                3.63              0.890                       ok            True                  False
+  ODFL           86.21               29            0.85              1.01        169.03                34.20         0.515          pass              0.382             12.7                           0.124               -3.71             -0.366                       ok            True                  False
+   ADI           87.50                8            4.63             11.93        363.11                97.60         0.644          pass              0.264              0.0                           0.197                3.84              0.871                       ok           False                  False
+  MCHP           72.73               22            2.05              0.93         64.53                83.54         0.614          pass              0.299             52.5                           0.457                8.53              1.095                       ok           False                  False
+  FTNT           85.71               42            0.05              0.07        195.10                67.53         0.602          pass              0.700             95.7                           0.674                5.67              1.005                       ok           False                  False
+    ZS           76.47               34            1.23              2.46        285.14                92.53         0.597          pass              0.360             46.8                           0.544               -1.63              0.395 downtrend_blocked_streak           False                  False
+  CRWD           78.95               38            1.14              2.04        255.24                82.90         0.571          pass              0.408             54.9                           0.555               -1.57              0.404 downtrend_blocked_streak           False                  False
+   TXN           87.50                8            4.65              9.72        294.86                79.98         0.557          pass              0.256              0.0                           0.210                3.25              0.750                       ok           False                  False
+  TTWO           90.48               42            0.02              0.03        209.96                56.87         0.556          pass              0.826             96.9                           0.663              -11.51             -1.506  downtrend_blocked_slope           False                  False
+  CHTR          100.00               44            0.24              0.29        174.79                67.33         0.552          pass              0.841             62.0                           0.391               -2.18             -0.142                       ok           False                  False
+  UPRO           70.37               27            1.97              1.70        122.51                77.43         0.552          pass              0.182              4.6                           0.107                0.74              0.498                       ok           False                  False
+   CEG           85.37               41            0.34              0.67        280.44                56.87         0.548          pass              0.647             83.1                           0.787               16.51              2.038                       ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
-                    timestamp_et         slot   event_type                                                                                                                                                                                                             detail
-2026-12-22T09:50:04.460332-05:00  manage_1000         exit                                  {"asset_type": "option", "contract_symbol": "TXN270219C00285000", "fill_price": 24.2325, "pnl": -3231.0, "reason": "stop_loss_hit_at_scan", "return_pct": -10.0, "ticker": "TXN"}
-2026-12-22T09:40:06.483316-05:00  manage_0930 exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
-2026-12-22T09:35:05.321193-05:00  manage_0930 exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
-2026-12-22T09:30:05.490042-05:00  manage_0930 exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
-2026-12-22T09:25:05.206264-05:00  manage_0930 exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
-2026-12-22T09:20:04.427620-05:00  manage_0930 exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
-2026-12-22T00:00:06.890171-05:00 data_refresh data_refresh                                                                                                                                                                                          {'saved': 91, 'empty': 2}
-2026-12-21T15:10:06.430244-05:00   entry_1500 slot_skipped                                                                                                                                                                                    {"reason": "already_processed"}
-2026-12-21T15:05:06.221187-05:00   entry_1500 slot_skipped                                                                                                                                                                                    {"reason": "already_processed"}
-2026-12-21T15:00:05.774240-05:00   entry_1500 slot_skipped                                                                                                                                                                                    {"reason": "already_processed"}
+                    timestamp_et             slot         event_type                                                                                                                                                                                                             detail
+2026-12-22T10:00:04.206001-05:00 early_entry_1000 early_entry_shadow                                                                                                                                              {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-22T09:50:04.460332-05:00      manage_1000               exit                                  {"asset_type": "option", "contract_symbol": "TXN270219C00285000", "fill_price": 24.2325, "pnl": -3231.0, "reason": "stop_loss_hit_at_scan", "return_pct": -10.0, "ticker": "TXN"}
+2026-12-22T09:40:06.483316-05:00      manage_0930       exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
+2026-12-22T09:35:05.321193-05:00      manage_0930       exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
+2026-12-22T09:30:05.490042-05:00      manage_0930       exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
+2026-12-22T09:25:05.206264-05:00      manage_0930       exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
+2026-12-22T09:20:04.427620-05:00      manage_0930       exit_skipped {"contract_symbol": "TXN270219C00285000", "current_ask": 0.0, "current_bid": 0.0, "current_option_price": 23.45, "current_price_source": "last_price_stale", "reason": "unreliable_option_quote", "ticker": "TXN"}
+2026-12-22T00:00:06.890171-05:00     data_refresh       data_refresh                                                                                                                                                                                          {'saved': 91, 'empty': 2}
+2026-12-21T15:10:06.430244-05:00       entry_1500       slot_skipped                                                                                                                                                                                    {"reason": "already_processed"}
+2026-12-21T15:05:06.221187-05:00       entry_1500       slot_skipped                                                                                                                                                                                    {"reason": "already_processed"}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261222095505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261222100004)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261222095505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261222100004)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261222095505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261222100004)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261222095505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261222100004)
 
 </details>
