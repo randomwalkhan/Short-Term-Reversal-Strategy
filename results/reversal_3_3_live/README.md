@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-23 00:25:05 EST`
-Last processed slot: `share_ext_0025`
+Latest checkpoint (ET): `2026-12-23 00:30:05 EST`
+Last processed slot: `share_ext_0030`
 
 ## Active Configuration
 
@@ -28,16 +28,16 @@ Last processed slot: `share_ext_0025`
 ## Portfolio Snapshot
 
 - Cash: `$34,008.90`
-- Equity: `$66,848.90`
+- Equity: `$67,112.90`
 - Realized PnL: `$56,648.90`
-- Unrealized PnL: `$200.00`
+- Unrealized PnL: `$464.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  QCOM     option         option QCOM270219C00150000       2026-12-22                   1     16     32640.0                 32840.0         20.4          20.52      162.15        162.34          bid_ask_mid                      20.52                bid_ask_mid                    True           200.0                   0.61         80.77               26              1.82          53.8           55.48                  70.59                1040.0           21.0               0.04                      ok
+  QCOM     option         option QCOM270219C00150000       2026-12-22                   1     16     32640.0                 33104.0         20.4          20.69      162.15        162.34     last_price_stale                        NaN                unavailable                   False           464.0                   1.42         80.77               26              1.82          53.8             0.0                  70.59                1040.0           21.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-23)
@@ -52,6 +52,7 @@ _None_
 
 ```text
                     timestamp_et         slot   event_type                          detail
+2026-12-23T00:30:05.871372-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
 2026-12-23T00:25:05.503782-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
 2026-12-23T00:20:05.853199-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
 2026-12-23T00:15:05.723102-05:00 data_refresh data_refresh       {'saved': 91, 'empty': 2}
@@ -61,7 +62,6 @@ _None_
 2026-12-22T15:10:04.478157-05:00   entry_1500 slot_skipped {"reason": "already_processed"}
 2026-12-22T15:05:04.429585-05:00   entry_1500 slot_skipped {"reason": "already_processed"}
 2026-12-22T15:00:06.056579-05:00   entry_1500 slot_skipped {"reason": "already_processed"}
-2026-12-22T14:55:06.194893-05:00   entry_1500 slot_skipped {"reason": "already_processed"}
 ```
 
 ## Equity Curves
@@ -71,27 +71,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223002505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223003005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223002505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223003005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223002505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223003005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223002505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223003005)
 
 </details>
