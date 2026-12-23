@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-23 04:30:06 EST`
-Last processed slot: `share_ext_0430`
+Latest checkpoint (ET): `2026-12-23 04:35:04 EST`
+Last processed slot: `share_ext_0435`
 
 ## Active Configuration
 
@@ -52,6 +52,7 @@ _None_
 
 ```text
                     timestamp_et         slot   event_type                    detail
+2026-12-23T04:35:04.567693-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T04:30:06.725245-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T04:25:05.667771-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T04:20:05.074848-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
@@ -61,7 +62,6 @@ _None_
 2026-12-23T04:00:04.684242-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T03:55:04.601934-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T03:50:05.877819-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
-2026-12-23T03:45:04.748349-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 ```
 
 ## Equity Curves
@@ -71,27 +71,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223043006)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223043504)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223043006)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223043504)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223043006)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223043504)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223043006)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223043504)
 
 </details>
