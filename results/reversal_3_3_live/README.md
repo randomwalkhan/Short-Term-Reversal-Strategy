@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-23 15:50:06 EST`
+Latest checkpoint (ET): `2026-12-23 15:55:06 EST`
 Last processed slot: `manage_1600`
 
 ## Active Configuration
@@ -37,7 +37,7 @@ Last processed slot: `manage_1600`
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  QCOM     option         option QCOM270219C00150000       2026-12-22                   1     16     32640.0                 33160.0         20.4          20.72      162.15        163.29          bid_ask_mid                      20.72                bid_ask_mid                    True           520.0                   1.59         80.77               26              1.82          53.8           51.92                  70.59                1040.0           21.0               0.04                      ok
+  QCOM     option         option QCOM270219C00150000       2026-12-22                   1     16     32640.0                 33160.0         20.4          20.72      162.15        164.18          bid_ask_mid                      20.72                bid_ask_mid                    True           520.0                   1.59         80.77               26              1.82          53.8           51.06                  70.59                1040.0           21.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-23)
@@ -47,19 +47,19 @@ _None_
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day      trend_health_status  call_candidate  early_entry_candidate
-  SNPS           84.21               38            0.58              1.70        421.37                68.83         0.589          pass              0.538             59.9                           0.561               -8.24             -0.185                       ok            True                  False
-   APP           89.74               39            0.71              2.48        496.54                61.70         0.544          pass              0.687             59.9                           0.303               13.06              1.550                       ok            True                  False
-    MU           68.57               35            0.82              4.46        772.00                98.83         0.663          pass              0.429             65.3                           0.516                3.85              0.875                       ok           False                  False
-  MSTR           68.09               47            0.36              0.15         61.44               102.30         0.643          pass              0.543             92.9                           0.773              -12.57             -1.021 downtrend_blocked_streak           False                  False
-  LRCX           73.17               41            0.04              0.05        180.06                81.58         0.612          pass              0.557             98.5                           0.733               -6.11              0.162                       ok           False                  False
-  AMAT           66.67               39            0.14              0.29        299.82                78.13         0.592          pass              0.539             95.6                           0.741               -8.11             -0.073                       ok           False                  False
-  CDNS           85.71               42            0.20              0.40        277.54                72.18         0.586          pass              0.682             90.5                           0.770              -11.13             -0.476  downtrend_blocked_slope           False                  False
-  INSM           87.50               40            0.06              0.07        170.04                46.96         0.583          pass              0.508             16.7                           0.256               -0.17             -0.013                       ok           False                  False
-  TTWO           89.19               37            0.40              0.59        211.94                57.07         0.564          pass              0.697             71.9                           0.676              -12.13             -1.084  downtrend_blocked_slope           False                  False
-  GOOG           81.08               37            0.23              0.46        285.82                40.43         0.522          pass              0.495             77.9                           0.644                2.43              0.694                       ok           False                  False
-  META           84.21               38            0.28              1.46        731.42                38.79         0.518          pass              0.583             77.5                           0.482               12.19              1.296                       ok           False                  False
- GOOGL           79.49               39            0.18              0.36        289.76                41.39         0.515          pass              0.493             82.8                           0.675                2.43              0.695                       ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score   timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
+    MU           70.27               37            0.47              2.53        772.83                98.83         0.672            pass              0.488             80.3                           0.626                4.22              0.891                                 ok           False                  False
+  MSTR           68.75               48            0.24              0.10         61.47               102.30         0.646            pass              0.550             95.3                           0.723              -12.46             -1.016           downtrend_blocked_streak           False                  False
+  COST           63.64               11            0.18              1.30       1047.14                21.20         0.608            pass              0.083              5.1                           0.260               -3.27             -0.242           downtrend_blocked_streak           False                  False
+  INSM           87.50               40            0.10              0.12        170.02                46.96         0.577            pass              0.458              0.0                           0.261               -0.21             -0.015                                 ok           False                  False
+  TTWO           89.19               37            0.46              0.68        211.90                57.07         0.560            pass              0.684             67.7                           0.680              -12.18             -1.086            downtrend_blocked_slope           False                  False
+   APP           91.11               45            0.33              1.16        497.10                61.70         0.531            pass              0.793             81.2                           0.463               13.49              1.567                                 ok           False                  False
+ GOOGL           77.14               35            0.31              0.62        289.65                41.39         0.530            pass              0.432             70.6                           0.621                2.30              0.689                                 ok           False                  False
+  GOOG           80.56               36            0.30              0.60        285.76                40.43         0.523            pass              0.453             70.7                           0.614                2.36              0.691                                 ok           False                  False
+  META           84.21               38            0.30              1.54        731.38                38.79         0.517            pass              0.579             76.2                           0.484               12.17              1.295                                 ok           False                  False
+   ROP           80.00               15            1.47              4.67        450.82                24.77         0.510            pass              0.095              3.6                           0.177               -7.77             -0.620 downtrend_blocked_slope_and_streak           False                  False
+   MAR           88.89               27            0.45              1.27        399.87                18.19         0.492 below_threshold              0.400              0.0                           0.287               -6.50             -0.628 downtrend_blocked_slope_and_streak           False                  False
+  ABNB           91.67               36            0.51              0.66        184.33                31.10         0.488 below_threshold              0.669             45.1                           0.593               -3.12             -0.198                                 ok           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223155006)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223155506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223155006)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223155506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223155006)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223155506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223155006)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223155506)
 
 </details>
