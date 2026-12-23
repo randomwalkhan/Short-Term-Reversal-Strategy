@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-23 14:10:05 EST`
-Last processed slot: `manage_1400`
+Latest checkpoint (ET): `2026-12-23 14:15:05 EST`
+Last processed slot: `manual`
 
 ## Active Configuration
 
@@ -37,7 +37,7 @@ Last processed slot: `manage_1400`
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  QCOM     option         option QCOM270219C00150000       2026-12-22                   1     16     32640.0                 33320.0         20.4          20.82      162.15        162.48          bid_ask_mid                      20.82                bid_ask_mid                    True           680.0                   2.08         80.77               26              1.82          53.8           54.76                  70.59                1040.0           21.0               0.04                      ok
+  QCOM     option         option QCOM270219C00150000       2026-12-22                   1     16     32640.0                 33320.0         20.4          20.82      162.15         162.2          bid_ask_mid                      20.82                bid_ask_mid                    True           680.0                   2.08         80.77               26              1.82          53.8           55.88                  70.59                1040.0           21.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-23)
@@ -48,18 +48,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day      trend_health_status  call_candidate  early_entry_candidate
-  SNPS           83.33               36            1.12              3.32        420.68                68.83         0.573          pass              0.385             21.8                           0.306               -8.74             -0.210                       ok            True                  False
-    MU           70.27               37            0.54              2.92        772.67                98.83         0.669          pass              0.479             77.3                           0.738                4.15              0.888                       ok           False                  False
-   TXN           92.68               41            0.06              0.13        291.81                73.33         0.647          pass              0.890             95.7                           0.708                2.52              0.927                       ok           False                  False
-  MSTR           69.05               42            0.83              0.36         61.36               102.30         0.645          pass              0.515             83.4                           0.784              -12.98             -1.043 downtrend_blocked_streak           False                  False
-  MRVL           78.05               41            0.22              0.25        161.42                87.20         0.632          pass              0.539             91.9                           0.722                4.74              1.425                       ok           False                  False
-  DXCM           88.64               44            0.07              0.04         80.32                70.72         0.622          pass              0.770             92.5                           0.788                3.11              0.508                       ok           False                  False
-  LRCX           71.79               39            0.58              0.74        179.76                81.58         0.594          pass              0.487             78.0                           0.758               -6.62              0.137                       ok           False                  False
-  INTC           68.18               44            0.07              0.03         56.86                81.10         0.592          pass              0.552             97.5                           0.869               -1.25              0.659                       ok           False                  False
-  AMAT           66.67               36            0.78              1.63        299.24                78.13         0.574          pass              0.456             75.0                           0.664               -8.70             -0.103                       ok           False                  False
-  CDNS           84.21               38            1.03              2.00        276.85                72.18         0.571          pass              0.512             52.0                           0.360              -11.87             -0.514  downtrend_blocked_slope           False                  False
-  TTWO           88.24               34            0.65              0.97        211.78                57.07         0.565          pass              0.598             54.1                           0.385              -12.35             -1.095  downtrend_blocked_slope           False                  False
-  INSM           89.13               46            0.03              0.03        170.06                46.96         0.552          pass              0.676             59.1                           0.603               -0.14             -0.012                       ok           False                  False
+  SNPS           83.33               36            1.12              3.32        420.68                68.83         0.573          pass              0.385             21.9                           0.267               -8.74             -0.210                       ok            True                  False
+  ABNB           90.32               31            0.79              1.02        184.17                31.10         0.500          pass              0.512             15.6                           0.258               -3.39             -0.211                       ok            True                  False
+    MU           69.44               36            0.56              3.04        772.61                98.83         0.672          pass              0.470             76.4                           0.707                4.13              0.887                       ok           False                  False
+  MSTR           69.23               39            1.15              0.50         61.30               102.30         0.643          pass              0.488             76.9                           0.733              -13.27             -1.058 downtrend_blocked_streak           False                  False
+   TXN           92.68               41            0.17              0.36        291.71                73.33         0.641          pass              0.866             87.8                           0.649                2.40              0.922                       ok           False                  False
+  MRVL           78.05               41            0.21              0.23        161.43                87.20         0.633          pass              0.540             92.4                           0.731                4.75              1.425                       ok           False                  False
+  COST           66.67               12            0.00              0.03       1047.69                21.20         0.617          pass              0.367             97.5                           0.515               -3.11             -0.234 downtrend_blocked_streak           False                  False
+  DXCM           89.13               46            0.03              0.02         80.33                70.72         0.613          pass              0.794             96.6                           0.798                3.15              0.510                       ok           False                  False
+  LRCX           71.79               39            0.57              0.72        179.77                81.58         0.595          pass              0.488             78.3                           0.769               -6.61              0.138                       ok           False                  False
+  INTC           68.18               44            0.05              0.02         56.86                81.10         0.593          pass              0.554             98.3                           0.874               -1.23              0.660                       ok           False                  False
+  AMAT           66.67               36            0.76              1.59        299.26                78.13         0.576          pass              0.458             75.6                           0.689               -8.68             -0.102                       ok           False                  False
+  CDNS           84.62               39            0.96              1.87        276.91                72.18         0.568          pass              0.539             55.1                           0.387              -11.81             -0.511  downtrend_blocked_slope           False                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223141005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223141505)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223141005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223141505)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223141005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223141505)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223141005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223141505)
 
 </details>
