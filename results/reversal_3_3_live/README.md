@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-23 09:25:05 EST`
+Latest checkpoint (ET): `2026-12-23 09:30:05 EST`
 Last processed slot: `manage_0930`
 
 ## Active Configuration
@@ -37,7 +37,7 @@ Last processed slot: `manage_0930`
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  QCOM     option         option QCOM270219C00150000       2026-12-22                   1     16     32640.0                 33104.0         20.4          20.69      162.15        159.62     last_price_stale                        NaN                unavailable                   False           464.0                   1.42         80.77               26              1.82          53.8             0.0                  70.59                1040.0           21.0               0.04                      ok
+  QCOM     option         option QCOM270219C00150000       2026-12-22                   1     16     32640.0                 33104.0         20.4          20.69      162.15        160.85     last_price_stale                        NaN                unavailable                   False           464.0                   1.42         80.77               26              1.82          53.8             0.0                  70.59                1040.0           21.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-23)
@@ -46,12 +46,27 @@ _None_
 
 ## Current Screener Snapshot
 
-_None_
+```text
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
+   ADI           94.87               39            0.62              1.54        355.93                97.60         0.708          pass              0.860             66.5                           0.453                4.79              0.912                  ok            True                  False
+  MCHP           80.65               31            0.93              0.43         65.96                83.54         0.654          pass              0.328             35.3                           0.320               11.82              1.231                  ok            True                  False
+   TXN           90.32               31            1.02              2.09        290.97                73.14         0.652          pass              0.544             21.2                           0.253                1.53              0.894                  ok            True                  False
+  NXPI           91.43               35            0.75              1.40        264.44                70.62         0.627          pass              0.686             50.6                           0.602                0.38              0.703                  ok            True                  False
+  CDNS           85.29               34            1.29              2.51        276.63                49.18         0.590          pass              0.360              0.0                           0.235              -10.71             -0.025                  ok            True                  False
+  QCOM           86.49               37            0.58              0.66        161.51                62.16         0.581          pass              0.595             61.3                           0.556               -0.08              0.729                  ok            True                  False
+  FTNT           85.71               42            0.53              0.73        196.42                66.87         0.575          pass              0.410              0.0                           0.166               11.30              1.568                  ok            True                  False
+  SHOP           85.71               35            0.70              0.87        175.64                52.97         0.530          pass              0.476             34.7                           0.271               13.43              1.428                  ok            True                  False
+  MSFT           84.85               33            0.82              2.64        457.78                38.02         0.521          pass              0.342              2.3                           0.250               -0.60              0.354                  ok            True                  False
+  SOXL           63.33               30            4.61              1.23         37.66               225.79         0.844          pass              0.261             14.5                           0.301                1.05              2.540                  ok           False                  False
+  MPWR           70.00               30            1.57             15.57       1411.59                99.63         0.680          pass              0.247             15.3                           0.277                2.81              1.213                  ok           False                  False
+   STX           72.73               44            0.05              0.20        588.10                93.77         0.667          pass              0.558             97.2                           0.625                9.29              1.933                  ok           False                  False
+```
 
 ## Recent Events
 
 ```text
                     timestamp_et         slot   event_type                    detail
+2026-12-23T09:30:05.171534-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T09:25:05.542020-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T09:20:06.006655-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T09:15:06.363018-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
@@ -61,7 +76,6 @@ _None_
 2026-12-23T08:55:05.650215-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T08:50:05.735304-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 2026-12-23T08:45:06.801486-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
-2026-12-23T08:40:06.124900-05:00 data_refresh data_refresh {'saved': 91, 'empty': 2}
 ```
 
 ## Equity Curves
@@ -71,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223092505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261223093005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223092505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261223093005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223092505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261223093005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223092505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261223093005)
 
 </details>

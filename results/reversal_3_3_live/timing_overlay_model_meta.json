@@ -1,6 +1,6 @@
 {
-  "trade_date_et": "2026-12-22",
+  "trade_date_et": "2026-12-23",
   "window": 5,
   "threshold": 0.5,
-  "training_samples": 6077
+  "training_samples": 6081
 }
