@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-24 15:40:05 EST`
-Last processed slot: `manage_1530`
+Latest checkpoint (ET): `2026-12-24 15:45:05 EST`
+Last processed slot: `manual`
 
 ## Active Configuration
 
@@ -51,14 +51,14 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
   NXPI           89.66               29            1.17              2.21        268.79                70.32         0.626          pass              0.557             36.6                           0.272                1.72              0.777                  ok            True                  False
    ADI           92.59               27            1.41              3.57        361.09                93.30         0.608          pass              0.544             11.3                           0.085                3.48              0.958                  ok            True                  False
    CEG           84.21               38            0.80              1.57        280.99                53.86         0.551          pass              0.401             15.8                           0.199               15.31              2.257                  ok            True                  False
-  SOXL           63.33               30            4.23              1.19         39.54               226.38         0.822          pass              0.265             16.5                           0.477                6.39              2.754                  ok           False                  False
+  SOXL           63.33               30            4.44              1.25         39.52               226.38         0.814          pass              0.252             12.3                           0.423                6.16              2.744                  ok           False                  False
   MPWR           70.59               34            1.22             12.33       1444.33               100.04         0.647          pass              0.363             46.0                           0.331                5.46              1.318                  ok           False                  False
-  AVGO           74.07               27            0.82              2.30        398.67                60.92         0.621          pass              0.204              9.4                           0.173               25.52              2.381                  ok           False                  False
    STX           72.50               40            1.17              4.98        603.98                93.80         0.619          pass              0.299             12.3                           0.156               11.35              2.017                  ok           False                  False
-  DRAM           64.52               31            1.88              0.54         40.66                89.97         0.599          pass              0.202              0.7                           0.120               -4.66              0.170                  ok           False                  False
+  AVGO           74.07               27            0.87              2.44        398.60                60.92         0.618          pass              0.186              3.6                           0.132               25.45              2.379                  ok           False                  False
+  DRAM           64.52               31            1.88              0.54         40.66                89.97         0.599          pass              0.202              0.7                           0.110               -4.66              0.170                  ok           False                  False
    TXN           92.68               41            0.03              0.07        293.67                73.33         0.595          pass              0.884             95.3                           0.550                3.19              0.957                  ok           False                  False
-   WDC           78.38               37            1.44              3.65        361.05                88.25         0.591          pass              0.245              1.9                           0.086               13.42              2.170                  ok           False                  False
-    MU           68.57               35            1.73              9.34        767.03                98.83         0.583          pass              0.271             15.3                           0.347                2.52              0.816                  ok           False                  False
+   WDC           78.95               38            1.40              3.56        361.10                88.25         0.588          pass              0.272              8.7                           0.180               13.46              2.172                  ok           False                  False
+    MU           68.57               35            1.71              9.21        767.08                98.83         0.585          pass              0.274             16.4                           0.376                2.54              0.817                  ok           False                  False
   LRCX           75.76               33            1.73              2.19        180.34                81.58         0.579          pass              0.272             20.2                           0.336               -7.08              0.115                  ok           False                  False
 ```
 
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261224154005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261224154505)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261224154005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261224154505)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261224154005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261224154505)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261224154005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261224154505)
 
 </details>
