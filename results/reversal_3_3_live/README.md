@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-24 10:15:04 EST`
-Last processed slot: `early_entry_1015`
+Latest checkpoint (ET): `2026-12-24 10:20:06 EST`
+Last processed slot: `manage_1030`
 
 ## Active Configuration
 
@@ -28,16 +28,16 @@ Last processed slot: `early_entry_1015`
 ## Portfolio Snapshot
 
 - Cash: `$34,008.90`
-- Equity: `$69,008.90`
+- Equity: `$69,128.90`
 - Realized PnL: `$56,648.90`
-- Unrealized PnL: `$2,360.00`
+- Unrealized PnL: `$2,480.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  QCOM     option         option QCOM270219C00150000       2026-12-22                   2     16     32640.0                 35000.0         20.4          21.88      162.15        165.79          bid_ask_mid                      21.88                bid_ask_mid                    True          2360.0                   7.23         80.77               26              1.82          53.8           55.59                  70.59                1040.0           21.0               0.04                      ok
+  QCOM     option         option QCOM270219C00150000       2026-12-22                   2     16     32640.0                 35120.0         20.4          21.95      162.15        165.54          bid_ask_mid                      21.95                bid_ask_mid                    True          2480.0                    7.6         80.77               26              1.82          53.8           50.62                  70.59                1040.0           21.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-24)
@@ -47,35 +47,35 @@ _None_
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score     timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day      trend_health_status  call_candidate  early_entry_candidate
-   STX           72.73               44            0.01              0.05        606.09                93.80         0.667              pass              0.563             98.9                           0.552               12.66              2.070                       ok           False                  False
-   WDC           80.95               42            0.14              0.36        362.46                88.25         0.647              pass              0.537             82.3                           0.453               14.91              2.230                       ok           False                  False
-  LRCX           73.17               41            0.11              0.14        181.22                81.58         0.635              pass              0.534             90.1                           0.686               -5.55              0.189                       ok           False                  False
-  KLAC           72.22               36            0.41              0.41        140.40                78.88         0.622              pass              0.417             60.5                           0.403               -2.51              0.291                       ok           False                  False
-  AMAT           66.67               39            0.17              0.36        301.97                78.13         0.620              pass              0.513             85.9                           0.713               -7.48             -0.042                       ok           False                  False
-  INTC           68.18               44            0.01              0.00         58.00                81.10         0.614              pass              0.560             99.5                           0.796                0.77              0.751                       ok           False                  False
-  MRVL           77.50               40            0.91              1.05        164.13                87.20         0.597              pass              0.405             48.5                           0.541                5.98              1.478                       ok           False                  False
-   CEG           85.37               41            0.16              0.32        281.52                53.86         0.577              pass              0.583             60.8                           0.353               16.05              2.286                       ok           False                  False
-  ASML           74.36               39            0.24              2.26       1364.04                51.34         0.545              pass              0.440             64.2                           0.664                4.01              0.931                       ok           False                  False
-  ROST           84.21               38            0.47              0.65        195.88                31.10         0.436   below_threshold              0.419             25.6                           0.209                0.12              0.273                       ok           False                  False
-  AAPL             NaN                0            0.00              0.00        344.75                21.49           NaN no_signal_history                NaN              NaN                           0.568               -2.14             -0.029 downtrend_blocked_streak           False                  False
-  ABNB             NaN                0            0.00              0.00        184.89                31.10           NaN no_signal_history                NaN              NaN                           0.322               -2.47             -0.168                       ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
+  SOXL           65.79               38            0.17              0.05         40.03               226.38         0.921          pass              0.558             93.2                           0.572               10.90              2.942                  ok           False                  False
+   STX           72.73               44            0.04              0.15        606.05                93.80         0.665          pass              0.556             96.5                           0.504               12.64              2.069                  ok           False                  False
+  DRAM           67.50               40            0.09              0.02         40.88                89.97         0.662          pass              0.540             91.2                           0.642               -2.91              0.253                  ok           False                  False
+   WDC           80.95               42            0.16              0.41        362.44                88.25         0.646          pass              0.530             80.0                           0.411               14.89              2.229                  ok           False                  False
+  AVGO           79.41               34            0.10              0.27        399.54                60.92         0.629          pass              0.489             88.6                           0.766               26.44              2.414                  ok           False                  False
+  LRCX           71.79               39            0.58              0.74        180.96                81.58         0.617          pass              0.400             48.3                           0.359               -5.99              0.168                  ok           False                  False
+  NXPI           90.70               43            0.21              0.40        269.57                70.32         0.614          pass              0.726             59.9                           0.478                2.71              0.821                  ok           False                  False
+  AMAT           67.57               37            0.53              1.12        301.64                78.13         0.611          pass              0.409             55.9                           0.422               -7.81             -0.058                  ok           False                  False
+  KLAC           74.29               35            0.82              0.81        140.22                78.88         0.605          pass              0.291             21.4                           0.216               -2.91              0.272                  ok           False                  False
+  INTC           67.44               43            0.36              0.15         57.94                81.10         0.597          pass              0.492             77.4                           0.629                0.42              0.735                  ok           False                  False
+  MRVL           75.68               37            1.22              1.41        163.98                87.20         0.594          pass              0.332             30.8                           0.320                5.64              1.464                  ok           False                  False
+   CEG           85.00               40            0.30              0.60        281.40                53.86         0.574          pass              0.471             26.7                           0.211               15.88              2.279                  ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
-                    timestamp_et             slot              event_type                                                                                                                                                                                                                                                                   detail
-2026-12-24T10:15:04.908616-05:00 early_entry_1015      early_entry_shadow                                                                                                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-24T10:10:06.240791-05:00 early_entry_1010      early_entry_shadow                                                                                                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-24T10:05:06.054869-05:00 early_entry_1005      early_entry_shadow                                                                                                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-24T10:00:05.265034-05:00 early_entry_1000      early_entry_shadow                                                                                                                                                                                                    {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-23T15:10:05.658869-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                          {"reason": "already_processed"}
-2026-12-23T15:05:05.091543-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                          {"reason": "already_processed"}
-2026-12-23T15:00:05.647730-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                          {"reason": "already_processed"}
-2026-12-23T14:55:04.774136-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                          {"reason": "already_processed"}
-2026-12-23T14:50:06.561370-05:00       entry_1500           entry_skipped                                                                                                                                                                                                                   {"reason": "no_trade_after_option_and_timing_filters"}
-2026-12-23T14:50:06.561370-05:00       entry_1500 entry_candidate_skipped {"early_entry_score": 0.532, "option_liquidity_status": "low_open_interest,low_volume,wide_spread", "option_open_interest": 15.0, "option_spread_pct": 20.69, "option_volume": 10.0, "reason": "no_trade_low_option_liquidity", "ticker": "ABNB", "timing_score": 0.504}
+                    timestamp_et             slot         event_type                                                                detail
+2026-12-24T10:20:06.563878-05:00 early_entry_1020 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-24T10:15:04.908616-05:00 early_entry_1015 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-24T10:10:06.240791-05:00 early_entry_1010 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-24T10:05:06.054869-05:00 early_entry_1005 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-24T10:00:05.265034-05:00 early_entry_1000 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-23T15:10:05.658869-05:00       entry_1500       slot_skipped                                       {"reason": "already_processed"}
+2026-12-23T15:05:05.091543-05:00       entry_1500       slot_skipped                                       {"reason": "already_processed"}
+2026-12-23T15:00:05.647730-05:00       entry_1500       slot_skipped                                       {"reason": "already_processed"}
+2026-12-23T14:55:04.774136-05:00       entry_1500       slot_skipped                                       {"reason": "already_processed"}
+2026-12-23T14:50:06.561370-05:00       entry_1500      entry_skipped                {"reason": "no_trade_after_option_and_timing_filters"}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261224101504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261224102006)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261224101504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261224102006)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261224101504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261224102006)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261224101504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261224102006)
 
 </details>
