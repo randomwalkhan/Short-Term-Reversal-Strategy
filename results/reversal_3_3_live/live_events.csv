@@ -8568,3 +8568,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-24T15:00:06.149382-05:00,2026-12-24,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
 2026-12-24T15:05:04.968556-05:00,2026-12-24,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
 2026-12-24T15:10:06.987759-05:00,2026-12-24,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
+2026-12-24T15:50:06.744918-05:00,2026-12-24,manage_1600,exit,"{""asset_type"": ""option"", ""contract_symbol"": ""QCOM270219C00150000"", ""fill_price"": 21.975, ""pnl"": 2520.0, ""reason"": ""time_exit_at_4pm_scan"", ""return_pct"": 7.72, ""ticker"": ""QCOM""}"
