@@ -11900,3 +11900,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-24T10:03:37.686026-05:00,2026-12-24,early_entry_1000,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-24T10:09:43.672488-05:00,2026-12-24,early_entry_1005,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-24T10:15:47.902792-05:00,2026-12-24,early_entry_1015,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
+2026-12-24T10:21:52.996687-05:00,2026-12-24,early_entry_1020,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
