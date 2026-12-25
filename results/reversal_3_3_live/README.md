@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-25 10:00:05 EST`
+Latest checkpoint (ET): `2026-12-25 10:05:06 EST`
 Last processed slot: `manage_1000`
 
 ## Active Configuration
@@ -48,17 +48,17 @@ _None_
 ## Recent Events
 
 ```text
-                    timestamp_et        slot    event_type                                                                                                                                                                           detail
-2026-12-25T10:00:05.410848-05:00 manage_1000  slot_skipped                                                                                                                                                  {"reason": "already_processed"}
-2026-12-25T09:55:05.135298-05:00 manage_1000  slot_skipped                                                                                                                                                  {"reason": "already_processed"}
-2026-12-25T09:50:04.086426-05:00 manage_1000 market_closed                                                                                                                      {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
-2026-12-25T09:45:05.072295-05:00      manual market_closed                                                                                                                      {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
-2026-12-25T09:40:06.338049-05:00 manage_0930  slot_skipped                                                                                                                                                  {"reason": "already_processed"}
-2026-12-25T09:35:05.624818-05:00 manage_0930  slot_skipped                                                                                                                                                  {"reason": "already_processed"}
-2026-12-25T09:30:05.099038-05:00 manage_0930  slot_skipped                                                                                                                                                  {"reason": "already_processed"}
-2026-12-25T09:25:04.313123-05:00 manage_0930  slot_skipped                                                                                                                                                  {"reason": "already_processed"}
-2026-12-25T09:20:05.338617-05:00 manage_0930 market_closed                                                                                                                      {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
-2026-12-24T15:50:06.744918-05:00 manage_1600          exit {"asset_type": "option", "contract_symbol": "QCOM270219C00150000", "fill_price": 21.975, "pnl": 2520.0, "reason": "time_exit_at_4pm_scan", "return_pct": 7.72, "ticker": "QCOM"}
+                    timestamp_et        slot    event_type                                                      detail
+2026-12-25T10:05:06.263634-05:00 manage_1000  slot_skipped                             {"reason": "already_processed"}
+2026-12-25T10:00:05.410848-05:00 manage_1000  slot_skipped                             {"reason": "already_processed"}
+2026-12-25T09:55:05.135298-05:00 manage_1000  slot_skipped                             {"reason": "already_processed"}
+2026-12-25T09:50:04.086426-05:00 manage_1000 market_closed {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
+2026-12-25T09:45:05.072295-05:00      manual market_closed {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
+2026-12-25T09:40:06.338049-05:00 manage_0930  slot_skipped                             {"reason": "already_processed"}
+2026-12-25T09:35:05.624818-05:00 manage_0930  slot_skipped                             {"reason": "already_processed"}
+2026-12-25T09:30:05.099038-05:00 manage_0930  slot_skipped                             {"reason": "already_processed"}
+2026-12-25T09:25:04.313123-05:00 manage_0930  slot_skipped                             {"reason": "already_processed"}
+2026-12-25T09:20:05.338617-05:00 manage_0930 market_closed {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
 ```
 
 ## Equity Curves
@@ -68,27 +68,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261225100005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261225100506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261225100005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261225100506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261225100005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261225100506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261225100005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261225100506)
 
 </details>
