@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-25 09:25:04 EST`
+Latest checkpoint (ET): `2026-12-25 09:30:05 EST`
 Last processed slot: `manage_0930`
 
 ## Active Configuration
@@ -48,17 +48,17 @@ _None_
 ## Recent Events
 
 ```text
-                    timestamp_et        slot              event_type                                                                                                                                                                                                                                                    detail
-2026-12-25T09:25:04.313123-05:00 manage_0930            slot_skipped                                                                                                                                                                                                                           {"reason": "already_processed"}
-2026-12-25T09:20:05.338617-05:00 manage_0930           market_closed                                                                                                                                                                                               {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
-2026-12-24T15:50:06.744918-05:00 manage_1600                    exit                                                                          {"asset_type": "option", "contract_symbol": "QCOM270219C00150000", "fill_price": 21.975, "pnl": 2520.0, "reason": "time_exit_at_4pm_scan", "return_pct": 7.72, "ticker": "QCOM"}
-2026-12-24T15:10:06.987759-05:00  entry_1500            slot_skipped                                                                                                                                                                                                                           {"reason": "already_processed"}
-2026-12-24T15:05:04.968556-05:00  entry_1500            slot_skipped                                                                                                                                                                                                                           {"reason": "already_processed"}
-2026-12-24T15:00:06.149382-05:00  entry_1500            slot_skipped                                                                                                                                                                                                                           {"reason": "already_processed"}
-2026-12-24T14:55:03.944059-05:00  entry_1500            slot_skipped                                                                                                                                                                                                                           {"reason": "already_processed"}
-2026-12-24T14:50:05.066915-05:00  entry_1500           entry_skipped                                                                                                                                                                                                    {"reason": "no_trade_after_option_and_timing_filters"}
-2026-12-24T14:50:05.066915-05:00  entry_1500 entry_candidate_skipped                 {"early_entry_score": 0.454, "option_liquidity_status": "low_volume", "option_open_interest": 467.0, "option_spread_pct": 6.86, "option_volume": 13.0, "reason": "no_trade_low_option_liquidity", "ticker": "CEG", "timing_score": 0.552}
-2026-12-24T14:50:05.066915-05:00  entry_1500 entry_candidate_skipped {"early_entry_score": 0.544, "option_liquidity_status": "low_open_interest,low_volume", "option_open_interest": 1.0, "option_spread_pct": 11.27, "option_volume": 9.0, "reason": "no_trade_low_option_liquidity", "ticker": "ADI", "timing_score": 0.608}
+                    timestamp_et        slot              event_type                                                                                                                                                                                                                                    detail
+2026-12-25T09:30:05.099038-05:00 manage_0930            slot_skipped                                                                                                                                                                                                           {"reason": "already_processed"}
+2026-12-25T09:25:04.313123-05:00 manage_0930            slot_skipped                                                                                                                                                                                                           {"reason": "already_processed"}
+2026-12-25T09:20:05.338617-05:00 manage_0930           market_closed                                                                                                                                                                               {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
+2026-12-24T15:50:06.744918-05:00 manage_1600                    exit                                                          {"asset_type": "option", "contract_symbol": "QCOM270219C00150000", "fill_price": 21.975, "pnl": 2520.0, "reason": "time_exit_at_4pm_scan", "return_pct": 7.72, "ticker": "QCOM"}
+2026-12-24T15:10:06.987759-05:00  entry_1500            slot_skipped                                                                                                                                                                                                           {"reason": "already_processed"}
+2026-12-24T15:05:04.968556-05:00  entry_1500            slot_skipped                                                                                                                                                                                                           {"reason": "already_processed"}
+2026-12-24T15:00:06.149382-05:00  entry_1500            slot_skipped                                                                                                                                                                                                           {"reason": "already_processed"}
+2026-12-24T14:55:03.944059-05:00  entry_1500            slot_skipped                                                                                                                                                                                                           {"reason": "already_processed"}
+2026-12-24T14:50:05.066915-05:00  entry_1500           entry_skipped                                                                                                                                                                                    {"reason": "no_trade_after_option_and_timing_filters"}
+2026-12-24T14:50:05.066915-05:00  entry_1500 entry_candidate_skipped {"early_entry_score": 0.454, "option_liquidity_status": "low_volume", "option_open_interest": 467.0, "option_spread_pct": 6.86, "option_volume": 13.0, "reason": "no_trade_low_option_liquidity", "ticker": "CEG", "timing_score": 0.552}
 ```
 
 ## Equity Curves
@@ -68,27 +68,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261225092504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261225093005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261225092504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261225093005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261225092504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261225093005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261225092504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261225093005)
 
 </details>
