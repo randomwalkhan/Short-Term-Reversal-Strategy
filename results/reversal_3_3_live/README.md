@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-28 16:00:02 EST`
+Latest checkpoint (ET): `2026-12-28 16:05:04 EST`
 Last processed slot: `manage_1600`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `manage_1600`
 ## Portfolio Snapshot
 
 - Cash: `$35,128.90`
-- Equity: `$69,048.90`
+- Equity: `$69,688.90`
 - Realized PnL: `$59,168.90`
-- Unrealized PnL: `$-120.00`
+- Unrealized PnL: `$520.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  CRWD     option         option CRWD270219C00260000       2026-12-28                   0     16     34040.0                 33920.0        21.28           21.2      258.27        259.26          bid_ask_mid                       21.2                bid_ask_mid                    True          -120.0                  -0.35          80.0               40              0.53         55.74           54.21                  74.31                1499.0          146.0               0.04                      ok
+  CRWD     option         option CRWD270219C00260000       2026-12-28                   0     16     34040.0                 34560.0        21.28           21.6      258.27        259.88          bid_ask_mid                       21.6                bid_ask_mid                    True           520.0                   1.53          80.0               40              0.53         55.74           55.21                  74.31                1499.0          146.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-28)
@@ -46,21 +46,7 @@ _None_
 
 ## Current Screener Snapshot
 
-```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-   APP           93.94               33            1.27              4.51        503.72                61.43         0.563          pass              0.740             52.8                           0.530               11.30              1.714                  ok            True                  False
-  CPRT           94.74               38            0.53              0.13         34.09                45.82         0.559          pass              0.790             51.4                           0.412                6.06              0.576                  ok            True                  False
-  TMUS           86.36               22            0.95              1.15        172.40                30.67         0.538          pass              0.389             28.4                           0.369                8.20              1.158                  ok            True                  False
-  MSFT           85.71               35            0.63              2.07        465.74                38.24         0.533          pass              0.513             47.0                           0.307                5.40              0.977                  ok            True                  False
-  PYPL           93.55               31            0.62              0.25         57.06                26.37         0.504          pass              0.693             47.0                           0.442                2.39              0.541                  ok            True                  False
-  PCAR          100.00               14            0.04              0.03        107.52                29.92         0.683          pass              0.779             94.8                           0.637                2.18              0.407                  ok           False                  False
-  UPRO           72.41               29            0.58              0.51        126.60                63.71         0.644          pass              0.411             73.4                           0.613               14.92              2.133                  ok           False                  False
-   WDC           80.00               40            0.34              0.87        359.40                82.52         0.638          pass              0.538             91.4                           0.753               17.98              1.617                  ok           False                  False
-  CRWD           82.61               46            0.14              0.25        259.53                74.31         0.612          pass              0.615             94.8                           0.801               12.05              1.474                  ok           False                  False
-  PANW           82.93               41            0.17              0.59        500.70                65.08         0.609          pass              0.613             91.4                           0.664               13.71              1.666                  ok           False                  False
-  DRAM           66.67               33            1.09              0.31         40.24                80.87         0.598          pass              0.447             78.1                           0.712               -1.04              0.106                  ok           False                  False
-   PEP           95.00               20            0.43              0.43        141.75                22.05         0.580          pass              0.555             10.1                           0.165                5.49              0.413                  ok           False                  False
-```
+_None_
 
 ## Recent Events
 
@@ -85,27 +71,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228160002)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228160504)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228160002)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228160504)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228160002)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228160504)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228160002)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228160504)
 
 </details>
