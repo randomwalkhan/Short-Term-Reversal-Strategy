@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-28 12:45:05 EST`
-Last processed slot: `manual`
+Latest checkpoint (ET): `2026-12-28 12:50:04 EST`
+Last processed slot: `manage_1300`
 
 ## Active Configuration
 
@@ -45,18 +45,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  QCOM           84.62               26            1.60              1.85        164.07                61.61         0.578          pass              0.351             21.3                           0.370                4.22              0.929                  ok            True                  False
-   TXN           91.67               36            0.51              1.06        293.24                55.58         0.573          pass              0.756             71.5                           0.558                5.92              1.166                  ok            True                   True
-   APP           92.86               28            1.81              6.40        502.90                61.43         0.557          pass              0.617             33.0                           0.252               10.69              1.690                  ok            True                  False
-  SOXL           63.33               30            3.53              0.96         38.36               198.16         0.800          pass              0.388             58.4                           0.435               10.88              2.182                  ok           False                  False
-  PCAR          100.00               14            0.09              0.07        107.50                29.92         0.680          pass              0.755             86.9                           0.585                2.13              0.404                  ok           False                  False
-   STX           71.43               42            0.04              0.16        600.96                88.40         0.648          pass              0.562             99.1                           0.783               18.06              1.756                  ok           False                  False
-  MCHP           82.86               35            0.44              0.21         67.21                67.55         0.631          pass              0.532             75.4                           0.550               12.61              1.829                  ok           False                  False
-  AVGO           78.79               33            0.18              0.50        398.17                57.93         0.623          pass              0.483             89.3                           0.639               13.57              1.610                  ok           False                  False
-  FTNT           85.71               42            0.21              0.30        202.01                66.82         0.616          pass              0.670             85.3                           0.596               16.52              2.067                  ok           False                  False
-    ZS           79.49               39            0.82              1.66        288.71                75.75         0.614          pass              0.446             63.8                           0.586               11.27              1.446                  ok           False                  False
-  MPWR           69.70               33            1.29             13.01       1429.70                87.22         0.611          pass              0.386             57.1                           0.314                4.08              0.955                  ok           False                  False
-  UPRO           71.43               28            1.20              1.06        126.36                63.71         0.609          pass              0.315             44.6                           0.547               14.20              2.105                  ok           False                  False
+  PANW           81.08               37            0.63              2.22        500.00                65.08         0.602          pass              0.473             67.9                           0.442               13.18              1.645                  ok            True                  False
+  QCOM           84.00               25            1.68              1.94        164.03                61.61         0.578          pass              0.317             17.6                           0.340                4.14              0.925                  ok            True                  False
+   TXN           91.67               36            0.53              1.09        293.22                55.58         0.572          pass              0.753             70.6                           0.526                5.90              1.165                  ok            True                  False
+   APP           92.86               28            1.75              6.21        502.99                61.43         0.560          pass              0.624             35.0                           0.241               10.76              1.692                  ok            True                  False
+  CSCO           80.00               35            0.77              0.71        132.92                39.42         0.508          pass              0.282             21.5                           0.339               12.44              1.417                  ok            True                  False
+  SOXL           63.33               30            3.50              0.95         38.36               198.16         0.802          pass              0.390             58.7                           0.437               10.92              2.184                  ok           False                  False
+  PCAR          100.00               14            0.07              0.06        107.51                29.92         0.681          pass              0.763             89.5                           0.691                2.14              0.405                  ok           False                  False
+   STX           71.43               42            0.07              0.30        600.90                88.40         0.646          pass              0.559             98.3                           0.743               18.02              1.755                  ok           False                  False
+  MCHP           82.86               35            0.46              0.22         67.21                67.55         0.629          pass              0.528             74.2                           0.511               12.59              1.828                  ok           False                  False
+  AVGO           78.79               33            0.15              0.41        398.20                57.93         0.625          pass              0.489             91.1                           0.612               13.60              1.611                  ok           False                  False
+  FTNT           85.71               42            0.21              0.29        202.01                66.82         0.617          pass              0.671             85.7                           0.565               16.53              2.067                  ok           False                  False
+  MPWR           68.75               32            1.33             13.41       1429.52                87.22         0.614          pass              0.375             55.7                           0.308                4.03              0.953                  ok           False                  False
 ```
 
 ## Recent Events
@@ -82,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228124505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228125004)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228124505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228125004)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228124505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228125004)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228124505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228125004)
 
 </details>
