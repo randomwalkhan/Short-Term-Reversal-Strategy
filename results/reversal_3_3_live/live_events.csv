@@ -8632,3 +8632,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-25T14:20:05.352649-05:00,2026-12-25,manage_1430,market_closed,"{""holiday_name"": ""Christmas Day"", ""reason"": ""nyse_holiday""}"
 2026-12-25T14:25:04.271107-05:00,2026-12-25,manage_1430,slot_skipped,"{""reason"": ""already_processed""}"
 2026-12-28T09:20:04.352619-05:00,2026-12-28,data_refresh,data_refresh,"{'saved': 91, 'empty': 2}"
+2026-12-28T10:00:05.372928-05:00,2026-12-28,early_entry_1000,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"

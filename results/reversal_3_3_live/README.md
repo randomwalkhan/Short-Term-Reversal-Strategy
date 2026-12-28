@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-28 09:55:06 EST`
+Latest checkpoint (ET): `2026-12-28 10:00:05 EST`
 Last processed slot: `manage_1000`
 
 ## Active Configuration
@@ -44,35 +44,35 @@ _None_
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  NXPI           90.91               33            0.84              1.58        266.84                64.64         0.615          pass              0.577             23.6                           0.246                5.26              1.005                  ok            True                  False
-  QCOM           84.38               32            0.95              1.09        164.39                61.61         0.587          pass              0.453             43.5                           0.578                4.91              0.959                  ok            True                  False
-   TXN           91.18               34            0.69              1.43        293.08                55.58         0.573          pass              0.700             61.5                           0.489                5.73              1.158                  ok            True                  False
-  CPRT           94.44               36            0.57              0.14         34.08                45.82         0.569          pass              0.757             47.3                           0.292                6.01              0.574                  ok            True                  False
-   APP           93.10               29            1.66              5.88        503.13                61.43         0.561          pass              0.648             38.5                           0.305               10.86              1.697                  ok            True                  False
-  MSFT           83.33               30            0.85              2.78        465.44                38.24         0.545          pass              0.363             28.8                           0.218                5.17              0.967                  ok            True                  False
-  GOOG           80.95               21            1.66              3.36        287.76                39.47         0.528          pass              0.218             22.1                           0.260                7.40              1.130                  ok            True                  False
-  SOXL           62.50               32            3.37              0.91         38.38               198.16         0.798          pass              0.407             60.3                           0.865               11.07              2.190                  ok           False                  False
-  PCAR          100.00               14            0.10              0.08        107.50                29.92         0.680          pass              0.752             85.6                           0.605                2.12              0.404                  ok           False                  False
-  DXCM           88.37               43            0.14              0.08         81.59                70.16         0.657          pass              0.720             77.0                           0.650                4.98              0.605                  ok           False                  False
-   STX           71.43               42            0.13              0.54        600.80                88.40         0.647          pass              0.555             96.9                           0.987               17.96              1.752                  ok           False                  False
-  MPWR           70.59               34            0.94              9.44       1431.22                87.22         0.628          pass              0.429             68.8                           0.798                4.45              0.971                  ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score   timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
+  NXPI           91.67               36            0.62              1.16        267.02                64.64         0.612            pass              0.677             43.9                           0.508                5.50              1.015                  ok            True                  False
+  QCOM           84.38               32            0.90              1.04        164.41                61.61         0.590            pass              0.460             46.0                           0.601                4.96              0.961                  ok            True                  False
+   TXN           90.62               32            0.92              1.90        292.88                55.58         0.570            pass              0.634             48.9                           0.434                5.48              1.147                  ok            True                  False
+  CPRT           94.44               36            0.60              0.14         34.08                45.82         0.567            pass              0.749             44.6                           0.340                5.98              0.573                  ok            True                  False
+   APP           93.75               32            1.32              4.67        503.65                61.43         0.566            pass              0.723             51.2                           0.503               11.25              1.712                  ok            True                  False
+   ADI           94.29               35            0.83              2.09        358.42                57.11         0.562            pass              0.749             48.4                           0.529                5.23              0.994                  ok            True                  False
+  MSFT           85.29               34            0.69              2.26        465.66                38.24         0.535            pass              0.481             42.1                           0.279                5.34              0.974                  ok            True                  False
+  GOOG           80.95               21            1.68              3.40        287.74                39.47         0.526            pass              0.215             21.1                           0.297                7.38              1.129                  ok            True                  False
+  PYPL           93.75               32            0.59              0.24         57.07                26.37         0.500 below_threshold              0.711             49.3                           0.434                2.41              0.542                  ok            True                  False
+  SOXL           62.50               32            3.30              0.90         38.39               198.16         0.801            pass              0.410             61.1                           0.843               11.14              2.193                  ok           False                  False
+  PCAR          100.00               13            0.14              0.11        107.48                29.92         0.683            pass              0.729             80.4                           0.481                2.08              0.402                  ok           False                  False
+  DXCM           88.64               44            0.10              0.06         81.60                70.16         0.654            pass              0.748             84.0                           0.700                5.02              0.607                  ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
-                    timestamp_et         slot    event_type                                                      detail
-2026-12-28T09:20:04.352619-05:00 data_refresh  data_refresh                                   {'saved': 91, 'empty': 2}
-2026-12-25T14:25:04.271107-05:00  manage_1430  slot_skipped                             {"reason": "already_processed"}
-2026-12-25T14:20:05.352649-05:00  manage_1430 market_closed {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
-2026-12-25T14:15:06.426214-05:00       manual market_closed {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
-2026-12-25T14:10:05.847124-05:00  manage_1400  slot_skipped                             {"reason": "already_processed"}
-2026-12-25T14:05:06.293850-05:00  manage_1400  slot_skipped                             {"reason": "already_processed"}
-2026-12-25T14:00:04.417880-05:00  manage_1400  slot_skipped                             {"reason": "already_processed"}
-2026-12-25T13:55:06.168803-05:00  manage_1400  slot_skipped                             {"reason": "already_processed"}
-2026-12-25T13:50:05.591267-05:00  manage_1400 market_closed {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
-2026-12-25T13:45:05.217496-05:00       manual market_closed {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
+                    timestamp_et             slot         event_type                                                                detail
+2026-12-28T10:00:05.372928-05:00 early_entry_1000 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-28T09:20:04.352619-05:00     data_refresh       data_refresh                                             {'saved': 91, 'empty': 2}
+2026-12-25T14:25:04.271107-05:00      manage_1430       slot_skipped                                       {"reason": "already_processed"}
+2026-12-25T14:20:05.352649-05:00      manage_1430      market_closed           {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
+2026-12-25T14:15:06.426214-05:00           manual      market_closed           {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
+2026-12-25T14:10:05.847124-05:00      manage_1400       slot_skipped                                       {"reason": "already_processed"}
+2026-12-25T14:05:06.293850-05:00      manage_1400       slot_skipped                                       {"reason": "already_processed"}
+2026-12-25T14:00:04.417880-05:00      manage_1400       slot_skipped                                       {"reason": "already_processed"}
+2026-12-25T13:55:06.168803-05:00      manage_1400       slot_skipped                                       {"reason": "already_processed"}
+2026-12-25T13:50:05.591267-05:00      manage_1400      market_closed           {"holiday_name": "Christmas Day", "reason": "nyse_holiday"}
 ```
 
 ## Equity Curves
@@ -82,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228095506)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228100005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228095506)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228100005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228095506)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228100005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228095506)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228100005)
 
 </details>
