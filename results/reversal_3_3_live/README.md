@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-28 14:50:05 EST`
+Latest checkpoint (ET): `2026-12-28 14:55:05 EST`
 Last processed slot: `entry_1500`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `entry_1500`
 ## Portfolio Snapshot
 
 - Cash: `$35,128.90`
-- Equity: `$69,168.90`
+- Equity: `$69,088.90`
 - Realized PnL: `$59,168.90`
-- Unrealized PnL: `$0.00`
+- Unrealized PnL: `$-80.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode          instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  CRWD     option         option CRWD270219C00260000       2026-12-28                   0     16     34040.0                 34040.0        21.28          21.28      258.27        258.28          bid_ask_mid                      21.28                bid_ask_mid                    True             0.0                    0.0          80.0               40              0.53         55.74           55.74                  74.31                1499.0          146.0               0.04                      ok
+  CRWD     option         option CRWD270219C00260000       2026-12-28                   0     16     34040.0                 33960.0        21.28          21.22      258.27        257.87          bid_ask_mid                      21.22                bid_ask_mid                    True           -80.0                  -0.24          80.0               40              0.53         55.74           56.16                  74.31                1499.0          146.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-28)
@@ -48,24 +48,25 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-   WDC           80.00               40            0.52              1.30        359.21                82.52         0.628          pass              0.524             87.1                           0.756               17.78              1.609                  ok            True                  False
-  CRWD           80.00               40            0.53              0.96        259.23                74.31         0.620          pass              0.502             80.1                           0.665               11.61              1.457                  ok            True                  False
-  QCOM           84.38               32            0.95              1.09        164.39                61.61         0.584          pass              0.482             53.6                           0.645                4.91              0.959                  ok            True                  False
-   APP           93.10               29            1.59              5.62        503.24                61.43         0.566          pass              0.656             41.2                           0.319               10.94              1.700                  ok            True                  False
-  TMUS           87.50               24            0.67              0.81        172.54                30.67         0.549          pass              0.406             19.2                           0.250                8.51              1.171                  ok            True                  False
-  CSCO           80.00               35            0.61              0.57        132.99                39.42         0.519          pass              0.330             37.3                           0.331               12.62              1.424                  ok            True                  False
-  PYPL           93.55               31            0.63              0.25         57.06                26.37         0.503          pass              0.690             46.3                           0.376                2.38              0.540                  ok            True                  False
-  PCAR          100.00               14            0.07              0.05        107.51                29.92         0.681          pass              0.765             90.2                           0.693                2.15              0.405                  ok           False                  False
-  MPWR           74.36               39            0.25              2.51       1434.20                87.22         0.643          pass              0.533             91.7                           0.753                5.18              1.003                  ok           False                  False
-  UPRO           72.41               29            0.59              0.52        126.60                63.71         0.643          pass              0.409             72.7                           0.726               14.90              2.132                  ok           False                  False
-    ZS           81.40               43            0.22              0.45        289.23                75.75         0.631          pass              0.571             90.2                           0.675               11.94              1.473                  ok           False                  False
-  PANW           82.05               39            0.33              1.17        500.45                65.08         0.610          pass              0.558             83.1                           0.670               13.52              1.659                  ok           False                  False
+  QCOM           83.87               31            1.07              1.24        164.33                61.61         0.581          pass              0.444             47.5                           0.575                4.78              0.953                  ok            True                  False
+   APP           93.10               29            1.49              5.28        503.39                61.43         0.573          pass              0.668             44.8                           0.325               11.05              1.704                  ok            True                  False
+  TMUS           86.96               23            0.68              0.82        172.54                30.67         0.554          pass              0.381             17.8                           0.231                8.49              1.170                  ok            True                  False
+  CSCO           80.00               35            0.66              0.62        132.97                39.42         0.515          pass              0.315             32.3                           0.284               12.56              1.421                  ok            True                  False
+  PYPL           93.55               31            0.66              0.27         57.06                26.37         0.501          pass              0.681             43.3                           0.315                2.34              0.539                  ok            True                  False
+  SOXL           64.86               37            0.25              0.07         38.74               198.16         0.884          pass              0.560             97.0                           0.838               14.65              2.334                  ok           False                  False
+  PCAR          100.00               15            0.00              0.00        107.53                29.92         0.680          pass              0.800             99.5                           0.730                2.22              0.408                  ok           False                  False
+  MPWR           73.68               38            0.42              4.25       1433.45                87.22         0.638          pass              0.508             86.0                           0.690                4.99              0.995                  ok           False                  False
+  UPRO           72.41               29            0.70              0.62        126.56                63.71         0.636          pass              0.394             67.8                           0.670               14.78              2.128                  ok           False                  False
+    ZS           80.49               41            0.37              0.75        289.10                75.75         0.632          pass              0.527             83.7                           0.615               11.77              1.467                  ok           False                  False
+   WDC           79.49               39            0.72              1.81        359.00                82.52         0.621          pass              0.502             82.1                           0.700               17.54              1.600                  ok           False                  False
+  CRWD           78.95               38            0.67              1.22        259.12                74.31         0.621          pass              0.473             74.7                           0.603               11.45              1.450                  ok           False                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot              event_type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            detail
+2026-12-28T14:55:05.483211-05:00       entry_1500            slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   {"reason": "already_processed"}
 2026-12-28T14:50:05.511263-05:00       entry_1500                   entry                                                                                                                                                                                                                                                                                                                                                                                                                                                             {"allocated_cash": 34040.0, "asset_type": "option", "contract_symbol": "CRWD270219C00260000", "contracts": 16, "early_entry_score": 0.502, "entry_mode": "regular", "entry_option_price": 21.275, "execution_mode": "option", "matched_signals": 40, "option_liquidity_status": "ok", "option_open_interest": 1499.0, "option_spread_pct": 4.0, "option_volume": 146.0, "success_rate": 80.0, "ticker": "CRWD", "timing_score": 0.62}
 2026-12-28T14:50:05.511263-05:00       entry_1500 entry_candidate_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          {"early_entry_score": 0.524, "option_liquidity_status": "low_volume", "option_open_interest": 110.0, "option_spread_pct": 7.54, "option_volume": 3.0, "reason": "no_trade_low_option_liquidity", "ticker": "WDC", "timing_score": 0.628}
 2026-12-28T14:50:05.511263-05:00       entry_1500          timing_overlay                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      {"status": "cached", "threshold": 0.5, "trade_date_et": "2026-12-28", "training_samples": 6101, "window": 5}
@@ -75,7 +76,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-28T11:45:01.361799-05:00 early_entry_1145      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-28T11:40:05.915456-05:00 early_entry_1140      early_entry_shadow {"contract_symbol": "TXN270129C00280000", "current_drop_pct": 0.6, "early_entry_score": 0.729, "early_reclaim_pct": 66.6, "entry_ask": 24.2, "entry_bid": 21.5, "entry_mode": "early", "entry_option_price": 22.85, "hypothetical_budget": 34584.45, "hypothetical_contracts": 15, "matched_signals": 35, "option_liquidity_status": "ok", "option_open_interest": 282.0, "option_spread_pct": 11.82, "option_volume": 38.0, "reason": "shadow_mode_no_order", "recovery_stability_score": 0.59, "shadow_only": true, "success_rate": 91.43, "ticker": "TXN", "timing_score": 0.573, "top_candidates": [{"current_drop_pct": 0.6, "early_entry_score": 0.729, "early_reclaim_pct": 66.6, "matched_signals": 35, "recovery_stability_score": 0.59, "success_rate": 91.43, "ticker": "TXN", "timing_score": 0.573, "trend_health_status": "ok"}], "trend_health_status": "ok", "would_enter": true}
 2026-12-28T11:35:06.366656-05:00 early_entry_1135      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-28T11:30:03.403950-05:00 early_entry_1130      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228145005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228145505)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228145005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228145505)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228145005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228145505)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228145005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228145505)
 
 </details>
