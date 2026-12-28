@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-28 14:35:04 EST`
+Latest checkpoint (ET): `2026-12-28 14:40:04 EST`
 Last processed slot: `manage_1430`
 
 ## Active Configuration
@@ -45,18 +45,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-   WDC           80.00               40            0.65              1.64        359.07                82.52         0.619          pass              0.513             83.7                           0.761               17.61              1.603                  ok            True                  False
-  QCOM           84.38               32            0.95              1.09        164.39                61.61         0.584          pass              0.482             53.6                           0.695                4.91              0.959                  ok            True                  False
-   APP           93.10               29            1.46              5.16        503.44                61.43         0.575          pass              0.671             46.0                           0.354               11.09              1.706                  ok            True                  False
-  TMUS           86.96               23            0.68              0.82        172.54                30.67         0.555          pass              0.346              6.0                           0.255                8.50              1.170                  ok            True                  False
-  SOXL           64.86               37            0.14              0.04         38.75               198.16         0.888          pass              0.564             98.3                           0.941               14.78              2.339                  ok           False                  False
-  MPWR           74.36               39            0.26              2.57       1434.17                87.22         0.642          pass              0.532             91.5                           0.816                5.17              1.003                  ok           False                  False
-    ZS           81.40               43            0.06              0.12        289.37                75.75         0.641          pass              0.594             97.4                           0.734               12.12              1.481                  ok           False                  False
-  UPRO           73.33               30            0.54              0.48        126.62                63.71         0.641          pass              0.423             75.2                           0.747               14.96              2.135                  ok           False                  False
-  CRWD           81.40               43            0.37              0.67        259.35                74.31         0.614          pass              0.557             86.1                           0.676               11.79              1.464                  ok           False                  False
-  PANW           82.93               41            0.11              0.37        500.79                65.08         0.613          pass              0.623             94.6                           0.710               13.78              1.669                  ok           False                  False
-  DRAM           64.52               31            1.57              0.44         40.18                80.87         0.578          pass              0.403             68.4                           0.753               -1.52              0.083                  ok           False                  False
-  NVDA           67.50               40            0.59              0.58        141.58                69.41         0.566          pass              0.499             80.7                           0.803               10.56              1.598                  ok           False                  False
+  QCOM           84.38               32            0.87              1.01        164.43                61.61         0.589          pass              0.494             57.1                           0.732                4.99              0.962                  ok            True                  False
+   APP           93.10               29            1.46              5.17        503.43                61.43         0.575          pass              0.671             45.9                           0.345               11.09              1.706                  ok            True                  False
+  TMUS           87.50               24            0.67              0.80        172.55                30.67         0.550          pass              0.371              7.6                           0.180                8.51              1.171                  ok            True                  False
+  PCAR          100.00               15            0.00              0.00        107.53                29.92         0.680          pass              0.801            100.0                           0.766                2.22              0.409                  ok           False                  False
+  MPWR           74.36               39            0.20              1.99       1434.42                87.22         0.646          pass              0.538             93.4                           0.825                5.23              1.005                  ok           False                  False
+    ZS           81.82               44            0.03              0.07        289.39                75.75         0.638          pass              0.608             98.6                           0.750               12.15              1.482                  ok           False                  False
+  UPRO           74.19               31            0.52              0.46        126.62                63.71         0.637          pass              0.432             76.1                           0.776               14.99              2.136                  ok           False                  False
+   WDC           80.00               40            0.50              1.26        359.23                82.52         0.629          pass              0.526             87.6                           0.800               17.80              1.610                  ok           False                  False
+  CRWD           80.95               42            0.43              0.78        259.31                74.31         0.615          pass              0.539             83.9                           0.692               11.72              1.461                  ok           False                  False
+  PANW           82.50               40            0.25              0.89        500.57                65.08         0.609          pass              0.589             87.1                           0.712               13.61              1.662                  ok           False                  False
+  NVDA           67.50               40            0.46              0.45        141.64                69.41         0.574          pass              0.512             85.0                           0.818               10.70              1.604                  ok           False                  False
+  DRAM           66.67               33            1.47              0.42         40.19                80.87         0.574          pass              0.422             70.4                           0.774               -1.43              0.088                  ok           False                  False
 ```
 
 ## Recent Events
@@ -82,27 +82,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228143504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261228144004)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228143504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261228144004)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228143504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261228144004)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228143504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261228144004)
 
 </details>
