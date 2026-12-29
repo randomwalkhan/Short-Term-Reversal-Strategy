@@ -1,8 +1,39 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 74488.90035667422,
-  "positions": [],
+  "cash": 37308.900356674225,
+  "positions": [
+    {
+      "position_id": "TXN_20261229T145006",
+      "ticker": "TXN",
+      "asset_type": "option",
+      "execution_mode": "option",
+      "contract_symbol": "TXN270129C00290000",
+      "expiry": "2027-01-29",
+      "strike": 290.0,
+      "entry_timestamp": "2026-12-29T14:50:06.104824-05:00",
+      "entry_trade_date": "2026-12-29",
+      "entry_slot": "entry_1500",
+      "entry_spot": 291.0,
+      "entry_option_price": 16.9,
+      "entry_bid": 15.75,
+      "entry_ask": 18.05,
+      "entry_iv_pct": 51.178466735839834,
+      "contracts": 22,
+      "allocated_cash": 37179.99999999999,
+      "success_rate": 88.46,
+      "matched_signals": 26,
+      "current_drop_pct": 1.42,
+      "rolling_sigma_20d_pct": 53.74,
+      "planned_tp_day1": 19.434999999999995,
+      "planned_tp_day2": 19.434999999999995,
+      "planned_stop": 15.209999999999999,
+      "option_open_interest": 148.0,
+      "option_volume": 85.0,
+      "option_spread_pct": 0.13609467455621307,
+      "option_liquidity_status": "ok"
+    }
+  ],
   "processed_slots": {
     "2026-03-24": [
       "manage_1330",
@@ -5713,7 +5744,9 @@
     "2026-12-28": [
       "entry_1500"
     ],
-    "2026-12-29": []
+    "2026-12-29": [
+      "entry_1500"
+    ]
   },
   "start_date": "2026-03-24"
 }
