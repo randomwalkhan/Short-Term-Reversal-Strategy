@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-29 16:13:55 EST`
-Last slot: `share_ext_1610`
+Latest checkpoint (ET): `2026-12-29 16:18:59 EST`
+Last slot: `share_ext_1615`
 
 ## Alpaca Paper Account
 
@@ -15,8 +15,8 @@ Last slot: `share_ext_1610`
 
 ```text
 ticker         status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-  QCOM           open    regular QCOM270129C00165000          5                8.35                 7.775          bid_ask_mid                      7.775                    True          3887.5          -287.5              -6.886228                   1
-  MCHP exit_submitted    regular MCHP270219C00067500          8                6.00                 5.200          bid_ask_mid                      5.200                    True          4160.0          -640.0             -13.333333                   0
+  QCOM           open    regular QCOM270129C00165000          5                8.35                  7.70          bid_ask_mid                       7.70                    True          3850.0          -325.0              -7.784431                   1
+  MCHP exit_submitted    regular MCHP270219C00067500          8                6.00                  5.25          bid_ask_mid                       5.25                    True          4200.0          -600.0             -12.500000                   0
 ```
 
 ## Closed Trades
