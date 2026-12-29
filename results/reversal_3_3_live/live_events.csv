@@ -8674,3 +8674,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-29T14:50:06.104824-05:00,2026-12-29,entry_1500,entry,"{""allocated_cash"": 37180.0, ""asset_type"": ""option"", ""contract_symbol"": ""TXN270129C00290000"", ""contracts"": 22, ""early_entry_score"": 0.417, ""entry_mode"": ""regular"", ""entry_option_price"": 16.9, ""execution_mode"": ""option"", ""matched_signals"": 26, ""option_liquidity_status"": ""ok"", ""option_open_interest"": 148.0, ""option_spread_pct"": 13.61, ""option_volume"": 85.0, ""success_rate"": 88.46, ""ticker"": ""TXN"", ""timing_score"": 0.584}"
 2026-12-29T14:55:04.890912-05:00,2026-12-29,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
 2026-12-29T15:00:05.891322-05:00,2026-12-29,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
+2026-12-29T15:05:06.710195-05:00,2026-12-29,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
