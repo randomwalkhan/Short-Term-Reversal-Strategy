@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-29 16:05:05 EST`
+Latest checkpoint (ET): `2026-12-29 16:10:02 EST`
 Last processed slot: `manage_1600`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `manage_1600`
 ## Portfolio Snapshot
 
 - Cash: `$37,308.90`
-- Equity: `$74,928.90`
+- Equity: `$73,883.90`
 - Realized PnL: `$64,488.90`
-- Unrealized PnL: `$440.00`
+- Unrealized PnL: `$-605.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode         instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-   TXN     option         option TXN270129C00290000       2026-12-29                   0     22     37180.0                 37620.0         16.9           17.1       291.0        292.19          bid_ask_mid                       17.1                bid_ask_mid                    True           440.0                   1.18         88.46               26              1.42         51.18           49.43                  53.74                 148.0           85.0               0.14                      ok
+   TXN     option         option TXN270129C00290000       2026-12-29                   0     22     37180.0                 36575.0         16.9          16.62       291.0        292.01          bid_ask_mid                      16.62                bid_ask_mid                    True          -605.0                  -1.63         88.46               26              1.42         51.18           49.43                  53.74                 148.0           85.0               0.14                      ok
 ```
 
 ## Today's Closed Trades (2026-12-29)
@@ -74,27 +74,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261229160505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261229161002)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261229160505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261229161002)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261229160505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261229161002)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261229160505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261229161002)
 
 </details>
