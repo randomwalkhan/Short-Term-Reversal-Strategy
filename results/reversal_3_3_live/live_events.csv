@@ -8666,3 +8666,5 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-28T15:10:04.512654-05:00,2026-12-28,entry_1500,slot_skipped,"{""reason"": ""already_processed""}"
 2026-12-29T00:00:04.741565-05:00,2026-12-29,data_refresh,data_refresh,"{'saved': 91, 'empty': 2}"
 2026-12-29T11:17:11.536191-05:00,2026-12-29,early_entry_1115,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
+2026-12-29T11:33:45.619654-05:00,2026-12-29,manage_1130,exit,"{""asset_type"": ""option"", ""contract_symbol"": ""CRWD270219C00260000"", ""fill_price"": 24.6, ""pnl"": 5320.0, ""reason"": ""take_profit_day1_hit_at_scan"", ""return_pct"": 15.63, ""ticker"": ""CRWD""}"
+2026-12-29T11:33:45.619654-05:00,2026-12-29,early_entry_1130,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
