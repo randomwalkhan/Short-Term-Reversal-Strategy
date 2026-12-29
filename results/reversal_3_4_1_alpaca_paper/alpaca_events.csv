@@ -11945,3 +11945,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-28T14:55:17.099324-05:00,2026-12-28,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""wide_spread"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""WDC""}"
 2026-12-28T15:01:12.911029-05:00,2026-12-28,entry_1500,entry_order_submitted,"{""alpaca_order_id"": ""4aa2cdbd-d7b6-4d19-b090-ed1f3498b46f"", ""contract_symbol"": ""QCOM270129C00165000"", ""contracts"": 5, ""entry_mode"": ""regular"", ""limit_price"": ""8.35"", ""ticker"": ""QCOM""}"
 2026-12-28T15:07:12.746821-05:00,2026-12-28,entry_1500,entry_filled,"{""contract_symbol"": ""QCOM270129C00165000"", ""contracts"": 5, ""filled_price"": 8.35, ""ticker"": ""QCOM""}"
+2026-12-29T14:50:08.047630-05:00,2026-12-29,entry_1500,entry_skipped,"{""entry_mode"": ""regular"", ""option_liquidity_status"": ""low_open_interest,low_volume"", ""reason"": ""no_trade_low_option_liquidity"", ""ticker"": ""NXPI""}"
