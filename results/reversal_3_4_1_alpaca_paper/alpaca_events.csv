@@ -11955,3 +11955,5 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-30T10:14:37.882101-05:00,2026-12-30,early_entry_1010,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-30T10:20:43.433569-05:00,2026-12-30,early_entry_1020,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-30T10:26:45.871059-05:00,2026-12-30,early_entry_1025,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
+2026-12-30T10:53:59.637454-05:00,2026-12-30,manage_1100,exit_order_submitted,"{""alpaca_order_id"": ""49cf4b92-c2e4-4090-88aa-805b97d2db13"", ""contract_symbol"": ""QCOM270129C00165000"", ""limit_price"": ""6.60"", ""reason"": ""stop_loss_hit_at_scan"", ""ticker"": ""QCOM""}"
+2026-12-30T10:53:59.637454-05:00,2026-12-30,early_entry_1050,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
