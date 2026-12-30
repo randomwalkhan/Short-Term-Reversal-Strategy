@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-30 10:15:04 EST`
-Last processed slot: `early_entry_1015`
+Latest checkpoint (ET): `2026-12-30 10:20:06 EST`
+Last processed slot: `manage_1030`
 
 ## Active Configuration
 
@@ -37,7 +37,7 @@ Last processed slot: `early_entry_1015`
 
 ```text
 ticker asset_type execution_mode         instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-   TXN     option         option TXN270129C00290000       2026-12-29                   1     22     37180.0                 36575.0         16.9          16.62       291.0        290.98          bid_ask_mid                      16.62                bid_ask_mid                    True          -605.0                  -1.63         88.46               26              1.42         51.18           51.25                  53.74                 148.0           85.0               0.14                      ok
+   TXN     option         option TXN270129C00290000       2026-12-29                   1     22     37180.0                 36575.0         16.9          16.62       291.0        290.61          bid_ask_mid                      16.62                bid_ask_mid                    True          -605.0                  -1.63         88.46               26              1.42         51.18           51.53                  53.74                 148.0           85.0               0.14                      ok
 ```
 
 ## Today's Closed Trades (2026-12-30)
@@ -47,35 +47,35 @@ _None_
 ## Current Screener Snapshot
 
 ```text
-ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
-  MCHP           82.86               35            0.59              0.28         67.25                65.85         0.619          pass              0.365             20.2                           0.186               18.00              1.504                                 ok            True                  False
-   KHC           94.74               19            0.59              0.10         24.60                26.94         0.587          pass              0.594             27.5                           0.186                3.62              0.585                                 ok            True                  False
-   PEP           93.33               15            0.97              0.96        141.44                21.20         0.562          pass              0.480             11.6                           0.202                2.27              0.400                                 ok            True                  False
-   BKR           84.85               33            0.61              0.21         49.05                34.33         0.522          pass              0.413             25.9                           0.240               11.97              1.119                                 ok            True                  False
-  ORLY           93.94               33            0.59              0.38         90.68                25.93         0.504          pass              0.685             36.5                           0.318                5.21              0.633                                 ok            True                  False
-  SOXL           67.57               37            0.35              0.09         37.16               191.95         0.886          pass              0.502             78.0                           0.410               23.47              0.371                                 ok           False                  False
-  PCAR          100.00                7            0.74              0.56        107.67                28.01         0.664          pass              0.540             24.5                           0.265                5.28              0.713                                 ok           False                  False
-  DXCM           90.24               41            0.32              0.18         82.05                69.30         0.653          pass              0.715             58.7                           0.378                6.66              0.622                                 ok           False                  False
-  MPWR           71.05               38            0.49              4.87       1423.97                84.71         0.637          pass              0.324             24.6                           0.181               10.84              0.230                                 ok           False                  False
-    MU           68.42               38            0.13              0.67        712.06                81.49         0.625          pass              0.471             73.8                           0.405               -4.27             -1.154 downtrend_blocked_slope_and_streak           False                  False
-  CDNS           82.76               29            1.35              2.65        277.89                66.58         0.592          pass              0.386             42.2                           0.345               -8.94             -1.576            downtrend_blocked_slope           False                  False
-  CHTR          100.00               39            0.43              0.55        182.71                58.45         0.591          pass              0.776             41.0                           0.308                5.01              0.655                                 ok           False                  False
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score   timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day                trend_health_status  call_candidate  early_entry_candidate
+  MCHP           81.82               33            0.83              0.39         67.20                65.85         0.613            pass              0.273              3.4                           0.200               17.71              1.492                                 ok            True                  False
+   KHC           94.44               18            0.71              0.12         24.59                26.94         0.585            pass              0.534             12.5                           0.111                3.49              0.579                                 ok            True                  False
+   PEP           93.75               16            0.91              0.90        141.46                21.20         0.561            pass              0.513             16.8                           0.301                2.33              0.403                                 ok            True                  False
+   BKR           83.87               31            0.73              0.25         49.03                34.33         0.525            pass              0.331             11.7                           0.171               11.84              1.114                                 ok            True                  False
+  ORLY           93.94               33            0.56              0.36         90.69                25.93         0.507            pass              0.696             40.0                           0.403                5.24              0.635                                 ok            True                  False
+  META           83.33               30            1.05              5.32        719.79                37.43         0.500 below_threshold              0.354             27.4                           0.381                8.63              0.773                                 ok            True                  False
+  SOXL           67.57               37            0.91              0.24         37.10               191.95         0.870            pass              0.394             42.4                           0.250               22.77              0.345                                 ok           False                  False
+  PCAR          100.00                7            0.77              0.58        107.66                28.01         0.662            pass              0.531             21.7                           0.241                5.25              0.712                                 ok           False                  False
+  DXCM           90.24               41            0.39              0.22         82.03                69.30         0.648            pass              0.686             49.2                           0.346                6.58              0.619                                 ok           False                  False
+  MPWR           70.27               37            0.60              5.99       1423.49                84.71         0.635            pass              0.274             10.3                           0.182               10.71              0.225                                 ok           False                  False
+  MRVL           75.61               41            0.11              0.13        159.57                72.26         0.609            pass              0.448             62.5                           0.307                6.89             -0.138                                 ok           False                  False
+    MU           67.57               37            0.46              2.28        711.37                81.49         0.609            pass              0.343             34.1                           0.309               -4.58             -1.169 downtrend_blocked_slope_and_streak           False                  False
 ```
 
 ## Recent Events
 
 ```text
-                    timestamp_et             slot         event_type                                                                                                                                                                                                                                                                                                                                                                                                                              detail
-2026-12-30T10:15:04.992018-05:00 early_entry_1015 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T10:10:06.139132-05:00 early_entry_1010 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T10:05:06.142528-05:00 early_entry_1005 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T10:00:06.105676-05:00 early_entry_1000 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                               {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T00:00:05.969072-05:00     data_refresh       data_refresh                                                                                                                                                                                                                                                                                                                                                                                                           {'saved': 91, 'empty': 2}
-2026-12-29T15:10:04.894132-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
-2026-12-29T15:05:06.710195-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
-2026-12-29T15:00:05.891322-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
-2026-12-29T14:55:04.890912-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
-2026-12-29T14:50:06.104824-05:00       entry_1500              entry {"allocated_cash": 37180.0, "asset_type": "option", "contract_symbol": "TXN270129C00290000", "contracts": 22, "early_entry_score": 0.417, "entry_mode": "regular", "entry_option_price": 16.9, "execution_mode": "option", "matched_signals": 26, "option_liquidity_status": "ok", "option_open_interest": 148.0, "option_spread_pct": 13.61, "option_volume": 85.0, "success_rate": 88.46, "ticker": "TXN", "timing_score": 0.584}
+                    timestamp_et             slot         event_type                                                                detail
+2026-12-30T10:20:06.311666-05:00 early_entry_1020 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T10:15:04.992018-05:00 early_entry_1015 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T10:10:06.139132-05:00 early_entry_1010 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T10:05:06.142528-05:00 early_entry_1005 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T10:00:06.105676-05:00 early_entry_1000 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T00:00:05.969072-05:00     data_refresh       data_refresh                                             {'saved': 91, 'empty': 2}
+2026-12-29T15:10:04.894132-05:00       entry_1500       slot_skipped                                       {"reason": "already_processed"}
+2026-12-29T15:05:06.710195-05:00       entry_1500       slot_skipped                                       {"reason": "already_processed"}
+2026-12-29T15:00:05.891322-05:00       entry_1500       slot_skipped                                       {"reason": "already_processed"}
+2026-12-29T14:55:04.890912-05:00       entry_1500       slot_skipped                                       {"reason": "already_processed"}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261230101504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261230102006)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261230101504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261230102006)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261230101504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261230102006)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261230101504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261230102006)
 
 </details>
