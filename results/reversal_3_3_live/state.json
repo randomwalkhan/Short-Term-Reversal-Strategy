@@ -1,8 +1,39 @@
 {
   "version": "3.2",
   "initial_capital": 10000.0,
-  "cash": 70770.90035667422,
-  "positions": [],
+  "cash": 35520.90035667422,
+  "positions": [
+    {
+      "position_id": "CMCSA_20261230T145431",
+      "ticker": "CMCSA",
+      "asset_type": "option",
+      "execution_mode": "option",
+      "contract_symbol": "CMCSA270219C00027000",
+      "expiry": "2027-02-19",
+      "strike": 27.0,
+      "entry_timestamp": "2026-12-30T14:54:31.977543-05:00",
+      "entry_trade_date": "2026-12-30",
+      "entry_slot": "entry_1500",
+      "entry_spot": 27.34000015258789,
+      "entry_option_price": 1.41,
+      "entry_bid": 1.38,
+      "entry_ask": 1.44,
+      "entry_iv_pct": 30.9577216796875,
+      "contracts": 250,
+      "allocated_cash": 35250.0,
+      "success_rate": 94.12,
+      "matched_signals": 34,
+      "current_drop_pct": 0.62,
+      "rolling_sigma_20d_pct": 40.28,
+      "planned_tp_day1": 1.6214999999999997,
+      "planned_tp_day2": 1.6214999999999997,
+      "planned_stop": 1.269,
+      "option_open_interest": 630.0,
+      "option_volume": 257.0,
+      "option_spread_pct": 0.04255319148936174,
+      "option_liquidity_status": "ok"
+    }
+  ],
   "processed_slots": {
     "2026-03-24": [
       "manage_1330",
@@ -5716,7 +5747,9 @@
     "2026-12-29": [
       "entry_1500"
     ],
-    "2026-12-30": []
+    "2026-12-30": [
+      "entry_1500"
+    ]
   },
   "start_date": "2026-03-24"
 }
