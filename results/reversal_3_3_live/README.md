@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-30 09:25:06 EST`
+Latest checkpoint (ET): `2026-12-30 09:30:06 EST`
 Last processed slot: `manage_0930`
 
 ## Active Configuration
@@ -37,7 +37,7 @@ Last processed slot: `manage_0930`
 
 ```text
 ticker asset_type execution_mode         instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-   TXN     option         option TXN270129C00290000       2026-12-29                   1     22     37180.0                 38830.0         16.9          17.65       291.0        294.55     last_price_stale                        NaN                unavailable                   False          1650.0                   4.44         88.46               26              1.42         51.18             0.0                  53.74                 148.0           85.0               0.14                      ok
+   TXN     option         option TXN270129C00290000       2026-12-29                   1     22     37180.0                 38830.0         16.9          17.65       291.0        293.73     last_price_stale                        NaN                unavailable                   False          1650.0                   4.44         88.46               26              1.42         51.18             0.0                  53.74                 148.0           85.0               0.14                      ok
 ```
 
 ## Today's Closed Trades (2026-12-30)
@@ -46,7 +46,21 @@ _None_
 
 ## Current Screener Snapshot
 
-_None_
+```text
+ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day     trend_health_status  call_candidate  early_entry_candidate
+   TRI           84.00               25            0.78              0.56        101.93                33.58         0.549          pass              0.262              0.0                           0.350                1.63              0.322                      ok            True                  False
+  META           85.29               34            0.59              2.97        720.80                37.43         0.508          pass              0.477             41.8                           0.376                9.14              0.794                      ok            True                  False
+  PCAR          100.00               12            0.33              0.25        107.80                28.01         0.668          pass              0.480              0.0                           0.350                5.72              0.732                      ok           False                  False
+  CDNS           82.93               41            0.29              0.57        278.78                66.58         0.606          pass              0.469             43.4                           0.248               -7.96             -1.527 downtrend_blocked_slope           False                  False
+  COST           71.43               14            0.24              1.81       1056.06                18.13         0.594          pass              0.162             25.4                           0.194                4.19              0.460                      ok           False                  False
+  CHTR          100.00               39            0.50              0.64        182.68                58.45         0.592          pass              0.653              0.0                           0.350                4.94              0.652                      ok           False                  False
+   XEL           89.47               19            0.11              0.06         79.70                18.73         0.591          pass              0.372              0.0                           0.350                4.03              0.505                      ok           False                  False
+   KHC           96.00               25            0.32              0.05         24.62                26.94         0.571          pass              0.740             61.0                           0.479                3.90              0.597                      ok           False                  False
+   PEP           95.45               22            0.38              0.38        141.69                21.20         0.571          pass              0.537              0.0                           0.350                2.87              0.427                      ok           False                  False
+ CMCSA           95.12               41            0.09              0.02         27.50                40.28         0.551          pass              0.906             83.7                           0.551                6.57              0.837                      ok           False                  False
+   BKR           86.11               36            0.12              0.04         49.12                34.33         0.544          pass              0.391              0.0                           0.350               12.52              1.141                      ok           False                  False
+  VRSK           93.10               29            0.50              0.75        214.50                28.08         0.542          pass              0.530              0.0                           0.350                3.11              0.507                      ok           False                  False
+```
 
 ## Recent Events
 
@@ -71,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261230092506)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261230093006)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261230092506)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261230093006)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261230092506)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261230093006)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261230092506)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261230093006)
 
 </details>
