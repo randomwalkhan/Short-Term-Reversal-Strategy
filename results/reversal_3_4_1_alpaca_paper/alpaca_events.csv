@@ -11952,3 +11952,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-30T09:32:13.259953-05:00,2026-12-30,exit,exit_filled,"{""contract_symbol"": ""MCHP270219C00067500"", ""exit_price"": 5.3, ""pnl"": -560.0, ""reason"": ""stop_loss_hit_at_scan"", ""ticker"": ""MCHP""}"
 2026-12-30T10:02:34.924767-05:00,2026-12-30,early_entry_1000,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-30T10:08:37.260780-05:00,2026-12-30,early_entry_1005,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
+2026-12-30T10:14:37.882101-05:00,2026-12-30,early_entry_1010,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
