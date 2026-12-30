@@ -11959,3 +11959,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-30T10:53:59.637454-05:00,2026-12-30,early_entry_1050,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
 2026-12-30T11:07:36.555750-05:00,2026-12-30,exit,exit_filled,"{""contract_symbol"": ""QCOM270129C00165000"", ""exit_price"": 6.8, ""pnl"": -775.0, ""reason"": ""stop_loss_hit_at_scan"", ""ticker"": ""QCOM""}"
 2026-12-30T11:07:36.555750-05:00,2026-12-30,early_entry_1105,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
+2026-12-30T11:13:46.867563-05:00,2026-12-30,early_entry_1110,early_entry_shadow,"{""reason"": ""no_candidate"", ""shadow_only"": true, ""would_enter"": false}"
