@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-30 11:19:49 EST`
+Latest checkpoint (ET): `2026-12-30 11:26:22 EST`
 Last slot: `manage_1130`
 
 ## Alpaca Paper Account
@@ -45,6 +45,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot            event_type                                                                                                                                                                                  detail
+2026-12-30T11:26:22.086391-05:00 early_entry_1125    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-30T11:19:49.257075-05:00 early_entry_1115    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-30T11:13:46.867563-05:00 early_entry_1110    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-30T11:07:36.555750-05:00 early_entry_1105    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -64,5 +65,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2026-12-28T15:07:12.746821-05:00       entry_1500          entry_filled                                                                                      {"contract_symbol": "QCOM270129C00165000", "contracts": 5, "filled_price": 8.35, "ticker": "QCOM"}
 2026-12-28T15:01:12.911029-05:00       entry_1500 entry_order_submitted {"alpaca_order_id": "4aa2cdbd-d7b6-4d19-b090-ed1f3498b46f", "contract_symbol": "QCOM270129C00165000", "contracts": 5, "entry_mode": "regular", "limit_price": "8.35", "ticker": "QCOM"}
 2026-12-28T14:55:17.099324-05:00       entry_1500         entry_skipped                                                         {"entry_mode": "regular", "option_liquidity_status": "wide_spread", "reason": "no_trade_low_option_liquidity", "ticker": "WDC"}
-2026-12-28T14:49:18.319982-05:00       entry_1500         entry_skipped                                                         {"entry_mode": "regular", "option_liquidity_status": "wide_spread", "reason": "no_trade_low_option_liquidity", "ticker": "WDC"}
 ```
