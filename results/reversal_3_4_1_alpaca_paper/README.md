@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-30 11:50:28 EST`
+Latest checkpoint (ET): `2026-12-30 11:56:31 EST`
 Last slot: `manage_1200`
 
 ## Alpaca Paper Account
@@ -44,25 +44,25 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 ## Recent Events
 
 ```text
-                    timestamp_et             slot            event_type                                                                                                                                                                                  detail
-2026-12-30T11:50:28.750350-05:00 early_entry_1150    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T11:44:27.136378-05:00 early_entry_1140    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T11:38:22.757810-05:00 early_entry_1135    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T11:32:25.493552-05:00 early_entry_1130    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T11:26:22.086391-05:00 early_entry_1125    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T11:19:49.257075-05:00 early_entry_1115    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T11:13:46.867563-05:00 early_entry_1110    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T11:07:36.555750-05:00             exit           exit_filled                                                       {"contract_symbol": "QCOM270129C00165000", "exit_price": 6.8, "pnl": -775.0, "reason": "stop_loss_hit_at_scan", "ticker": "QCOM"}
-2026-12-30T11:07:36.555750-05:00 early_entry_1105    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T10:53:59.637454-05:00 early_entry_1050    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T10:53:59.637454-05:00      manage_1100  exit_order_submitted       {"alpaca_order_id": "49cf4b92-c2e4-4090-88aa-805b97d2db13", "contract_symbol": "QCOM270129C00165000", "limit_price": "6.60", "reason": "stop_loss_hit_at_scan", "ticker": "QCOM"}
-2026-12-30T10:26:45.871059-05:00 early_entry_1025    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T10:20:43.433569-05:00 early_entry_1020    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T10:14:37.882101-05:00 early_entry_1010    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T10:08:37.260780-05:00 early_entry_1005    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T10:02:34.924767-05:00 early_entry_1000    early_entry_shadow                                                                                                                   {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-30T09:32:13.259953-05:00             exit           exit_filled                                                       {"contract_symbol": "MCHP270219C00067500", "exit_price": 5.3, "pnl": -560.0, "reason": "stop_loss_hit_at_scan", "ticker": "MCHP"}
-2026-12-29T16:08:51.677172-05:00      manage_1600  exit_order_submitted       {"alpaca_order_id": "cfb308d3-39e4-4811-8c98-1ed98b2caa9d", "contract_symbol": "MCHP270219C00067500", "limit_price": "4.00", "reason": "stop_loss_hit_at_scan", "ticker": "MCHP"}
-2026-12-29T15:02:06.263154-05:00       entry_1500          entry_filled                                                                                       {"contract_symbol": "MCHP270219C00067500", "contracts": 8, "filled_price": 6.0, "ticker": "MCHP"}
-2026-12-29T14:56:05.340195-05:00       entry_1500 entry_order_submitted {"alpaca_order_id": "ec74ce96-250c-4ec6-9851-235562255627", "contract_symbol": "MCHP270219C00067500", "contracts": 8, "entry_mode": "regular", "limit_price": "6.00", "ticker": "MCHP"}
+                    timestamp_et             slot           event_type                                                                                                                                                                            detail
+2026-12-30T11:56:31.989299-05:00 early_entry_1155   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T11:50:28.750350-05:00 early_entry_1150   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T11:44:27.136378-05:00 early_entry_1140   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T11:38:22.757810-05:00 early_entry_1135   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T11:32:25.493552-05:00 early_entry_1130   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T11:26:22.086391-05:00 early_entry_1125   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T11:19:49.257075-05:00 early_entry_1115   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T11:13:46.867563-05:00 early_entry_1110   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T11:07:36.555750-05:00 early_entry_1105   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T11:07:36.555750-05:00             exit          exit_filled                                                 {"contract_symbol": "QCOM270129C00165000", "exit_price": 6.8, "pnl": -775.0, "reason": "stop_loss_hit_at_scan", "ticker": "QCOM"}
+2026-12-30T10:53:59.637454-05:00 early_entry_1050   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T10:53:59.637454-05:00      manage_1100 exit_order_submitted {"alpaca_order_id": "49cf4b92-c2e4-4090-88aa-805b97d2db13", "contract_symbol": "QCOM270129C00165000", "limit_price": "6.60", "reason": "stop_loss_hit_at_scan", "ticker": "QCOM"}
+2026-12-30T10:26:45.871059-05:00 early_entry_1025   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T10:20:43.433569-05:00 early_entry_1020   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T10:14:37.882101-05:00 early_entry_1010   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T10:08:37.260780-05:00 early_entry_1005   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T10:02:34.924767-05:00 early_entry_1000   early_entry_shadow                                                                                                             {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-30T09:32:13.259953-05:00             exit          exit_filled                                                 {"contract_symbol": "MCHP270219C00067500", "exit_price": 5.3, "pnl": -560.0, "reason": "stop_loss_hit_at_scan", "ticker": "MCHP"}
+2026-12-29T16:08:51.677172-05:00      manage_1600 exit_order_submitted {"alpaca_order_id": "cfb308d3-39e4-4811-8c98-1ed98b2caa9d", "contract_symbol": "MCHP270219C00067500", "limit_price": "4.00", "reason": "stop_loss_hit_at_scan", "ticker": "MCHP"}
+2026-12-29T15:02:06.263154-05:00       entry_1500         entry_filled                                                                                 {"contract_symbol": "MCHP270219C00067500", "contracts": 8, "filled_price": 6.0, "ticker": "MCHP"}
 ```
