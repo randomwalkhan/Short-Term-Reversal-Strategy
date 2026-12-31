@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-31 10:25:06 EST`
+Latest checkpoint (ET): `2026-12-31 10:30:05 EST`
 Last processed slot: `manage_1030`
 
 ## Active Configuration
@@ -28,16 +28,16 @@ Last processed slot: `manage_1030`
 ## Portfolio Snapshot
 
 - Cash: `$35,520.90`
-- Equity: `$70,520.90`
+- Equity: `$70,270.90`
 - Realized PnL: `$60,770.90`
-- Unrealized PnL: `$-250.00`
+- Unrealized PnL: `$-500.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode           instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
- CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 35000.0         1.41            1.4       27.34         27.16          bid_ask_mid                        1.4                bid_ask_mid                    True          -250.0                  -0.71         94.12               34              0.62         30.96           34.96                  40.28                 630.0          257.0               0.04                      ok
+ CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 34750.0         1.41           1.39       27.34         27.16          bid_ask_mid                       1.39                bid_ask_mid                    True          -500.0                  -1.42         94.12               34              0.62         30.96           34.42                  40.28                 630.0          257.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-31)
@@ -48,24 +48,25 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  DXCM           88.24               34            0.95              0.55         81.78                68.51         0.642          pass              0.516             23.9                           0.245                4.31              0.453                  ok            True                  False
-  MCHP           81.82               33            0.98              0.45         65.71                65.12         0.581          pass              0.330             23.2                           0.356               10.04              0.783                  ok            True                  False
-  NXPI           91.43               35            0.86              1.61        265.61                61.18         0.580          pass              0.632             34.3                           0.441                4.49              0.073                  ok            True                  False
-   APP           90.48               21            2.30              7.96        491.73                59.28         0.566          pass              0.459             16.7                           0.262                7.93              0.732                  ok            True                  False
-   TXN           91.18               34            0.91              1.82        286.30                52.57         0.541          pass              0.599             29.0                           0.326                4.10              0.044                  ok            True                  False
-  CHTR          100.00               26            2.13              2.67        178.05                58.31         0.536          pass              0.601             13.6                           0.175                1.76              0.341                  ok            True                  False
-  ORLY           88.24               17            1.23              0.77         89.45                25.25         0.534          pass              0.368             16.0                           0.249                3.20              0.493                  ok            True                  False
- CMCSA           93.94               33            0.79              0.15         27.31                40.10         0.533          pass              0.585              2.3                           0.109                6.12              0.714                  ok            True                  False
-  CTAS           96.00               25            0.58              0.93        228.55                22.72         0.532          pass              0.579              8.5                           0.169                4.61              0.417                  ok            True                  False
-   AEP           83.33               18            0.76              0.67        124.57                20.78         0.530          pass              0.206              3.5                           0.193                1.95              0.234                  ok            True                  False
-  PYPL          100.00               10            2.08              0.81         55.49                24.88         0.524          pass              0.452              0.0                           0.190                1.88              0.315                  ok            True                  False
-   ADI           95.00               40            0.64              1.58        353.88                52.68         0.522          pass              0.827             58.4                           0.510                3.85              0.002                  ok            True                  False
+  DXCM           89.74               39            0.66              0.38         81.85                68.51         0.634          pass              0.659             47.3                           0.338                4.62              0.467                  ok            True                  False
+  FTNT           85.00               40            0.61              0.92        214.42                66.74         0.588          pass              0.456             21.4                           0.126               22.61              1.924                  ok            True                  False
+  NXPI           91.43               35            0.79              1.47        265.67                61.18         0.585          pass              0.650             40.0                           0.416                4.57              0.077                  ok            True                  False
+  MCHP           81.82               33            0.91              0.42         65.72                65.12         0.585          pass              0.346             28.6                           0.320               10.12              0.786                  ok            True                  False
+   APP           92.31               26            1.71              5.91        492.61                59.28         0.575          pass              0.607             38.1                           0.472                8.59              0.759                  ok            True                  False
+  PANW           82.05               39            0.55              2.02        522.05                57.18         0.551          pass              0.303              0.0                           0.150               14.23              1.175                  ok            True                  False
+   TXN           91.18               34            0.81              1.63        286.38                52.57         0.548          pass              0.623             36.6                           0.311                4.21              0.049                  ok            True                  False
+  CHTR          100.00               26            2.07              2.60        178.09                58.31         0.540          pass              0.609             16.1                           0.176                1.82              0.344                  ok            True                  False
+ CMCSA           94.12               34            0.71              0.14         27.31                40.10         0.533          pass              0.624             11.4                           0.171                6.19              0.717                  ok            True                  False
+  ORLY           88.89               18            1.17              0.73         89.47                25.25         0.533          pass              0.403             19.8                           0.303                3.26              0.496                  ok            True                  False
+   AEP           83.33               18            0.74              0.65        124.58                20.78         0.532          pass              0.214              6.1                           0.143                1.97              0.235                  ok            True                  False
+  PYPL          100.00               10            2.05              0.80         55.50                24.88         0.525          pass              0.461              3.0                           0.168                1.91              0.316                  ok            True                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot              event_type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               detail
+2026-12-31T10:30:05.897354-05:00 early_entry_1030      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-31T10:25:06.436800-05:00 early_entry_1025      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-31T10:20:05.455002-05:00 early_entry_1020      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-31T10:15:06.168575-05:00 early_entry_1015      early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
@@ -75,7 +76,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-31T00:00:05.261493-05:00     data_refresh            data_refresh                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            {'saved': 91, 'empty': 2}
 2026-12-30T14:54:31.977543-05:00       entry_1500                   entry                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              {"allocated_cash": 35250.0, "asset_type": "option", "contract_symbol": "CMCSA270219C00027000", "contracts": 250, "early_entry_score": 0.737, "entry_mode": "regular", "entry_option_price": 1.41, "execution_mode": "option", "matched_signals": 34, "option_liquidity_status": "ok", "option_open_interest": 630.0, "option_spread_pct": 4.26, "option_volume": 257.0, "success_rate": 94.12, "ticker": "CMCSA", "timing_score": 0.55}
 2026-12-30T14:54:31.977543-05:00       entry_1500 entry_candidate_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           {"early_entry_score": 0.248, "option_liquidity_status": "low_open_interest,low_volume", "option_open_interest": 17.0, "option_spread_pct": 6.94, "option_volume": 2.0, "reason": "no_trade_low_option_liquidity", "ticker": "TTWO", "timing_score": 0.551}
-2026-12-30T14:54:31.977543-05:00       entry_1500 entry_candidate_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      {"early_entry_score": 0.376, "option_liquidity_status": "low_open_interest", "option_open_interest": 68.0, "option_spread_pct": 2.06, "option_volume": 24.0, "reason": "no_trade_low_option_liquidity", "ticker": "WDC", "timing_score": 0.582}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231102506)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231103005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231102506)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231103005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231102506)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231103005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231102506)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231103005)
 
 </details>
