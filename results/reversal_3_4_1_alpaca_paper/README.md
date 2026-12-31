@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-31 12:09:16 EST`
-Last slot: `manage_1200`
+Latest checkpoint (ET): `2026-12-31 12:19:21 EST`
+Last slot: `manage_1230`
 
 ## Alpaca Paper Account
 
