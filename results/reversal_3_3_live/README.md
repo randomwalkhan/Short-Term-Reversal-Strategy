@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-31 16:10:04 EST`
-Last processed slot: `manage_1600`
+Latest checkpoint (ET): `2026-12-31 16:15:06 EST`
+Last processed slot: `share_ext_1615`
 
 ## Active Configuration
 
@@ -28,17 +28,17 @@ Last processed slot: `manage_1600`
 ## Portfolio Snapshot
 
 - Cash: `$1,080.90`
-- Equity: `$71,340.90`
+- Equity: `$70,965.90`
 - Realized PnL: `$60,770.90`
-- Unrealized PnL: `$570.00`
+- Unrealized PnL: `$195.00`
 - Open positions: `2`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode           instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  DXCM     option         option  DXCM270219C00085000       2026-12-31                   0     82     34440.0                 35260.0         4.20            4.3       81.36         81.90          bid_ask_mid                        4.3                bid_ask_mid                    True           820.0                   2.38         88.89               36              0.79         47.99           46.83                  68.51                 328.0           31.0               0.05                      ok
- CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 35000.0         1.41            1.4       27.34         27.28          bid_ask_mid                        1.4                bid_ask_mid                    True          -250.0                  -0.71         94.12               34              0.62         30.96           32.57                  40.28                 630.0          257.0               0.04                      ok
+  DXCM     option         option  DXCM270219C00085000       2026-12-31                   0     82     34440.0                 35260.0         4.20           4.30       81.36         81.90          bid_ask_mid                       4.30                bid_ask_mid                    True           820.0                   2.38         88.89               36              0.79         47.99           46.83                  68.51                 328.0           31.0               0.05                      ok
+ CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 34625.0         1.41           1.38       27.34         27.28          bid_ask_mid                       1.38                bid_ask_mid                    True          -625.0                  -1.77         94.12               34              0.62         30.96           37.31                  40.28                 630.0          257.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-31)
@@ -72,27 +72,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231161004)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231161506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231161004)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231161506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231161004)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231161506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231161004)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231161506)
 
 </details>
