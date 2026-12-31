@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-31 12:25:04 EST`
+Latest checkpoint (ET): `2026-12-31 12:30:05 EST`
 Last processed slot: `manage_1230`
 
 ## Active Configuration
@@ -37,7 +37,7 @@ Last processed slot: `manage_1230`
 
 ```text
 ticker asset_type execution_mode           instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
- CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 33375.0         1.41           1.34       27.34         27.16          bid_ask_mid                       1.34                bid_ask_mid                    True         -1875.0                  -5.32         94.12               34              0.62         30.96           31.93                  40.28                 630.0          257.0               0.04                      ok
+ CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 33375.0         1.41           1.34       27.34         27.17          bid_ask_mid                       1.34                bid_ask_mid                    True         -1875.0                  -5.32         94.12               34              0.62         30.96           31.93                  40.28                 630.0          257.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-31)
@@ -48,18 +48,18 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  DXCM           88.57               35            0.90              0.52         81.79                68.51         0.639          pass              0.551             30.5                           0.464                4.37              0.455                  ok            True                  False
-  FTNT           82.14               28            1.53              2.30        213.84                66.74         0.590          pass              0.349             37.5                           0.533               21.48              1.882                  ok            True                  False
-   APP           93.10               29            1.41              4.88        493.05                59.28         0.577          pass              0.681             48.9                           0.645                8.92              0.773                  ok            True                  False
-  NXPI           85.71               21            2.13              3.96        264.60                61.18         0.575          pass              0.293              3.4                           0.123                3.16              0.015                  ok            True                  False
-  TTWO           86.67               30            0.88              1.27        205.23                49.69         0.556          pass              0.373              2.2                           0.168                1.18              0.041                  ok            True                  False
-  CHTR          100.00               35            1.04              1.31        178.64                58.31         0.548          pass              0.817             65.2                           0.669                2.89              0.392                  ok            True                   True
-   ADI           92.31               26            1.51              3.76        352.95                52.68         0.548          pass              0.514              8.2                           0.187                2.93             -0.039                  ok            True                  False
-  ORLY           81.82               11            1.64              1.03         89.34                25.25         0.537          pass              0.114              1.7                           0.190                2.76              0.474                  ok            True                  False
-   ADP           93.75               16            1.18              2.66        320.37                18.84         0.535          pass              0.479              6.4                           0.240                4.21              0.532                  ok            True                  False
-   TXN           88.89               27            1.62              3.26        285.68                52.57         0.534          pass              0.429              8.5                           0.303                3.36              0.012                  ok            True                  False
-   LIN           81.82               11            1.25              4.42        504.37                17.08         0.531          pass              0.113              1.6                           0.131                2.47              0.355                  ok            True                  False
- CMCSA           94.12               34            0.77              0.15         27.31                40.10         0.530          pass              0.693             34.4                           0.467                6.14              0.714                  ok            True                  False
+  DXCM           88.24               34            0.94              0.54         81.78                68.51         0.642          pass              0.527             27.7                           0.448                4.33              0.454                  ok            True                  False
+  FTNT           82.14               28            1.47              2.21        213.87                66.74         0.594          pass              0.357             40.0                           0.555               21.56              1.885                  ok            True                  False
+   APP           92.59               27            1.47              5.11        492.95                59.28         0.584          pass              0.647             46.5                           0.639                8.84              0.770                  ok            True                  False
+  NXPI           85.00               20            2.21              4.13        264.53                61.18         0.575          pass              0.257              0.0                           0.166                3.07              0.011                  ok            True                  False
+  CTAS          100.00               10            1.42              2.27        227.98                22.72         0.565          pass              0.490             11.2                           0.289                3.73              0.379                  ok            True                  False
+  CHTR          100.00               35            1.03              1.29        178.65                58.31         0.549          pass              0.818             65.5                           0.693                2.90              0.392                  ok            True                   True
+   ADI           92.00               25            1.62              4.01        352.84                52.68         0.547          pass              0.481              2.1                           0.096                2.83             -0.043                  ok            True                  False
+  TTWO           87.50               32            0.87              1.25        205.25                49.69         0.546          pass              0.416              4.8                           0.234                1.20              0.042                  ok            True                  False
+  ORLY           81.82               11            1.65              1.04         89.34                25.25         0.536          pass              0.113              1.3                           0.108                2.76              0.474                  ok            True                  False
+   ADP           93.75               16            1.19              2.67        320.37                18.84         0.535          pass              0.478              6.0                           0.234                4.20              0.532                  ok            True                  False
+   LIN           80.00               10            1.29              4.57        504.31                17.08         0.533          pass              0.053              0.0                           0.185                2.42              0.353                  ok            True                  False
+ CMCSA           94.12               34            0.75              0.14         27.31                40.10         0.531          pass              0.697             35.9                           0.584                6.15              0.715                  ok            True                  False
 ```
 
 ## Recent Events
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231122504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231123005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231122504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231123005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231122504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231123005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231122504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231123005)
 
 </details>
