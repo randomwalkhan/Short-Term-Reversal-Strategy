@@ -1,6 +1,6 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-31 15:05:05 EST`
+Latest checkpoint (ET): `2026-12-31 15:10:05 EST`
 Last processed slot: `entry_1500`
 
 ## Active Configuration
@@ -28,17 +28,17 @@ Last processed slot: `entry_1500`
 ## Portfolio Snapshot
 
 - Cash: `$1,080.90`
-- Equity: `$70,020.90`
+- Equity: `$69,770.90`
 - Realized PnL: `$60,770.90`
-- Unrealized PnL: `$-750.00`
+- Unrealized PnL: `$-1,000.00`
 - Open positions: `2`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode           instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  DXCM     option         option  DXCM270219C00085000       2026-12-31                   0     82     34440.0                 34440.0         4.20           4.20       81.36         81.43          bid_ask_mid                       4.20                bid_ask_mid                    True             0.0                   0.00         88.89               36              0.79         47.99           47.74                  68.51                 328.0           31.0               0.05                      ok
- CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 34500.0         1.41           1.38       27.34         27.18          bid_ask_mid                       1.38                bid_ask_mid                    True          -750.0                  -2.13         94.12               34              0.62         30.96           32.28                  40.28                 630.0          257.0               0.04                      ok
+  DXCM     option         option  DXCM270219C00085000       2026-12-31                   0     82     34440.0                 34440.0         4.20           4.20       81.36         81.46          bid_ask_mid                       4.20                bid_ask_mid                    True             0.0                   0.00         88.89               36              0.79         47.99           47.62                  68.51                 328.0           31.0               0.05                      ok
+ CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 34250.0         1.41           1.37       27.34         27.20          bid_ask_mid                       1.37                bid_ask_mid                    True         -1000.0                  -2.84         94.12               34              0.62         30.96           32.13                  40.28                 630.0          257.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-31)
@@ -49,24 +49,25 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  DXCM           88.89               36            0.73              0.42         81.83                68.51         0.646          pass              0.606             43.7                           0.517                4.55              0.463                  ok            True                  False
-  FTNT           85.00               40            0.72              1.08        214.36                66.74         0.569          pass              0.602             70.6                           0.778               22.48              1.920                  ok            True                  False
-  NXPI           83.33               18            2.59              4.83        264.23                61.18         0.560          pass              0.210              4.0                           0.204                2.67             -0.006                  ok            True                  False
-  TTWO           88.24               34            0.72              1.04        205.33                49.69         0.543          pass              0.590             52.1                           0.609                1.34              0.048                  ok            True                  False
-   ADI           92.00               25            1.66              4.12        352.79                52.68         0.543          pass              0.541             22.2                           0.464                2.78             -0.045                  ok            True                  False
-  ORLY           81.82               11            1.62              1.01         89.35                25.25         0.539          pass              0.154             15.0                           0.426                2.79              0.475                  ok            True                  False
- CMCSA           94.12               34            0.69              0.13         27.31                40.10         0.536          pass              0.715             41.5                           0.585                6.21              0.718                  ok            True                  False
-   ADP           88.89               18            0.93              2.09        320.62                18.84         0.535          pass              0.423             26.5                           0.363                4.47              0.544                  ok            True                  False
-  CHTR          100.00               29            1.94              2.44        178.16                58.31         0.528          pass              0.685             35.2                           0.288                1.96              0.350                  ok            True                  False
-  VRSK           92.59               27            0.64              0.97        213.89                27.85         0.527          pass              0.576             24.6                           0.391                2.93              0.489                  ok            True                  False
-   TXN           88.89               27            1.76              3.53        285.57                52.57         0.523          pass              0.468             21.6                           0.417                3.21              0.005                  ok            True                  False
-  GILD           92.86               28            0.64              0.74        164.27                26.85         0.519          pass              0.602             29.1                           0.440                5.35              0.746                  ok            True                  False
+  DXCM           89.47               38            0.67              0.39         81.84                68.51         0.638          pass              0.648             48.4                           0.578                4.61              0.466                  ok            True                  False
+  FTNT           85.00               40            0.70              1.05        214.37                66.74         0.570          pass              0.604             71.3                           0.781               22.50              1.920                  ok            True                  False
+  NXPI           84.21               19            2.49              4.64        264.31                61.18         0.561          pass              0.252              7.7                           0.253                2.77             -0.002                  ok            True                  False
+ CMCSA           94.12               34            0.60              0.12         27.32                40.10         0.543          pass              0.738             49.2                           0.614                6.31              0.722                  ok            True                  False
+   ADI           92.00               25            1.66              4.12        352.79                52.68         0.543          pass              0.541             22.1                           0.485                2.78             -0.045                  ok            True                  False
+   ADP           88.89               18            0.90              2.02        320.64                18.84         0.537          pass              0.430             28.7                           0.382                4.50              0.545                  ok            True                  False
+  TTWO           89.19               37            0.57              0.83        205.43                49.69         0.535          pass              0.665             62.1                           0.752                1.50              0.055                  ok            True                  False
+  ORLY           81.82               11            1.70              1.07         89.32                25.25         0.533          pass              0.140             10.6                           0.388                2.71              0.471                  ok            True                  False
+   LIN           80.00               10            1.32              4.67        504.27                17.08         0.532          pass              0.094             13.7                           0.324                2.40              0.352                  ok            True                  False
+   TXN           88.89               27            1.69              3.39        285.63                52.57         0.528          pass              0.477             24.8                           0.474                3.28              0.009                  ok            True                  False
+  CHTR          100.00               32            1.68              2.11        178.30                58.31         0.525          pass              0.731             43.9                           0.373                2.23              0.362                  ok            True                  False
+  GILD           93.10               29            0.60              0.69        164.29                26.85         0.515          pass              0.627             33.1                           0.499                5.39              0.748                  ok            True                  False
 ```
 
 ## Recent Events
 
 ```text
                     timestamp_et             slot         event_type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               detail
+2026-12-31T15:10:05.917920-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      {"reason": "already_processed"}
 2026-12-31T15:05:05.424626-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      {"reason": "already_processed"}
 2026-12-31T15:00:05.321291-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      {"reason": "already_processed"}
 2026-12-31T14:55:04.321715-05:00       entry_1500       slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      {"reason": "already_processed"}
@@ -76,7 +77,6 @@ ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  targe
 2026-12-31T11:55:06.476569-05:00 early_entry_1155 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-31T11:50:06.738700-05:00 early_entry_1150 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 2026-12-31T11:45:06.142611-05:00 early_entry_1145 early_entry_shadow {"contract_symbol": "CHTR270219C00175000", "current_drop_pct": 1.14, "early_entry_score": 0.807, "early_reclaim_pct": 62.0, "entry_ask": 18.2, "entry_bid": 15.6, "entry_mode": "early", "entry_option_price": 16.9, "hypothetical_budget": 17760.45, "hypothetical_contracts": 10, "matched_signals": 35, "option_liquidity_status": "low_open_interest,low_volume,wide_spread", "option_open_interest": 56.0, "option_spread_pct": 15.38, "option_volume": 1.0, "reason": "shadow_option_failed_liquidity", "recovery_stability_score": 0.71, "shadow_only": true, "success_rate": 100.0, "ticker": "CHTR", "timing_score": 0.542, "top_candidates": [{"current_drop_pct": 1.14, "early_entry_score": 0.807, "early_reclaim_pct": 62.0, "matched_signals": 35, "recovery_stability_score": 0.71, "success_rate": 100.0, "ticker": "CHTR", "timing_score": 0.542, "trend_health_status": "ok"}], "trend_health_status": "ok", "would_enter": false}
-2026-12-31T11:40:05.485100-05:00 early_entry_1140 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -86,27 +86,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231150505)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231151005)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231150505)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231151005)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231150505)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231151005)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231150505)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231151005)
 
 </details>
