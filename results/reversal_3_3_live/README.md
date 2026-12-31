@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2026-12-31 11:40:05 EST`
-Last processed slot: `manage_1130`
+Latest checkpoint (ET): `2026-12-31 11:45:06 EST`
+Last processed slot: `early_entry_1145`
 
 ## Active Configuration
 
@@ -28,16 +28,16 @@ Last processed slot: `manage_1130`
 ## Portfolio Snapshot
 
 - Cash: `$35,520.90`
-- Equity: `$68,395.90`
+- Equity: `$68,145.90`
 - Realized PnL: `$60,770.90`
-- Unrealized PnL: `$-2,375.00`
+- Unrealized PnL: `$-2,625.00`
 - Open positions: `1`
 
 ## Open Positions
 
 ```text
 ticker asset_type execution_mode           instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
- CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 32875.0         1.41           1.32       27.34         27.14          bid_ask_mid                       1.32                bid_ask_mid                    True         -2375.0                  -6.74         94.12               34              0.62         30.96           32.03                  40.28                 630.0          257.0               0.04                      ok
+ CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 32625.0         1.41           1.31       27.34         27.16          bid_ask_mid                       1.31                bid_ask_mid                    True         -2625.0                  -7.45         94.12               34              0.62         30.96           31.15                  40.28                 630.0          257.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2026-12-31)
@@ -48,34 +48,34 @@ _None_
 
 ```text
 ticker  success_rate_%  matched_signals  current_drop_%  target_rebound_$  target_price  rolling_sigma_20d_%  timing_score timing_status  early_entry_score  early_reclaim_%  early_recovery_stability_score  trend_return_10d_%  trend_slope_%/day trend_health_status  call_candidate  early_entry_candidate
-  DXCM           87.10               31            1.06              0.61         81.75                68.51         0.651          pass              0.449             18.3                           0.320                4.20              0.448                  ok            True                  False
-  NXPI           87.50               24            1.72              3.21        264.92                61.18         0.585          pass              0.353              0.2                           0.014                3.58              0.034                  ok            True                  False
-   APP           91.67               24            2.02              7.01        492.14                59.28         0.566          pass              0.541             26.6                           0.222                8.24              0.744                  ok            True                  False
-  TTWO           88.57               35            0.67              0.96        205.37                49.69         0.542          pass              0.505             18.5                           0.238                1.40              0.051                  ok            True                  False
-  CHTR          100.00               33            1.40              1.75        178.45                58.31         0.538          pass              0.767             53.4                           0.683                2.52              0.375                  ok            True                  False
-   ADI           93.10               29            1.41              3.51        353.06                52.68         0.537          pass              0.553              7.8                           0.084                3.04             -0.034                  ok            True                  False
-  ORLY           85.71               14            1.41              0.89         89.40                25.25         0.537          pass              0.242              3.1                           0.183                3.00              0.484                  ok            True                  False
-  QCOM           80.65               31            1.37              1.54        159.72                54.90         0.535          pass              0.240              9.8                           0.154                0.62             -0.227                  ok            True                  False
- CMCSA           93.75               32            0.88              0.17         27.30                40.10         0.534          pass              0.642             25.0                           0.470                6.02              0.709                  ok            True                  False
-   AEP           82.35               17            0.84              0.74        124.54                20.78         0.531          pass              0.213             16.7                           0.401                1.88              0.231                  ok            True                  False
-   LIN           85.71               14            1.04              3.68        504.69                17.08         0.530          pass              0.233              0.2                           0.035                2.68              0.365                  ok            True                  False
-   TXN           88.89               27            1.69              3.39        285.63                52.57         0.529          pass              0.406              0.9                           0.050                3.29              0.009                  ok            True                  False
+  DXCM           87.10               31            1.09              0.62         81.74                68.51         0.649          pass              0.443             16.4                           0.330                4.17              0.447                  ok            True                  False
+  NXPI           86.36               22            1.94              3.61        264.75                61.18         0.582          pass              0.321              4.3                           0.164                3.36              0.024                  ok            True                  False
+   APP           91.67               24            1.89              6.54        492.34                59.28         0.575          pass              0.556             31.5                           0.393                8.38              0.750                  ok            True                  False
+   ADI           92.31               26            1.50              3.72        352.96                52.68         0.549          pass              0.498              2.7                           0.062                2.95             -0.038                  ok            True                  False
+  CHTR          100.00               35            1.14              1.43        178.59                58.31         0.542          pass              0.807             62.0                           0.710                2.79              0.387                  ok            True                   True
+  ORLY           85.71               14            1.35              0.85         89.42                25.25         0.542          pass              0.256              7.6                           0.229                3.07              0.487                  ok            True                  False
+  TTWO           88.57               35            0.68              0.97        205.36                49.69         0.541          pass              0.501             17.3                           0.201                1.39              0.051                  ok            True                  False
+  VRSK           92.59               27            0.56              0.84        213.94                27.85         0.534          pass              0.605             34.1                           0.271                3.01              0.493                  ok            True                  False
+   ADP           94.12               17            1.14              2.56        320.41                18.84         0.533          pass              0.482              1.9                           0.197                4.25              0.534                  ok            True                  False
+  QCOM           80.65               31            1.39              1.56        159.71                54.90         0.533          pass              0.236              8.6                           0.145                0.60             -0.228                  ok            True                  False
+   AEP           82.35               17            0.81              0.71        124.56                20.78         0.533          pass              0.222             19.8                           0.462                1.91              0.232                  ok            True                  False
+   TXN           88.89               27            1.65              3.31        285.66                52.57         0.532          pass              0.422              6.2                           0.154                3.33              0.010                  ok            True                  False
 ```
 
 ## Recent Events
 
 ```text
-                    timestamp_et             slot         event_type                                                                detail
-2026-12-31T11:40:05.485100-05:00 early_entry_1140 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-31T11:35:06.486427-05:00 early_entry_1135 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-31T11:30:04.408906-05:00 early_entry_1130 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-31T11:25:05.877798-05:00 early_entry_1125 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-31T11:20:02.215951-05:00 early_entry_1120 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-31T11:15:05.482387-05:00 early_entry_1115 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-31T11:10:05.449814-05:00 early_entry_1110 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-31T11:05:05.927085-05:00 early_entry_1105 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-31T11:00:04.344702-05:00 early_entry_1100 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
-2026-12-31T10:55:06.376884-05:00 early_entry_1055 early_entry_shadow {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+                    timestamp_et             slot         event_type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               detail
+2026-12-31T11:45:06.142611-05:00 early_entry_1145 early_entry_shadow {"contract_symbol": "CHTR270219C00175000", "current_drop_pct": 1.14, "early_entry_score": 0.807, "early_reclaim_pct": 62.0, "entry_ask": 18.2, "entry_bid": 15.6, "entry_mode": "early", "entry_option_price": 16.9, "hypothetical_budget": 17760.45, "hypothetical_contracts": 10, "matched_signals": 35, "option_liquidity_status": "low_open_interest,low_volume,wide_spread", "option_open_interest": 56.0, "option_spread_pct": 15.38, "option_volume": 1.0, "reason": "shadow_option_failed_liquidity", "recovery_stability_score": 0.71, "shadow_only": true, "success_rate": 100.0, "ticker": "CHTR", "timing_score": 0.542, "top_candidates": [{"current_drop_pct": 1.14, "early_entry_score": 0.807, "early_reclaim_pct": 62.0, "matched_signals": 35, "recovery_stability_score": 0.71, "success_rate": 100.0, "ticker": "CHTR", "timing_score": 0.542, "trend_health_status": "ok"}], "trend_health_status": "ok", "would_enter": false}
+2026-12-31T11:40:05.485100-05:00 early_entry_1140 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-31T11:35:06.486427-05:00 early_entry_1135 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-31T11:30:04.408906-05:00 early_entry_1130 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-31T11:25:05.877798-05:00 early_entry_1125 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-31T11:20:02.215951-05:00 early_entry_1120 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-31T11:15:05.482387-05:00 early_entry_1115 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-31T11:10:05.449814-05:00 early_entry_1110 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-31T11:05:05.927085-05:00 early_entry_1105 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
+2026-12-31T11:00:04.344702-05:00 early_entry_1100 early_entry_shadow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                {"reason": "no_candidate", "shadow_only": true, "would_enter": false}
 ```
 
 ## Equity Curves
@@ -85,27 +85,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231114005)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20261231114506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231114005)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20261231114506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231114005)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20261231114506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231114005)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20261231114506)
 
 </details>
