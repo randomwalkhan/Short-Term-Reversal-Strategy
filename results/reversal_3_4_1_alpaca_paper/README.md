@@ -1,6 +1,6 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2026-12-31 15:57:46 EST`
+Latest checkpoint (ET): `2026-12-31 16:02:49 EST`
 Last slot: `manage_1600`
 
 ## Alpaca Paper Account
@@ -15,7 +15,7 @@ Last slot: `manage_1600`
 
 ```text
 ticker status entry_mode     contract_symbol  contracts  entry_option_price  current_option_price current_price_source  current_exit_signal_price  current_quote_reliable  position_value  unrealized_pnl  unrealized_return_pct  business_days_held
-  DXCM   open    regular DXCM270219C00085000         11                 4.3                  4.25          bid_ask_mid                       4.25                    True          4675.0           -55.0              -1.162791                   0
+  DXCM   open    regular DXCM270219C00085000         11                 4.3                   4.3          bid_ask_mid                        4.3                    True          4730.0    9.094947e-13           1.922822e-14                   0
 ```
 
 ## Closed Trades
