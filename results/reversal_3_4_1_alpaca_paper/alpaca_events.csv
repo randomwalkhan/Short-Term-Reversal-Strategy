@@ -11990,3 +11990,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2026-12-31T14:50:52.164408-05:00,2026-12-31,entry_1500,entry_order_submitted,"{""alpaca_order_id"": ""8ecbb87e-18b4-4be5-a555-1bc2e3b96268"", ""contract_symbol"": ""DXCM270219C00085000"", ""contracts"": 11, ""entry_mode"": ""regular"", ""limit_price"": ""4.30"", ""ticker"": ""DXCM""}"
 2026-12-31T14:56:50.838709-05:00,2026-12-31,entry_1500,entry_filled,"{""contract_symbol"": ""DXCM270219C00085000"", ""contracts"": 11, ""filled_price"": 4.3, ""ticker"": ""DXCM""}"
 2027-01-01T00:03:11.926732-05:00,2027-01-01,share_ext_0000,market_closed,"{""holiday_name"": ""New Year's Day"", ""reason"": ""nyse_holiday""}"
+2027-01-01T00:08:15.328841-05:00,2027-01-01,share_ext_0005,market_closed,"{""holiday_name"": ""New Year's Day"", ""reason"": ""nyse_holiday""}"
