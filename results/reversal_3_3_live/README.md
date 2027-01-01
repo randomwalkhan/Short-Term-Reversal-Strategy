@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2027-01-01 00:20:04 EST`
-Last processed slot: `share_ext_0020`
+Latest checkpoint (ET): `2027-01-01 00:25:03 EST`
+Last processed slot: `share_ext_0025`
 
 ## Active Configuration
 
@@ -52,17 +52,17 @@ _None_
 ## Recent Events
 
 ```text
-                    timestamp_et           slot    event_type                                                                                                                                                                                                                                                                                                                                                                                                                              detail
-2027-01-01T00:20:04.640718-05:00 share_ext_0020 market_closed                                                                                                                                                                                                                                                                                                                                                                        {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T00:15:06.202421-05:00 share_ext_0015 market_closed                                                                                                                                                                                                                                                                                                                                                                        {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T00:10:05.626738-05:00 share_ext_0010 market_closed                                                                                                                                                                                                                                                                                                                                                                        {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T00:05:05.620070-05:00 share_ext_0005 market_closed                                                                                                                                                                                                                                                                                                                                                                        {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T00:00:05.564588-05:00 share_ext_0000 market_closed                                                                                                                                                                                                                                                                                                                                                                        {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2026-12-31T15:10:05.917920-05:00     entry_1500  slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
-2026-12-31T15:05:05.424626-05:00     entry_1500  slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
-2026-12-31T15:00:05.321291-05:00     entry_1500  slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
-2026-12-31T14:55:04.321715-05:00     entry_1500  slot_skipped                                                                                                                                                                                                                                                                                                                                                                                                     {"reason": "already_processed"}
-2026-12-31T14:50:05.431626-05:00     entry_1500         entry {"allocated_cash": 34440.0, "asset_type": "option", "contract_symbol": "DXCM270219C00085000", "contracts": 82, "early_entry_score": 0.591, "entry_mode": "regular", "entry_option_price": 4.2, "execution_mode": "option", "matched_signals": 36, "option_liquidity_status": "ok", "option_open_interest": 328.0, "option_spread_pct": 4.76, "option_volume": 31.0, "success_rate": 88.89, "ticker": "DXCM", "timing_score": 0.641}
+                    timestamp_et           slot    event_type                                                       detail
+2027-01-01T00:25:03.014857-05:00 share_ext_0025 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T00:20:04.640718-05:00 share_ext_0020 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T00:15:06.202421-05:00 share_ext_0015 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T00:10:05.626738-05:00 share_ext_0010 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T00:05:05.620070-05:00 share_ext_0005 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T00:00:05.564588-05:00 share_ext_0000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2026-12-31T15:10:05.917920-05:00     entry_1500  slot_skipped                              {"reason": "already_processed"}
+2026-12-31T15:05:05.424626-05:00     entry_1500  slot_skipped                              {"reason": "already_processed"}
+2026-12-31T15:00:05.321291-05:00     entry_1500  slot_skipped                              {"reason": "already_processed"}
+2026-12-31T14:55:04.321715-05:00     entry_1500  slot_skipped                              {"reason": "already_processed"}
 ```
 
 ## Equity Curves
@@ -72,27 +72,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20270101002004)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20270101002503)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20270101002004)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20270101002503)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20270101002004)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20270101002503)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20270101002004)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20270101002503)
 
 </details>
