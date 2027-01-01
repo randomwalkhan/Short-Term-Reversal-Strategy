@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2027-01-01 10:12:18 EST`
-Last slot: `early_entry_1010`
+Latest checkpoint (ET): `2027-01-01 10:17:22 EST`
+Last slot: `early_entry_1015`
 
 ## Alpaca Paper Account
 
@@ -48,6 +48,7 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 
 ```text
                     timestamp_et             slot    event_type                                                       detail
+2027-01-01T10:17:22.385999-05:00 early_entry_1015 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T10:12:18.438325-05:00 early_entry_1010 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T10:07:15.101122-05:00      manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T10:02:11.711610-05:00      manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
@@ -67,5 +68,4 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 2027-01-01T08:36:14.669844-05:00   share_ext_0835 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T08:31:11.433890-05:00   share_ext_0830 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T08:26:08.157815-05:00   share_ext_0825 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T08:21:04.567257-05:00   share_ext_0820 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 ```
