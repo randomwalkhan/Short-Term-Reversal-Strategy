@@ -3,7 +3,7 @@
 <!-- reversal-3.3-live:start -->
 ## Reversal 3.5 Live Paper Test
 
-- Latest checkpoint (ET): `2027-01-01 13:20:03 EST`
+- Latest checkpoint (ET): `2027-01-01 13:25:06 EST`
 - Equity: `$68,360.90` | Realized: `$60,770.90` | Unrealized: `$-2,410.00` | Open positions: `2`
 - Today closed trades: `0`
 - Current slot: `manage_1330`
@@ -21,28 +21,28 @@ ticker asset_type execution_mode           instrument  units  cash_spent  curren
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](assets/reversal_3_3_live_equity_overall.png?v=20270101132003)
+![Reversal 3.5 Live Equity Overall](assets/reversal_3_3_live_equity_overall.png?v=20270101132506)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](assets/reversal_3_3_live_equity_1d.png?v=20270101132003)
+![Reversal 3.5 Live Equity 1D](assets/reversal_3_3_live_equity_1d.png?v=20270101132506)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](assets/reversal_3_3_live_equity.png?v=20270101132003)
+![Reversal 3.5 Live Equity 1W](assets/reversal_3_3_live_equity.png?v=20270101132506)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](assets/reversal_3_3_live_equity_1m.png?v=20270101132003)
+![Reversal 3.5 Live Equity 1M](assets/reversal_3_3_live_equity_1m.png?v=20270101132506)
 
 </details>
 
