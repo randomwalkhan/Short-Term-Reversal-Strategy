@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2027-01-01 10:07:15 EST`
-Last slot: `manage_1000`
+Latest checkpoint (ET): `2027-01-01 10:12:18 EST`
+Last slot: `early_entry_1010`
 
 ## Alpaca Paper Account
 
@@ -47,25 +47,25 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 ## Recent Events
 
 ```text
-                    timestamp_et           slot    event_type                                                       detail
-2027-01-01T10:07:15.101122-05:00    manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T10:02:11.711610-05:00    manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T09:57:08.436887-05:00    manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T09:52:04.801288-05:00    manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T09:47:01.565741-05:00         manual market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T09:41:58.222946-05:00    manage_0930 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T09:21:46.842621-05:00    manage_0930 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T09:16:43.265082-05:00 share_ext_0915 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T09:11:40.078351-05:00 share_ext_0910 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T09:06:36.219087-05:00 share_ext_0905 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T09:01:32.635797-05:00 share_ext_0900 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T08:56:28.894698-05:00 share_ext_0855 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T08:51:25.287239-05:00 share_ext_0850 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T08:46:21.678074-05:00 share_ext_0845 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T08:41:18.255013-05:00 share_ext_0840 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T08:36:14.669844-05:00 share_ext_0835 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T08:31:11.433890-05:00 share_ext_0830 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T08:26:08.157815-05:00 share_ext_0825 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T08:21:04.567257-05:00 share_ext_0820 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T07:59:39.075060-05:00 share_ext_0755 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+                    timestamp_et             slot    event_type                                                       detail
+2027-01-01T10:12:18.438325-05:00 early_entry_1010 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T10:07:15.101122-05:00      manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T10:02:11.711610-05:00      manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T09:57:08.436887-05:00      manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T09:52:04.801288-05:00      manage_1000 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T09:47:01.565741-05:00           manual market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T09:41:58.222946-05:00      manage_0930 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T09:21:46.842621-05:00      manage_0930 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T09:16:43.265082-05:00   share_ext_0915 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T09:11:40.078351-05:00   share_ext_0910 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T09:06:36.219087-05:00   share_ext_0905 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T09:01:32.635797-05:00   share_ext_0900 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T08:56:28.894698-05:00   share_ext_0855 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T08:51:25.287239-05:00   share_ext_0850 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T08:46:21.678074-05:00   share_ext_0845 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T08:41:18.255013-05:00   share_ext_0840 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T08:36:14.669844-05:00   share_ext_0835 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T08:31:11.433890-05:00   share_ext_0830 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T08:26:08.157815-05:00   share_ext_0825 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+2027-01-01T08:21:04.567257-05:00   share_ext_0820 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 ```
