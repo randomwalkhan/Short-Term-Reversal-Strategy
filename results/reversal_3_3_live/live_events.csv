@@ -8895,3 +8895,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2027-01-01T15:20:05.791894-05:00,2027-01-01,manage_1530,market_closed,"{""holiday_name"": ""New Year's Day"", ""reason"": ""nyse_holiday""}"
 2027-01-01T15:35:40.155228-05:00,2027-01-01,manage_1530,slot_skipped,"{""reason"": ""already_processed""}"
 2027-01-01T15:40:13.690044-05:00,2027-01-01,manage_1530,slot_skipped,"{""reason"": ""already_processed""}"
+2027-01-01T15:45:06.260508-05:00,2027-01-01,manual,market_closed,"{""holiday_name"": ""New Year's Day"", ""reason"": ""nyse_holiday""}"
