@@ -1,7 +1,7 @@
 # Reversal 3.5-alpaca-paper.1
 
-Latest checkpoint (ET): `2027-01-02 01:39:27 EST`
-Last slot: `share_ext_0135`
+Latest checkpoint (ET): `2027-01-02 01:44:30 EST`
+Last slot: `share_ext_0140`
 
 ## Alpaca Paper Account
 
@@ -47,25 +47,25 @@ ticker     contract_symbol entry_trade_date_et exit_trade_date_et  entry_option_
 ## Recent Events
 
 ```text
-                    timestamp_et           slot    event_type                                                       detail
-2027-01-02T01:39:27.035568-05:00 share_ext_0135 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T01:34:23.019754-05:00 share_ext_0130 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T01:29:19.590288-05:00 share_ext_0125 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T01:24:16.186840-05:00 share_ext_0120 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T01:19:12.584613-05:00 share_ext_0115 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T01:14:08.880886-05:00 share_ext_0110 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T01:09:05.250984-05:00 share_ext_0105 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T01:04:01.507852-05:00 share_ext_0100 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:58:58.162811-05:00 share_ext_0055 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:53:54.173318-05:00 share_ext_0050 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:48:50.722200-05:00 share_ext_0045 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:43:47.170967-05:00 share_ext_0040 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:38:42.973407-05:00 share_ext_0035 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:33:39.341414-05:00 share_ext_0030 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:28:35.572591-05:00 share_ext_0025 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:23:32.055019-05:00 share_ext_0020 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:18:28.111865-05:00 share_ext_0015 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:13:24.193648-05:00 share_ext_0010 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-02T00:08:20.523375-05:00 share_ext_0005 market_closed                  {"holiday_name": null, "reason": "weekend"}
-2027-01-01T23:50:21.316249-05:00 share_ext_2350 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
+                    timestamp_et           slot    event_type                                      detail
+2027-01-02T01:44:30.580531-05:00 share_ext_0140 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T01:39:27.035568-05:00 share_ext_0135 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T01:34:23.019754-05:00 share_ext_0130 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T01:29:19.590288-05:00 share_ext_0125 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T01:24:16.186840-05:00 share_ext_0120 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T01:19:12.584613-05:00 share_ext_0115 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T01:14:08.880886-05:00 share_ext_0110 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T01:09:05.250984-05:00 share_ext_0105 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T01:04:01.507852-05:00 share_ext_0100 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:58:58.162811-05:00 share_ext_0055 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:53:54.173318-05:00 share_ext_0050 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:48:50.722200-05:00 share_ext_0045 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:43:47.170967-05:00 share_ext_0040 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:38:42.973407-05:00 share_ext_0035 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:33:39.341414-05:00 share_ext_0030 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:28:35.572591-05:00 share_ext_0025 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:23:32.055019-05:00 share_ext_0020 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:18:28.111865-05:00 share_ext_0015 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:13:24.193648-05:00 share_ext_0010 market_closed {"holiday_name": null, "reason": "weekend"}
+2027-01-02T00:08:20.523375-05:00 share_ext_0005 market_closed {"holiday_name": null, "reason": "weekend"}
 ```
