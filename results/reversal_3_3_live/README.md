@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2027-01-01 18:55:04 EST`
-Last processed slot: `share_ext_1855`
+Latest checkpoint (ET): `2027-01-01 19:00:01 EST`
+Last processed slot: `share_ext_1900`
 
 ## Active Configuration
 
@@ -37,8 +37,8 @@ Last processed slot: `share_ext_1855`
 
 ```text
 ticker asset_type execution_mode           instrument entry_trade_date  business_days_held  units  cash_spent  current_position_value  entry_price  current_price  entry_spot  current_spot current_price_source  current_exit_signal_price current_exit_signal_source  current_quote_reliable  unrealized_pnl  unrealized_return_pct  success_rate  matched_signals  current_drop_pct  entry_iv_pct  current_iv_pct  rolling_sigma_20d_pct  option_open_interest  option_volume  option_spread_pct option_liquidity_status
-  DXCM     option         option  DXCM270219C00085000       2026-12-31                   0     82     34440.0                 34030.0         4.20           4.15       81.36         81.90          bid_ask_mid                       4.15                bid_ask_mid                    True          -410.0                  -1.19         88.89               36              0.79         47.99           48.12                  68.51                 328.0           31.0               0.05                      ok
- CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 33250.0         1.41           1.33       27.34         27.16          bid_ask_mid                       1.33                bid_ask_mid                    True         -2000.0                  -5.67         94.12               34              0.62         30.96           37.40                  40.28                 630.0          257.0               0.04                      ok
+  DXCM     option         option  DXCM270219C00085000       2026-12-31                   0     82     34440.0                 34030.0         4.20           4.15       81.36         81.90          bid_ask_mid                       4.15                bid_ask_mid                    True          -410.0                  -1.19         88.89               36              0.79         47.99           48.61                  68.51                 328.0           31.0               0.05                      ok
+ CMCSA     option         option CMCSA270219C00027000       2026-12-30                   1    250     35250.0                 33250.0         1.41           1.33       27.34         27.16          bid_ask_mid                       1.33                bid_ask_mid                    True         -2000.0                  -5.67         94.12               34              0.62         30.96           37.79                  40.28                 630.0          257.0               0.04                      ok
 ```
 
 ## Today's Closed Trades (2027-01-01)
@@ -53,6 +53,7 @@ _None_
 
 ```text
                     timestamp_et           slot    event_type                                                       detail
+2027-01-01T19:00:01.858502-05:00 share_ext_1900 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T18:55:04.779798-05:00 share_ext_1855 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T18:50:06.355206-05:00 share_ext_1850 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T18:45:09.555157-05:00 share_ext_1845 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
@@ -62,7 +63,6 @@ _None_
 2027-01-01T18:15:05.734360-05:00 share_ext_1815 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T18:10:04.802135-05:00 share_ext_1810 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T18:05:05.790974-05:00 share_ext_1805 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T18:00:04.840012-05:00 share_ext_1800 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 ```
 
 ## Equity Curves
@@ -72,27 +72,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20270101185504)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20270101190001)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20270101185504)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20270101190001)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20270101185504)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20270101190001)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20270101185504)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20270101190001)
 
 </details>
