@@ -8928,3 +8928,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2027-01-01T18:55:04.779798-05:00,2027-01-01,share_ext_1855,market_closed,"{""holiday_name"": ""New Year's Day"", ""reason"": ""nyse_holiday""}"
 2027-01-01T19:00:01.858502-05:00,2027-01-01,share_ext_1900,market_closed,"{""holiday_name"": ""New Year's Day"", ""reason"": ""nyse_holiday""}"
 2027-01-01T19:05:05.777983-05:00,2027-01-01,share_ext_1905,market_closed,"{""holiday_name"": ""New Year's Day"", ""reason"": ""nyse_holiday""}"
+2027-01-01T19:10:05.794636-05:00,2027-01-01,share_ext_1910,market_closed,"{""holiday_name"": ""New Year's Day"", ""reason"": ""nyse_holiday""}"
