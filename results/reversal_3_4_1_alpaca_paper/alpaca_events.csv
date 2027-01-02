@@ -12325,3 +12325,4 @@ timestamp_et,trade_date_et,slot,event_type,detail
 2027-01-02T09:34:52.981260-05:00,2027-01-02,manage_0930,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
 2027-01-02T09:39:56.429474-05:00,2027-01-02,manage_0930,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
 2027-01-02T09:44:59.837016-05:00,2027-01-02,manual,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
+2027-01-02T09:50:03.280264-05:00,2027-01-02,manage_1000,market_closed,"{""holiday_name"": null, ""reason"": ""weekend""}"
