@@ -1,7 +1,7 @@
 # Reversal 3.5 Live Paper Test
 
-Latest checkpoint (ET): `2027-01-01 22:25:06 EST`
-Last processed slot: `share_ext_2225`
+Latest checkpoint (ET): `2027-01-01 22:30:04 EST`
+Last processed slot: `share_ext_2230`
 
 ## Active Configuration
 
@@ -53,6 +53,7 @@ _None_
 
 ```text
                     timestamp_et           slot    event_type                                                       detail
+2027-01-01T22:30:04.780443-05:00 share_ext_2230 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T22:25:06.844636-05:00 share_ext_2225 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T22:20:06.011442-05:00 share_ext_2220 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T22:15:05.653685-05:00 share_ext_2215 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
@@ -62,7 +63,6 @@ _None_
 2027-01-01T21:55:05.760957-05:00 share_ext_2155 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T21:50:05.784325-05:00 share_ext_2150 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 2027-01-01T21:45:05.765283-05:00 share_ext_2145 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
-2027-01-01T21:43:23.372772-05:00 share_ext_2140 market_closed {"holiday_name": "New Year's Day", "reason": "nyse_holiday"}
 ```
 
 ## Equity Curves
@@ -72,27 +72,27 @@ The `Overall` chart compares Strategy, QQQ, and SPY from the live-paper start da
 <details open>
 <summary><strong>Overall</strong></summary>
 
-![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20270101222506)
+![Reversal 3.5 Live Equity Overall](../../assets/reversal_3_3_live_equity_overall.png?v=20270101223004)
 
 </details>
 
 <details>
 <summary><strong>1D</strong></summary>
 
-![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20270101222506)
+![Reversal 3.5 Live Equity 1D](../../assets/reversal_3_3_live_equity_1d.png?v=20270101223004)
 
 </details>
 
 <details>
 <summary><strong>1W</strong></summary>
 
-![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20270101222506)
+![Reversal 3.5 Live Equity 1W](../../assets/reversal_3_3_live_equity.png?v=20270101223004)
 
 </details>
 
 <details>
 <summary><strong>1M</strong></summary>
 
-![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20270101222506)
+![Reversal 3.5 Live Equity 1M](../../assets/reversal_3_3_live_equity_1m.png?v=20270101223004)
 
 </details>
